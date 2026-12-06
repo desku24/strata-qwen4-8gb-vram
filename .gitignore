@@ -1,0 +1,58 @@
+
+# --- Secrets / Credentials (NIEMALS committen) ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.token
+*.secret
+*secret*
+*credential*
+*password*
+config.local.*
+authorized_keys
+
+# --- Claude / privat (Sicherheitsregel aus CLAUDE.md) ---
+CLAUDE.md
+memory.md
+.claude/
+
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# --- Node ---
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+*.log
+
+# --- Modelle / große Binärdaten (gehören nicht ins Git) ---
+*.gguf
+*.safetensors
+*.ckpt
+*.bin
+*.pt
+*.onnx
+models/
+checkpoints/
+
+# --- Datenbanken / Laufzeitdaten ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

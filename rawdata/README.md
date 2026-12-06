@@ -1,0 +1,49 @@
+# Raw data: Qwen4-35B-A3B on an 8 GB RTX 4060 Laptop (Strata)
+
+Anonymized JSONL behind the tables of the report. One JSON object per line. Model answers, tool-call arguments and
+prompt texts are removed; private task names are replaced by `task_a` … `task_i`; process IDs and paths are removed.
+
+| Folder / file | Report section |
+|---|---|
+| `q4opt-repeat/runs.jsonl` | "`Q4_OPT` repeated" (10 blocks, on = `0226`, off = `0226-ohne-opt`) |
+| `ab-0226/<variant>-ctx{4096,8192,32768}.jsonl`, `summary.jsonl` | Results table (v0.2.26 rows), first A/B table, MTP |
+| `ab-0226/balanced-ctx*.jsonl` | "`.strata` pack Balanced" |
+| `results-pr/marker-32k.jsonl`, `marker-128k.jsonl`, `tuning-pr/combo-ctx8192.jsonl` | Results table (PR build rows) |
+| `tuning-pr/*.jsonl`, `tuning-pr/summary.jsonl` | Options table ("What made the difference") |
+| `soak-pr-3h/`, `soak-0226-1h/` | Soak tests |
+| `daily-use/requests.jsonl` | "Daily use" (main window: `engine_start` 12:11:05) |
+| `ctx128k-0226/runs.jsonl` | Results table (v0.2.26, 128K row) |
+| `loop-92.jsonl` | "Other 8 GB reports" (loop test) |
+
+Variants: `alt-pr` = PR #7774 build `ac85058`; `0226` = v0.2.26 (`STRATA_Q4_OPT` on); `0226-q4opt-off` = v0.2.26 with
+`STRATA_Q4_OPT=0`; `0226-mtp` = v0.2.26 with MTP; `balanced` = `strata-q4-lite` with `Balanced.strata`.
+Tuning: `base`/`base-end` = defaults, `prefill4096`, `pool6`, `ple-direct`, `combo` (all three), `kv-q40`, `kv-k8v4`.
+
+## Fields
+
+Benchmark rows (`ab-0226/*-ctx*`, `results-pr/`, `tuning-pr/*-ctx*`): `case` = `text` (short decode), `tool`, `tool_result`
+or `marker` (needle prompt with 3 markers, `ctx` ≥ 8192); `correct` = all markers in order / tool call right;
+`ttft_s` = time to first visible token; `timings` from the server: `prompt_n` (tokens read), `prompt_per_second`
+(prefill), `predicted_n`, `predicted_per_second` (decode), `draft_n` / `draft_n_accepted` (speculative drafts);
+`rss_mib` / `vram_mib` = peaks during the request.
+
+`q4opt-repeat/runs.jsonl`: `kind` (`8k`, `32k`, `short`), `warmup` (discarded), `pp`, `tg`, `ttft`, `pred_n`, `draft`
+[proposed, accepted], `hit` (expert-cache hit %), `pcie` (% of routed experts over PCIe), `temp_max`, `clock_med`,
+`clock_min` (MHz), `power_med` (W), `block`, `variant`.
+
+Soak `requests.jsonl`: `i`, `t` (time), `job` (`agent:<task>:<effort>`, `tool:<task>:<condition>`, `picture:<image>`
+(picture), `lang:<target>` = long-context needle, target is a size label, see `prompt_n`), `ok`, `s` (seconds), `verdict`
+(tools), `prompt_n`, `pp`, `tg` (long context). Soak `samples.jsonl` (one per minute): `vram_temp` ("MiB, °C"),
+`mem_avail_mib`, `service_state`, `procs` (RSS MiB per process).
+
+`summary.jsonl` (A/B and tuning): medians per variant; `agent_low` = 27-task agent suite with reasoning `low`,
+`tools_low` = 20 tool calls, `pictures` = 3 images, `failures` = failed task keys.
+
+`daily-use/requests.jsonl` (one per engine run, from the engine's summary line; no prompts or answers; 8 requests
+ran as two runs, see "Daily use" in the report): `prompt_n` =
+`reused_n` + `read_n`, `read_ms`, `pp` (prefill on the read part), `gen_n`, `gen_ms`, `tg` (decode),
+`drafts_accepted` / `drafts_proposed` (suffix / prompt-lookup drafts), `engine_start` (segment).
+
+`ctx128k-0226/runs.jsonl` (128K needle prompt on v0.2.26, same prompt as `results-pr/marker-128k.jsonl` with a unique nonce in front, 3 runs against the production service; answers removed): `rep`, `ttft_s` (time to first visible token), `wall_s`, `timings` from the server (`cache_n`, `prompt_n`, `prompt_per_second`, `predicted_n`, `predicted_per_second`, `draft_n` / `draft_n_accepted`), `prompt_tokens`, `finish`, `markers_found` (of 3), `markers_in_order`, `rss_mib` (peak RSS of the server and its child processes) / `vram_mib` (peak GPU memory used), `engine_log` / `server_log` (all summary lines the engine and server wrote during the run; one line each means no other request ran, `0 reused` means the prompt was read fresh).
+
+`loop-92.jsonl` (loop test, 12 runs of the counting task, answer 92; as an exception to the rule above it includes the reasoning and answer texts, because they are plain calculations with no private content and make the loop check verifiable): `lang` (`en`/`de` prompt), `reasoning` (`low` or `none` = off), `rep`, `correct_92` (final result is 92), `finish_reason`, `completion_tokens`, `tg` (decode tok/s), `draft` [proposed, accepted], `wall_s` (seconds), `top_8gram_count` (how often the most frequent 8-word sequence occurs in reasoning + answer), `zlib_ratio` (compressed / original size of reasoning + answer), `reasoning_chars`, `answer_chars`, `reasoning_text`, `answer_text`.

@@ -1,0 +1,1706 @@
+{"i": 1, "t": "17:58:57", "job": "tool:choose3:off-t02", "ok": true, "s": 1.14, "err": null, "verdict": "ok"}
+{"i": 2, "t": "17:59:03", "job": "agent:task_d:low", "ok": true, "s": 5.84, "err": null, "wall_s": 5.8}
+{"i": 3, "t": "17:59:22", "job": "agent:task_f:low", "ok": true, "s": 19.68, "err": null, "wall_s": 19.7}
+{"i": 4, "t": "17:59:24", "job": "tool:choose3:off-karte", "ok": true, "s": 1.11, "err": null, "verdict": "ok"}
+{"i": 5, "t": "17:59:27", "job": "agent:task_g:low", "ok": true, "s": 3.9, "err": null, "wall_s": 3.9}
+{"i": 6, "t": "17:59:32", "job": "picture:invoice.png", "ok": true, "s": 4.88, "err": null}
+{"i": 7, "t": "17:59:37", "job": "agent:task_i:low", "ok": true, "s": 4.7, "err": null, "wall_s": 4.7}
+{"i": 8, "t": "17:59:38", "job": "tool:weather1:low-denken", "ok": true, "s": 1.2, "err": null, "verdict": "ok"}
+{"i": 9, "t": "17:59:43", "job": "agent:task_h:none", "ok": false, "s": 5.13, "err": null, "wall_s": 5.1}
+{"i": 10, "t": "17:59:49", "job": "agent:task_c:low", "ok": true, "s": 5.19, "err": null, "wall_s": 5.2}
+{"i": 11, "t": "18:00:01", "job": "picture:screenshot.png", "ok": true, "s": 12.82, "err": null}
+{"i": 12, "t": "18:00:05", "job": "agent:task_a:low", "ok": true, "s": 4.12, "err": null, "wall_s": 4.1}
+{"i": 13, "t": "18:00:09", "job": "agent:task_d:none", "ok": true, "s": 3.47, "err": null, "wall_s": 3.5}
+{"i": 14, "t": "18:00:28", "job": "agent:task_f:low", "ok": true, "s": 19.45, "err": null, "wall_s": 19.5}
+{"i": 15, "t": "18:00:33", "job": "agent:task_b:low", "ok": true, "s": 4.41, "err": null, "wall_s": 4.4}
+{"i": 16, "t": "18:00:37", "job": "agent:task_c:low", "ok": true, "s": 4.2, "err": null, "wall_s": 4.2}
+{"i": 17, "t": "18:00:42", "job": "agent:task_c:none", "ok": true, "s": 5.49, "err": null, "wall_s": 5.5}
+{"i": 18, "t": "18:00:44", "job": "picture:invoice.png", "ok": true, "s": 1.85, "err": null}
+{"i": 19, "t": "18:00:47", "job": "agent:task_b:low", "ok": true, "s": 2.99, "err": null, "wall_s": 3.0}
+{"i": 20, "t": "18:00:48", "job": "tool:choose3:off-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 21, "t": "18:00:53", "job": "agent:task_d:low", "ok": true, "s": 4.33, "err": null, "wall_s": 4.3}
+{"i": 22, "t": "18:00:57", "job": "agent:task_a:none", "ok": true, "s": 4.01, "err": null, "wall_s": 4.0}
+{"i": 23, "t": "18:01:13", "job": "lang:40000", "ok": true, "s": 15.91, "err": null, "prompt_n": 32771, "pp": 2143.2, "tg": 66.8}
+{"i": 24, "t": "18:01:28", "job": "lang:40000", "ok": true, "s": 15.84, "err": null, "prompt_n": 32771, "pp": 2150.9, "tg": 72.3}
+{"i": 25, "t": "18:01:30", "job": "tool:weather1:low-karte", "ok": true, "s": 1.29, "err": null, "verdict": "ok"}
+{"i": 26, "t": "18:01:34", "job": "agent:task_h:low", "ok": true, "s": 3.84, "err": null, "wall_s": 3.8}
+{"i": 27, "t": "18:01:39", "job": "agent:task_i:none", "ok": true, "s": 5.38, "err": null, "wall_s": 5.4}
+{"i": 28, "t": "18:01:41", "job": "picture:screenshot.png", "ok": true, "s": 1.83, "err": null}
+{"i": 29, "t": "18:01:43", "job": "agent:task_i:none", "ok": true, "s": 2.54, "err": null, "wall_s": 2.5}
+{"i": 30, "t": "18:01:58", "job": "agent:task_e:low", "ok": false, "s": 14.27, "err": null, "wall_s": 14.3}
+{"i": 31, "t": "18:02:01", "job": "agent:task_i:low", "ok": true, "s": 3.86, "err": null, "wall_s": 3.9}
+{"i": 32, "t": "18:02:03", "job": "picture:invoice.png", "ok": true, "s": 1.88, "err": null}
+{"i": 33, "t": "18:02:05", "job": "tool:choose3:low-karte", "ok": true, "s": 1.24, "err": null, "verdict": "ok"}
+{"i": 34, "t": "18:02:05", "job": "tool:weather1:off-t02", "ok": true, "s": 0.85, "err": null, "verdict": "ok"}
+{"i": 35, "t": "18:02:07", "job": "picture:invoice.png", "ok": true, "s": 1.26, "err": null}
+{"i": 36, "t": "18:02:08", "job": "tool:choose3:low-karte", "ok": true, "s": 1.56, "err": null, "verdict": "ok"}
+{"i": 37, "t": "18:02:14", "job": "agent:task_i:none", "ok": true, "s": 5.84, "err": null, "wall_s": 5.8}
+{"i": 38, "t": "18:03:02", "job": "lang:117000", "ok": true, "s": 48.3, "err": null, "prompt_n": 95688, "pp": 2009.2, "tg": 64.1}
+{"i": 39, "t": "18:03:04", "job": "tool:choose3:off-t02", "ok": true, "s": 1.26, "err": null, "verdict": "ok"}
+{"i": 40, "t": "18:03:05", "job": "picture:invoice.png", "ok": true, "s": 1.79, "err": null}
+{"i": 41, "t": "18:03:06", "job": "tool:choose3:off-t02", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 42, "t": "18:03:10", "job": "agent:task_e:none", "ok": true, "s": 3.07, "err": null, "wall_s": 3.1}
+{"i": 43, "t": "18:03:25", "job": "lang:40000", "ok": true, "s": 15.88, "err": null, "prompt_n": 32771, "pp": 2147.5, "tg": 66.9}
+{"i": 44, "t": "18:03:41", "job": "lang:40000", "ok": true, "s": 15.82, "err": null, "prompt_n": 32771, "pp": 2148.5, "tg": 73.0}
+{"i": 45, "t": "18:03:42", "job": "tool:weather1:off-t02", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 46, "t": "18:03:43", "job": "tool:weather1:low-karte", "ok": true, "s": 1.11, "err": null, "verdict": "ok"}
+{"i": 47, "t": "18:03:46", "job": "agent:task_i:none", "ok": true, "s": 3.08, "err": null, "wall_s": 3.1}
+{"i": 48, "t": "18:03:49", "job": "agent:task_i:none", "ok": true, "s": 3.01, "err": null, "wall_s": 3.0}
+{"i": 49, "t": "18:03:58", "job": "agent:task_e:low", "ok": true, "s": 8.78, "err": null, "wall_s": 8.8}
+{"i": 50, "t": "18:04:02", "job": "agent:task_d:none", "ok": true, "s": 3.94, "err": null, "wall_s": 3.9}
+{"i": 51, "t": "18:04:03", "job": "tool:weather1:low-denken", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 52, "t": "18:04:07", "job": "picture:colours.png", "ok": true, "s": 4.0, "err": null}
+{"i": 53, "t": "18:04:08", "job": "picture:colours.png", "ok": true, "s": 1.1, "err": null}
+{"i": 54, "t": "18:04:11", "job": "agent:task_d:none", "ok": true, "s": 2.61, "err": null, "wall_s": 2.6}
+{"i": 55, "t": "18:04:15", "job": "agent:task_h:none", "ok": true, "s": 3.99, "err": null, "wall_s": 4.0}
+{"i": 56, "t": "18:04:16", "job": "tool:choose3:low-denken", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 57, "t": "18:04:21", "job": "agent:task_b:low", "ok": true, "s": 4.34, "err": null, "wall_s": 4.3}
+{"i": 58, "t": "18:04:23", "job": "picture:invoice.png", "ok": true, "s": 2.01, "err": null}
+{"i": 59, "t": "18:04:38", "job": "lang:40000", "ok": true, "s": 15.57, "err": null, "prompt_n": 32771, "pp": 2157.9, "tg": 63.8}
+{"i": 60, "t": "18:04:42", "job": "agent:task_a:none", "ok": true, "s": 3.88, "err": null, "wall_s": 3.9}
+{"i": 61, "t": "18:04:45", "job": "agent:task_g:none", "ok": true, "s": 3.15, "err": null, "wall_s": 3.2}
+{"i": 62, "t": "18:04:48", "job": "agent:task_e:none", "ok": true, "s": 3.09, "err": null, "wall_s": 3.1}
+{"i": 63, "t": "18:04:50", "job": "picture:screenshot.png", "ok": true, "s": 1.69, "err": null}
+{"i": 64, "t": "18:05:06", "job": "lang:40000", "ok": true, "s": 15.8, "err": null, "prompt_n": 32771, "pp": 2156.1, "tg": 68.8}
+{"i": 65, "t": "18:05:54", "job": "lang:117000", "ok": true, "s": 47.98, "err": null, "prompt_n": 95688, "pp": 2010.6, "tg": 67.8}
+{"i": 66, "t": "18:05:56", "job": "picture:invoice.png", "ok": true, "s": 2.19, "err": null}
+{"i": 67, "t": "18:05:58", "job": "picture:screenshot.png", "ok": true, "s": 2.06, "err": null}
+{"i": 68, "t": "18:05:59", "job": "tool:weather1:low-karte", "ok": true, "s": 1.22, "err": null, "verdict": "ok"}
+{"i": 69, "t": "18:06:01", "job": "picture:invoice.png", "ok": true, "s": 1.82, "err": null}
+{"i": 70, "t": "18:06:05", "job": "agent:task_b:none", "ok": true, "s": 4.02, "err": null, "wall_s": 4.0}
+{"i": 71, "t": "18:06:09", "job": "agent:task_b:low", "ok": true, "s": 4.39, "err": null, "wall_s": 4.4}
+{"i": 72, "t": "18:06:13", "job": "agent:task_h:low", "ok": true, "s": 3.81, "err": null, "wall_s": 3.8}
+{"i": 73, "t": "18:06:16", "job": "agent:task_e:none", "ok": true, "s": 3.2, "err": null, "wall_s": 3.2}
+{"i": 74, "t": "18:06:18", "job": "picture:invoice.png", "ok": true, "s": 2.04, "err": null}
+{"i": 75, "t": "18:06:20", "job": "tool:choose3:low-denken", "ok": true, "s": 1.56, "err": null, "verdict": "ok"}
+{"i": 76, "t": "18:06:21", "job": "tool:weather1:low-karte", "ok": true, "s": 1.12, "err": null, "verdict": "ok"}
+{"i": 77, "t": "18:06:22", "job": "tool:choose3:off-t02", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 78, "t": "18:06:27", "job": "agent:task_i:none", "ok": true, "s": 4.73, "err": null, "wall_s": 4.7}
+{"i": 79, "t": "18:06:50", "job": "agent:task_f:none", "ok": true, "s": 22.93, "err": null, "wall_s": 22.9}
+{"i": 80, "t": "18:06:52", "job": "picture:invoice.png", "ok": true, "s": 1.99, "err": null}
+{"i": 81, "t": "18:06:53", "job": "picture:screenshot.png", "ok": true, "s": 1.61, "err": null}
+{"i": 82, "t": "18:06:57", "job": "agent:task_g:none", "ok": true, "s": 3.55, "err": null, "wall_s": 3.6}
+{"i": 83, "t": "18:07:01", "job": "agent:task_b:low", "ok": true, "s": 4.51, "err": null, "wall_s": 4.5}
+{"i": 84, "t": "18:07:06", "job": "agent:task_d:low", "ok": true, "s": 4.66, "err": null, "wall_s": 4.7}
+{"i": 85, "t": "18:07:11", "job": "agent:task_e:none", "ok": true, "s": 4.56, "err": null, "wall_s": 4.6}
+{"i": 86, "t": "18:07:59", "job": "lang:117000", "ok": true, "s": 48.33, "err": null, "prompt_n": 95688, "pp": 2009.2, "tg": 61.1}
+{"i": 87, "t": "18:08:01", "job": "agent:task_e:none", "ok": true, "s": 2.54, "err": null, "wall_s": 2.5}
+{"i": 88, "t": "18:08:05", "job": "agent:task_h:none", "ok": false, "s": 3.02, "err": null, "wall_s": 3.0}
+{"i": 89, "t": "18:08:09", "job": "agent:task_c:none", "ok": true, "s": 4.24, "err": null, "wall_s": 4.2}
+{"i": 90, "t": "18:08:16", "job": "agent:task_a:low", "ok": true, "s": 7.29, "err": null, "wall_s": 7.3}
+{"i": 91, "t": "18:08:18", "job": "agent:task_b:none", "ok": true, "s": 2.17, "err": null, "wall_s": 2.2}
+{"i": 92, "t": "18:08:23", "job": "agent:task_c:low", "ok": true, "s": 4.61, "err": null, "wall_s": 4.6}
+{"i": 93, "t": "18:08:26", "job": "agent:task_e:none", "ok": true, "s": 3.3, "err": null, "wall_s": 3.3}
+{"i": 94, "t": "18:08:28", "job": "tool:choose3:low-denken", "ok": true, "s": 1.72, "err": null, "verdict": "ok"}
+{"i": 95, "t": "18:08:29", "job": "tool:weather1:low-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 96, "t": "18:08:30", "job": "agent:task_b:none", "ok": true, "s": 0.8, "err": null, "wall_s": 0.8}
+{"i": 97, "t": "18:08:31", "job": "picture:colours.png", "ok": true, "s": 1.2, "err": null}
+{"i": 98, "t": "18:09:19", "job": "lang:117000", "ok": true, "s": 48.28, "err": null, "prompt_n": 95688, "pp": 2010.0, "tg": 64.3}
+{"i": 99, "t": "18:09:21", "job": "tool:weather1:low-karte", "ok": true, "s": 1.45, "err": null, "verdict": "ok"}
+{"i": 100, "t": "18:09:38", "job": "agent:task_e:low", "ok": false, "s": 17.53, "err": null, "wall_s": 17.5}
+{"i": 101, "t": "18:09:42", "job": "agent:task_d:none", "ok": true, "s": 3.58, "err": null, "wall_s": 3.6}
+{"i": 102, "t": "18:09:43", "job": "picture:invoice.png", "ok": true, "s": 1.72, "err": null}
+{"i": 103, "t": "18:09:47", "job": "agent:task_h:low", "ok": true, "s": 3.89, "err": null, "wall_s": 3.9}
+{"i": 104, "t": "18:10:07", "job": "agent:task_f:low", "ok": true, "s": 19.9, "err": null, "wall_s": 19.9}
+{"i": 105, "t": "18:10:09", "job": "picture:screenshot.png", "ok": true, "s": 1.98, "err": null}
+{"i": 106, "t": "18:10:10", "job": "picture:colours.png", "ok": true, "s": 1.11, "err": null}
+{"i": 107, "t": "18:10:16", "job": "agent:task_a:low", "ok": true, "s": 5.56, "err": null, "wall_s": 5.6}
+{"i": 108, "t": "18:10:22", "job": "agent:task_a:none", "ok": true, "s": 5.94, "err": null, "wall_s": 5.9}
+{"i": 109, "t": "18:10:24", "job": "picture:screenshot.png", "ok": true, "s": 1.75, "err": null}
+{"i": 110, "t": "18:10:25", "job": "tool:choose3:low-denken", "ok": true, "s": 1.66, "err": null, "verdict": "ok"}
+{"i": 111, "t": "18:10:41", "job": "lang:40000", "ok": true, "s": 15.83, "err": null, "prompt_n": 32772, "pp": 2156.3, "tg": 65.5}
+{"i": 112, "t": "18:10:43", "job": "agent:task_b:none", "ok": true, "s": 2.18, "err": null, "wall_s": 2.2}
+{"i": 113, "t": "18:10:45", "job": "picture:invoice.png", "ok": true, "s": 1.32, "err": null}
+{"i": 114, "t": "18:11:00", "job": "lang:40000", "ok": true, "s": 15.78, "err": null, "prompt_n": 32772, "pp": 2158.3, "tg": 69.7}
+{"i": 115, "t": "18:11:01", "job": "tool:choose3:off-t02", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 116, "t": "18:11:08", "job": "agent:task_i:low", "ok": true, "s": 6.34, "err": null, "wall_s": 6.3}
+{"i": 117, "t": "18:11:11", "job": "agent:task_e:none", "ok": true, "s": 3.3, "err": null, "wall_s": 3.3}
+{"i": 118, "t": "18:11:12", "job": "tool:weather1:off-karte", "ok": true, "s": 0.97, "err": null, "verdict": "ok"}
+{"i": 119, "t": "18:11:14", "job": "picture:invoice.png", "ok": true, "s": 1.97, "err": null}
+{"i": 120, "t": "18:11:15", "job": "tool:weather1:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 121, "t": "18:11:17", "job": "tool:choose3:low-denken", "ok": true, "s": 1.65, "err": null, "verdict": "ok"}
+{"i": 122, "t": "18:11:20", "job": "agent:task_c:none", "ok": true, "s": 3.51, "err": null, "wall_s": 3.5}
+{"i": 123, "t": "18:11:41", "job": "agent:task_f:low", "ok": true, "s": 21.31, "err": null, "wall_s": 21.3}
+{"i": 124, "t": "18:11:43", "job": "tool:choose3:off-t02", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 125, "t": "18:11:46", "job": "agent:task_i:low", "ok": true, "s": 3.64, "err": null, "wall_s": 3.6}
+{"i": 126, "t": "18:11:49", "job": "agent:task_i:none", "ok": true, "s": 3.15, "err": null, "wall_s": 3.2}
+{"i": 127, "t": "18:11:51", "job": "tool:weather1:low-denken", "ok": true, "s": 1.25, "err": null, "verdict": "ok"}
+{"i": 128, "t": "18:11:55", "job": "agent:task_h:low", "ok": true, "s": 4.01, "err": null, "wall_s": 4.0}
+{"i": 129, "t": "18:11:56", "job": "tool:weather1:off-t02", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 130, "t": "18:11:58", "job": "agent:task_i:none", "ok": true, "s": 2.57, "err": null, "wall_s": 2.6}
+{"i": 131, "t": "18:11:59", "job": "tool:weather1:low-karte", "ok": true, "s": 1.23, "err": null, "verdict": "ok"}
+{"i": 132, "t": "18:12:00", "job": "tool:weather1:off-t02", "ok": true, "s": 0.83, "err": null, "verdict": "ok"}
+{"i": 133, "t": "18:12:16", "job": "lang:40000", "ok": true, "s": 15.86, "err": null, "prompt_n": 32772, "pp": 2152.3, "tg": 66.0}
+{"i": 134, "t": "18:12:20", "job": "agent:task_c:none", "ok": true, "s": 3.72, "err": null, "wall_s": 3.7}
+{"i": 135, "t": "18:12:21", "job": "tool:choose3:low-denken", "ok": true, "s": 1.26, "err": null, "verdict": "ok"}
+{"i": 136, "t": "18:12:24", "job": "agent:task_g:none", "ok": true, "s": 3.06, "err": null, "wall_s": 3.1}
+{"i": 137, "t": "18:12:25", "job": "tool:weather1:off-t02", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 138, "t": "18:12:28", "job": "agent:task_e:none", "ok": true, "s": 3.05, "err": null, "wall_s": 3.1}
+{"i": 139, "t": "18:12:30", "job": "agent:task_e:none", "ok": true, "s": 1.85, "err": null, "wall_s": 1.8}
+{"i": 140, "t": "18:12:32", "job": "tool:choose3:low-denken", "ok": true, "s": 1.71, "err": null, "verdict": "ok"}
+{"i": 141, "t": "18:12:34", "job": "picture:invoice.png", "ok": true, "s": 1.84, "err": null}
+{"i": 142, "t": "18:12:36", "job": "picture:screenshot.png", "ok": true, "s": 2.24, "err": null}
+{"i": 143, "t": "18:12:41", "job": "agent:task_i:low", "ok": true, "s": 5.64, "err": null, "wall_s": 5.6}
+{"i": 144, "t": "18:13:01", "job": "agent:task_f:low", "ok": true, "s": 19.73, "err": null, "wall_s": 19.7}
+{"i": 145, "t": "18:13:04", "job": "agent:task_a:low", "ok": true, "s": 3.27, "err": null, "wall_s": 3.3}
+{"i": 146, "t": "18:13:09", "job": "agent:task_b:low", "ok": true, "s": 4.19, "err": null, "wall_s": 4.2}
+{"i": 147, "t": "18:13:10", "job": "tool:choose3:off-karte", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 148, "t": "18:13:11", "job": "tool:weather1:low-denken", "ok": true, "s": 0.95, "err": null, "verdict": "ok"}
+{"i": 149, "t": "18:13:14", "job": "agent:task_e:low", "ok": true, "s": 3.7, "err": null, "wall_s": 3.7}
+{"i": 150, "t": "18:13:34", "job": "agent:task_f:low", "ok": true, "s": 19.44, "err": null, "wall_s": 19.4}
+{"i": 151, "t": "18:13:38", "job": "agent:task_i:low", "ok": true, "s": 3.99, "err": null, "wall_s": 4.0}
+{"i": 152, "t": "18:13:39", "job": "tool:choose3:low-karte", "ok": true, "s": 1.64, "err": null, "verdict": "ok"}
+{"i": 153, "t": "18:13:41", "job": "picture:colours.png", "ok": true, "s": 1.15, "err": null}
+{"i": 154, "t": "18:13:42", "job": "picture:colours.png", "ok": true, "s": 1.07, "err": null}
+{"i": 155, "t": "18:13:44", "job": "picture:screenshot.png", "ok": true, "s": 1.95, "err": null}
+{"i": 156, "t": "18:14:32", "job": "lang:117000", "ok": true, "s": 48.2, "err": null, "prompt_n": 95689, "pp": 2012.2, "tg": 67.0}
+{"i": 157, "t": "18:14:34", "job": "picture:invoice.png", "ok": true, "s": 2.0, "err": null}
+{"i": 158, "t": "18:14:49", "job": "lang:40000", "ok": true, "s": 15.59, "err": null, "prompt_n": 32772, "pp": 2154.0, "tg": 65.5}
+{"i": 159, "t": "18:14:51", "job": "picture:invoice.png", "ok": true, "s": 2.1, "err": null}
+{"i": 160, "t": "18:15:40", "job": "lang:117000", "ok": true, "s": 48.39, "err": null, "prompt_n": 95689, "pp": 2005.1, "tg": 65.8}
+{"i": 161, "t": "18:15:56", "job": "lang:40000", "ok": true, "s": 16.02, "err": null, "prompt_n": 32772, "pp": 2121.3, "tg": 73.5}
+{"i": 162, "t": "18:16:03", "job": "agent:task_a:low", "ok": true, "s": 7.48, "err": null, "wall_s": 7.5}
+{"i": 163, "t": "18:16:04", "job": "tool:choose3:off-t02", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 164, "t": "18:16:06", "job": "tool:weather1:low-karte", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 165, "t": "18:16:11", "job": "agent:task_h:none", "ok": true, "s": 5.27, "err": null, "wall_s": 5.3}
+{"i": 166, "t": "18:16:30", "job": "agent:task_f:low", "ok": true, "s": 19.56, "err": null, "wall_s": 19.6}
+{"i": 167, "t": "18:16:33", "job": "agent:task_b:none", "ok": true, "s": 2.24, "err": null, "wall_s": 2.2}
+{"i": 168, "t": "18:16:34", "job": "tool:choose3:off-karte", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 169, "t": "18:16:38", "job": "agent:task_d:low", "ok": true, "s": 4.45, "err": null, "wall_s": 4.4}
+{"i": 170, "t": "18:16:39", "job": "tool:weather1:off-t02", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 171, "t": "18:16:42", "job": "agent:task_g:none", "ok": true, "s": 3.12, "err": null, "wall_s": 3.1}
+{"i": 172, "t": "18:16:43", "job": "tool:choose3:low-denken", "ok": true, "s": 1.25, "err": null, "verdict": "ok"}
+{"i": 173, "t": "18:16:47", "job": "agent:task_h:low", "ok": true, "s": 3.78, "err": null, "wall_s": 3.8}
+{"i": 174, "t": "18:16:51", "job": "agent:task_i:none", "ok": true, "s": 3.54, "err": null, "wall_s": 3.5}
+{"i": 175, "t": "18:16:56", "job": "agent:task_c:low", "ok": true, "s": 4.93, "err": null, "wall_s": 4.9}
+{"i": 176, "t": "18:16:59", "job": "agent:task_d:none", "ok": true, "s": 3.54, "err": null, "wall_s": 3.5}
+{"i": 177, "t": "18:17:19", "job": "agent:task_f:low", "ok": true, "s": 19.44, "err": null, "wall_s": 19.4}
+{"i": 178, "t": "18:17:20", "job": "agent:task_f:low", "ok": true, "s": 1.31, "err": null, "wall_s": 1.3}
+{"i": 179, "t": "18:17:22", "job": "picture:screenshot.png", "ok": true, "s": 1.79, "err": null}
+{"i": 180, "t": "18:17:25", "job": "agent:task_e:none", "ok": true, "s": 3.09, "err": null, "wall_s": 3.1}
+{"i": 181, "t": "18:17:29", "job": "agent:task_a:low", "ok": true, "s": 3.69, "err": null, "wall_s": 3.7}
+{"i": 182, "t": "18:17:30", "job": "picture:colours.png", "ok": true, "s": 1.25, "err": null}
+{"i": 183, "t": "18:17:49", "job": "agent:task_f:none", "ok": true, "s": 19.44, "err": null, "wall_s": 19.4}
+{"i": 184, "t": "18:17:51", "job": "tool:weather1:low-denken", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 185, "t": "18:17:52", "job": "tool:choose3:low-karte", "ok": true, "s": 1.51, "err": null, "verdict": "ok"}
+{"i": 186, "t": "18:17:53", "job": "agent:task_f:none", "ok": true, "s": 1.07, "err": null, "wall_s": 1.1}
+{"i": 187, "t": "18:17:55", "job": "agent:task_b:none", "ok": true, "s": 2.12, "err": null, "wall_s": 2.1}
+{"i": 188, "t": "18:17:56", "job": "agent:task_f:none", "ok": true, "s": 1.13, "err": null, "wall_s": 1.1}
+{"i": 189, "t": "18:18:45", "job": "lang:117000", "ok": true, "s": 48.58, "err": null, "prompt_n": 95689, "pp": 1999.6, "tg": 59.7}
+{"i": 190, "t": "18:18:49", "job": "agent:task_a:none", "ok": true, "s": 4.4, "err": null, "wall_s": 4.4}
+{"i": 191, "t": "18:18:53", "job": "agent:task_g:none", "ok": true, "s": 3.56, "err": null, "wall_s": 3.6}
+{"i": 192, "t": "18:19:14", "job": "agent:task_f:low", "ok": true, "s": 21.37, "err": null, "wall_s": 21.4}
+{"i": 193, "t": "18:19:15", "job": "tool:choose3:off-t02", "ok": true, "s": 1.14, "err": null, "verdict": "ok"}
+{"i": 194, "t": "18:19:16", "job": "tool:weather1:low-denken", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 195, "t": "18:19:20", "job": "agent:task_a:none", "ok": true, "s": 3.42, "err": null, "wall_s": 3.4}
+{"i": 196, "t": "18:19:21", "job": "tool:weather1:low-denken", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 197, "t": "18:19:25", "job": "agent:task_g:low", "ok": true, "s": 3.82, "err": null, "wall_s": 3.8}
+{"i": 198, "t": "18:19:26", "job": "tool:weather1:low-denken", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 199, "t": "18:20:14", "job": "lang:117000", "ok": true, "s": 48.29, "err": null, "prompt_n": 95689, "pp": 2009.5, "tg": 64.1}
+{"i": 200, "t": "18:20:18", "job": "agent:task_e:low", "ok": true, "s": 4.42, "err": null, "wall_s": 4.4}
+{"i": 201, "t": "18:20:20", "job": "tool:choose3:off-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 202, "t": "18:20:21", "job": "picture:invoice.png", "ok": true, "s": 1.81, "err": null}
+{"i": 203, "t": "18:20:22", "job": "tool:choose3:off-karte", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 204, "t": "18:20:44", "job": "agent:task_f:none", "ok": true, "s": 21.19, "err": null, "wall_s": 21.2}
+{"i": 205, "t": "18:20:48", "job": "agent:task_d:low", "ok": true, "s": 4.43, "err": null, "wall_s": 4.4}
+{"i": 206, "t": "18:20:50", "job": "picture:screenshot.png", "ok": true, "s": 1.86, "err": null}
+{"i": 207, "t": "18:20:52", "job": "agent:task_b:low", "ok": true, "s": 2.58, "err": null, "wall_s": 2.6}
+{"i": 208, "t": "18:20:56", "job": "agent:task_d:low", "ok": true, "s": 3.58, "err": null, "wall_s": 3.6}
+{"i": 209, "t": "18:21:00", "job": "agent:task_c:low", "ok": true, "s": 4.21, "err": null, "wall_s": 4.2}
+{"i": 210, "t": "18:21:04", "job": "agent:task_b:none", "ok": true, "s": 3.98, "err": null, "wall_s": 4.0}
+{"i": 211, "t": "18:21:05", "job": "picture:colours.png", "ok": true, "s": 1.25, "err": null}
+{"i": 212, "t": "18:21:21", "job": "lang:40000", "ok": true, "s": 15.8, "err": null, "prompt_n": 32772, "pp": 2158.0, "tg": 67.1}
+{"i": 213, "t": "18:21:25", "job": "agent:task_i:low", "ok": true, "s": 3.77, "err": null, "wall_s": 3.8}
+{"i": 214, "t": "18:21:28", "job": "agent:task_i:low", "ok": true, "s": 2.89, "err": null, "wall_s": 2.9}
+{"i": 215, "t": "18:21:33", "job": "agent:task_c:low", "ok": true, "s": 4.85, "err": null, "wall_s": 4.9}
+{"i": 216, "t": "18:21:34", "job": "picture:invoice.png", "ok": true, "s": 1.32, "err": null}
+{"i": 217, "t": "18:21:35", "job": "tool:choose3:low-denken", "ok": true, "s": 1.23, "err": null, "verdict": "ok"}
+{"i": 218, "t": "18:21:41", "job": "agent:task_b:none", "ok": true, "s": 5.84, "err": null, "wall_s": 5.8}
+{"i": 219, "t": "18:21:44", "job": "agent:task_e:none", "ok": true, "s": 3.13, "err": null, "wall_s": 3.1}
+{"i": 220, "t": "18:22:32", "job": "lang:117000", "ok": true, "s": 48.2, "err": null, "prompt_n": 95689, "pp": 2013.3, "tg": 64.7}
+{"i": 221, "t": "18:22:39", "job": "agent:task_g:low", "ok": true, "s": 6.24, "err": null, "wall_s": 6.2}
+{"i": 222, "t": "18:22:40", "job": "tool:weather1:low-denken", "ok": true, "s": 1.23, "err": null, "verdict": "ok"}
+{"i": 223, "t": "18:22:42", "job": "tool:choose3:low-karte", "ok": true, "s": 1.57, "err": null, "verdict": "ok"}
+{"i": 224, "t": "18:22:43", "job": "picture:colours.png", "ok": true, "s": 1.14, "err": null}
+{"i": 225, "t": "18:22:44", "job": "tool:weather1:off-t02", "ok": true, "s": 0.9, "err": null, "verdict": "ok"}
+{"i": 226, "t": "18:22:45", "job": "tool:choose3:low-karte", "ok": true, "s": 1.18, "err": null, "verdict": "ok"}
+{"i": 227, "t": "18:22:46", "job": "tool:choose3:off-t02", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 228, "t": "18:23:02", "job": "lang:40000", "ok": true, "s": 15.86, "err": null, "prompt_n": 32772, "pp": 2152.7, "tg": 65.1}
+{"i": 229, "t": "18:23:07", "job": "agent:task_a:none", "ok": true, "s": 5.14, "err": null, "wall_s": 5.1}
+{"i": 230, "t": "18:23:13", "job": "agent:task_a:low", "ok": true, "s": 6.4, "err": null, "wall_s": 6.4}
+{"i": 231, "t": "18:23:16", "job": "agent:task_g:none", "ok": true, "s": 3.35, "err": null, "wall_s": 3.4}
+{"i": 232, "t": "18:23:18", "job": "tool:weather1:low-karte", "ok": true, "s": 1.24, "err": null, "verdict": "ok"}
+{"i": 233, "t": "18:23:22", "job": "agent:task_c:low", "ok": true, "s": 4.59, "err": null, "wall_s": 4.6}
+{"i": 234, "t": "18:23:25", "job": "agent:task_a:none", "ok": true, "s": 3.14, "err": null, "wall_s": 3.1}
+{"i": 235, "t": "18:23:27", "job": "tool:choose3:low-karte", "ok": true, "s": 1.82, "err": null, "verdict": "ok"}
+{"i": 236, "t": "18:23:28", "job": "tool:weather1:off-karte", "ok": true, "s": 0.85, "err": null, "verdict": "ok"}
+{"i": 237, "t": "18:24:16", "job": "lang:117000", "ok": true, "s": 48.33, "err": null, "prompt_n": 95689, "pp": 2008.1, "tg": 63.7}
+{"i": 238, "t": "18:24:20", "job": "agent:task_e:low", "ok": true, "s": 3.57, "err": null, "wall_s": 3.6}
+{"i": 239, "t": "18:24:24", "job": "agent:task_h:low", "ok": true, "s": 4.04, "err": null, "wall_s": 4.0}
+{"i": 240, "t": "18:24:40", "job": "lang:40000", "ok": true, "s": 15.86, "err": null, "prompt_n": 32772, "pp": 2149.2, "tg": 67.8}
+{"i": 241, "t": "18:24:41", "job": "picture:invoice.png", "ok": true, "s": 1.51, "err": null}
+{"i": 242, "t": "18:24:45", "job": "agent:task_b:none", "ok": true, "s": 3.98, "err": null, "wall_s": 4.0}
+{"i": 243, "t": "18:24:50", "job": "agent:task_c:low", "ok": true, "s": 5.06, "err": null, "wall_s": 5.1}
+{"i": 244, "t": "18:24:54", "job": "agent:task_g:low", "ok": true, "s": 3.67, "err": null, "wall_s": 3.7}
+{"i": 245, "t": "18:24:55", "job": "tool:weather1:low-karte", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 246, "t": "18:25:43", "job": "lang:117000", "ok": true, "s": 48.06, "err": null, "prompt_n": 95689, "pp": 2009.3, "tg": 59.5}
+{"i": 247, "t": "18:25:45", "job": "tool:weather1:low-karte", "ok": true, "s": 1.36, "err": null, "verdict": "ok"}
+{"i": 248, "t": "18:25:47", "job": "picture:screenshot.png", "ok": true, "s": 1.73, "err": null}
+{"i": 249, "t": "18:25:48", "job": "tool:choose3:low-karte", "ok": true, "s": 1.22, "err": null, "verdict": "ok"}
+{"i": 250, "t": "18:25:54", "job": "agent:task_h:low", "ok": true, "s": 5.88, "err": null, "wall_s": 5.9}
+{"i": 251, "t": "18:25:55", "job": "tool:choose3:off-karte", "ok": false, "s": 1.8, "err": null, "verdict": "kein_aufruf"}
+{"i": 252, "t": "18:26:01", "job": "agent:task_i:none", "ok": true, "s": 5.5, "err": null, "wall_s": 5.5}
+{"i": 253, "t": "18:26:06", "job": "picture:invoice.png", "ok": true, "s": 5.53, "err": null}
+{"i": 254, "t": "18:26:08", "job": "tool:choose3:off-karte", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 255, "t": "18:26:09", "job": "picture:screenshot.png", "ok": true, "s": 1.8, "err": null}
+{"i": 256, "t": "18:26:57", "job": "lang:117000", "ok": true, "s": 48.0, "err": null, "prompt_n": 95689, "pp": 2011.4, "tg": 61.9}
+{"i": 257, "t": "18:26:58", "job": "tool:weather1:off-karte", "ok": true, "s": 1.18, "err": null, "verdict": "ok"}
+{"i": 258, "t": "18:27:04", "job": "agent:task_d:none", "ok": true, "s": 5.53, "err": null, "wall_s": 5.5}
+{"i": 259, "t": "18:27:25", "job": "agent:task_f:low", "ok": true, "s": 21.44, "err": null, "wall_s": 21.4}
+{"i": 260, "t": "18:27:30", "job": "agent:task_c:none", "ok": true, "s": 4.79, "err": null, "wall_s": 4.8}
+{"i": 261, "t": "18:27:33", "job": "agent:task_e:none", "ok": true, "s": 3.23, "err": null, "wall_s": 3.2}
+{"i": 262, "t": "18:27:35", "job": "tool:choose3:off-t02", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 263, "t": "18:27:54", "job": "agent:task_f:none", "ok": true, "s": 19.46, "err": null, "wall_s": 19.5}
+{"i": 264, "t": "18:27:58", "job": "agent:task_c:low", "ok": true, "s": 4.5, "err": null, "wall_s": 4.5}
+{"i": 265, "t": "18:28:00", "job": "picture:colours.png", "ok": true, "s": 1.26, "err": null}
+{"i": 266, "t": "18:28:01", "job": "picture:invoice.png", "ok": true, "s": 1.25, "err": null}
+{"i": 267, "t": "18:28:05", "job": "agent:task_g:low", "ok": true, "s": 4.25, "err": null, "wall_s": 4.2}
+{"i": 268, "t": "18:28:07", "job": "picture:invoice.png", "ok": true, "s": 1.7, "err": null}
+{"i": 269, "t": "18:28:08", "job": "tool:weather1:off-t02", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 270, "t": "18:28:09", "job": "tool:weather1:low-denken", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 271, "t": "18:28:10", "job": "tool:choose3:low-karte", "ok": true, "s": 1.57, "err": null, "verdict": "ok"}
+{"i": 272, "t": "18:28:15", "job": "agent:task_e:none", "ok": true, "s": 4.95, "err": null, "wall_s": 5.0}
+{"i": 273, "t": "18:29:04", "job": "lang:117000", "ok": true, "s": 48.31, "err": null, "prompt_n": 95689, "pp": 2008.7, "tg": 63.8}
+{"i": 274, "t": "18:29:10", "job": "agent:task_h:low", "ok": true, "s": 5.84, "err": null, "wall_s": 5.8}
+{"i": 275, "t": "18:29:14", "job": "agent:task_h:none", "ok": true, "s": 3.96, "err": null, "wall_s": 4.0}
+{"i": 276, "t": "18:29:15", "job": "picture:colours.png", "ok": true, "s": 1.22, "err": null}
+{"i": 277, "t": "18:29:18", "job": "agent:task_i:none", "ok": true, "s": 3.66, "err": null, "wall_s": 3.7}
+{"i": 278, "t": "18:29:21", "job": "agent:task_i:none", "ok": true, "s": 2.95, "err": null, "wall_s": 2.9}
+{"i": 279, "t": "18:29:27", "job": "tool:weather1:low-karte", "ok": true, "s": 5.78, "err": null, "verdict": "ok"}
+{"i": 280, "t": "18:29:30", "job": "tool:choose3:off-t02", "ok": true, "s": 2.76, "err": null, "verdict": "ok"}
+{"i": 281, "t": "18:29:32", "job": "tool:weather1:off-t02", "ok": true, "s": 2.06, "err": null, "verdict": "ok"}
+{"i": 282, "t": "18:29:34", "job": "tool:choose3:off-karte", "ok": true, "s": 2.04, "err": null, "verdict": "ok"}
+{"i": 283, "t": "18:29:37", "job": "tool:choose3:low-denken", "ok": true, "s": 2.73, "err": null, "verdict": "ok"}
+{"i": 284, "t": "18:29:46", "job": "agent:task_b:none", "ok": true, "s": 9.17, "err": null, "wall_s": 9.2}
+{"i": 285, "t": "18:30:38", "job": "lang:117000", "ok": true, "s": 52.53, "err": null, "prompt_n": 95689, "pp": 2007.3, "tg": 61.7}
+{"i": 286, "t": "18:30:42", "job": "tool:choose3:low-denken", "ok": true, "s": 3.98, "err": null, "verdict": "ok"}
+{"i": 287, "t": "18:30:50", "job": "agent:task_g:none", "ok": true, "s": 7.51, "err": null, "wall_s": 7.5}
+{"i": 288, "t": "18:30:52", "job": "tool:choose3:off-karte", "ok": true, "s": 1.96, "err": null, "verdict": "ok"}
+{"i": 289, "t": "18:30:55", "job": "agent:task_h:none", "ok": false, "s": 2.88, "err": null, "wall_s": 2.9}
+{"i": 290, "t": "18:30:57", "job": "tool:weather1:off-karte", "ok": true, "s": 1.95, "err": null, "verdict": "ok"}
+{"i": 291, "t": "18:31:13", "job": "lang:40000", "ok": true, "s": 15.91, "err": null, "prompt_n": 32772, "pp": 2146.3, "tg": 64.5}
+{"i": 292, "t": "18:31:24", "job": "agent:task_g:low", "ok": true, "s": 11.17, "err": null, "wall_s": 11.2}
+{"i": 293, "t": "18:31:28", "job": "picture:invoice.png", "ok": true, "s": 3.7, "err": null}
+{"i": 294, "t": "18:31:31", "job": "picture:screenshot.png", "ok": true, "s": 3.25, "err": null}
+{"i": 295, "t": "18:31:33", "job": "tool:weather1:off-t02", "ok": true, "s": 1.85, "err": null, "verdict": "ok"}
+{"i": 296, "t": "18:31:41", "job": "agent:task_g:low", "ok": true, "s": 8.15, "err": null, "wall_s": 8.2}
+{"i": 297, "t": "18:31:48", "job": "agent:task_c:low", "ok": true, "s": 6.98, "err": null, "wall_s": 7.0}
+{"i": 298, "t": "18:32:11", "job": "agent:task_f:low", "ok": true, "s": 23.65, "err": null, "wall_s": 23.7}
+{"i": 299, "t": "18:32:34", "job": "agent:task_f:none", "ok": true, "s": 22.37, "err": null, "wall_s": 22.4}
+{"i": 300, "t": "18:32:38", "job": "agent:task_i:none", "ok": true, "s": 4.47, "err": null, "wall_s": 4.5}
+{"i": 301, "t": "18:32:39", "job": "tool:weather1:low-denken", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 302, "t": "18:32:43", "job": "agent:task_d:low", "ok": true, "s": 3.99, "err": null, "wall_s": 4.0}
+{"i": 303, "t": "18:32:45", "job": "tool:weather1:low-karte", "ok": true, "s": 1.25, "err": null, "verdict": "ok"}
+{"i": 304, "t": "18:32:45", "job": "tool:weather1:low-denken", "ok": true, "s": 0.92, "err": null, "verdict": "ok"}
+{"i": 305, "t": "18:33:34", "job": "lang:117000", "ok": true, "s": 48.23, "err": null, "prompt_n": 95689, "pp": 2012.5, "tg": 63.2}
+{"i": 306, "t": "18:33:39", "job": "agent:task_h:none", "ok": true, "s": 5.76, "err": null, "wall_s": 5.8}
+{"i": 307, "t": "18:33:40", "job": "tool:weather1:off-t02", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 308, "t": "18:33:46", "job": "agent:task_e:low", "ok": true, "s": 5.41, "err": null, "wall_s": 5.4}
+{"i": 309, "t": "18:33:47", "job": "tool:weather1:off-karte", "ok": true, "s": 0.95, "err": null, "verdict": "ok"}
+{"i": 310, "t": "18:33:51", "job": "agent:task_c:low", "ok": true, "s": 4.6, "err": null, "wall_s": 4.6}
+{"i": 311, "t": "18:34:07", "job": "lang:40000", "ok": true, "s": 15.88, "err": null, "prompt_n": 32772, "pp": 2148.8, "tg": 65.8}
+{"i": 312, "t": "18:34:09", "job": "tool:choose3:low-karte", "ok": true, "s": 1.32, "err": null, "verdict": "ok"}
+{"i": 313, "t": "18:34:10", "job": "tool:weather1:low-denken", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 314, "t": "18:34:14", "job": "agent:task_c:low", "ok": true, "s": 3.89, "err": null, "wall_s": 3.9}
+{"i": 315, "t": "18:35:02", "job": "lang:117000", "ok": true, "s": 48.19, "err": null, "prompt_n": 95689, "pp": 2014.1, "tg": 63.3}
+{"i": 316, "t": "18:35:06", "job": "agent:task_i:low", "ok": true, "s": 3.77, "err": null, "wall_s": 3.8}
+{"i": 317, "t": "18:35:07", "job": "picture:invoice.png", "ok": true, "s": 1.9, "err": null}
+{"i": 318, "t": "18:35:09", "job": "picture:invoice.png", "ok": true, "s": 1.73, "err": null}
+{"i": 319, "t": "18:35:10", "job": "tool:weather1:off-karte", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 320, "t": "18:35:26", "job": "lang:40000", "ok": true, "s": 15.86, "err": null, "prompt_n": 32772, "pp": 2155.5, "tg": 66.5}
+{"i": 321, "t": "18:35:42", "job": "lang:40000", "ok": true, "s": 15.85, "err": null, "prompt_n": 32772, "pp": 2148.4, "tg": 73.2}
+{"i": 322, "t": "18:35:43", "job": "picture:colours.png", "ok": true, "s": 1.22, "err": null}
+{"i": 323, "t": "18:35:59", "job": "lang:40000", "ok": true, "s": 15.79, "err": null, "prompt_n": 32772, "pp": 2155.9, "tg": 70.9}
+{"i": 324, "t": "18:36:00", "job": "picture:screenshot.png", "ok": false, "s": 1.46, "err": null}
+{"i": 325, "t": "18:36:05", "job": "agent:task_d:none", "ok": false, "s": 4.41, "err": null, "wall_s": 4.4}
+{"i": 326, "t": "18:36:06", "job": "tool:choose3:off-karte", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 327, "t": "18:36:08", "job": "picture:screenshot.png", "ok": true, "s": 1.75, "err": null}
+{"i": 328, "t": "18:36:13", "job": "agent:task_e:low", "ok": true, "s": 5.67, "err": null, "wall_s": 5.7}
+{"i": 329, "t": "18:36:17", "job": "agent:task_d:low", "ok": true, "s": 3.95, "err": null, "wall_s": 3.9}
+{"i": 330, "t": "18:36:19", "job": "tool:choose3:low-denken", "ok": true, "s": 1.64, "err": null, "verdict": "ok"}
+{"i": 331, "t": "18:36:20", "job": "picture:colours.png", "ok": true, "s": 1.15, "err": null}
+{"i": 332, "t": "18:36:26", "job": "agent:task_d:none", "ok": true, "s": 5.69, "err": null, "wall_s": 5.7}
+{"i": 333, "t": "18:36:27", "job": "picture:colours.png", "ok": true, "s": 1.29, "err": null}
+{"i": 334, "t": "18:36:29", "job": "tool:choose3:low-karte", "ok": true, "s": 1.59, "err": null, "verdict": "ok"}
+{"i": 335, "t": "18:36:50", "job": "agent:task_f:low", "ok": true, "s": 21.4, "err": null, "wall_s": 21.4}
+{"i": 336, "t": "18:36:54", "job": "agent:task_g:low", "ok": true, "s": 4.1, "err": null, "wall_s": 4.1}
+{"i": 337, "t": "18:36:56", "job": "picture:screenshot.png", "ok": true, "s": 1.83, "err": null}
+{"i": 338, "t": "18:36:57", "job": "tool:weather1:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 339, "t": "18:37:02", "job": "agent:task_c:none", "ok": true, "s": 5.41, "err": null, "wall_s": 5.4}
+{"i": 340, "t": "18:37:03", "job": "tool:weather1:off-karte", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 341, "t": "18:37:04", "job": "tool:choose3:off-karte", "ok": true, "s": 0.96, "err": null, "verdict": "ok"}
+{"i": 342, "t": "18:37:09", "job": "agent:task_e:low", "ok": true, "s": 5.22, "err": null, "wall_s": 5.2}
+{"i": 343, "t": "18:37:31", "job": "agent:task_f:none", "ok": true, "s": 22.02, "err": null, "wall_s": 22.0}
+{"i": 344, "t": "18:37:34", "job": "agent:task_b:none", "ok": true, "s": 2.24, "err": null, "wall_s": 2.2}
+{"i": 345, "t": "18:37:37", "job": "agent:task_i:none", "ok": false, "s": 3.14, "err": null, "wall_s": 3.1}
+{"i": 346, "t": "18:37:40", "job": "agent:task_c:none", "ok": true, "s": 3.46, "err": null, "wall_s": 3.5}
+{"i": 347, "t": "18:37:42", "job": "tool:choose3:low-karte", "ok": true, "s": 1.33, "err": null, "verdict": "ok"}
+{"i": 348, "t": "18:37:43", "job": "picture:invoice.png", "ok": true, "s": 1.81, "err": null}
+{"i": 349, "t": "18:37:44", "job": "tool:choose3:off-t02", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 350, "t": "18:38:04", "job": "agent:task_e:low", "ok": true, "s": 19.3, "err": null, "wall_s": 19.3}
+{"i": 351, "t": "18:38:08", "job": "agent:task_d:low", "ok": true, "s": 4.58, "err": null, "wall_s": 4.6}
+{"i": 352, "t": "18:38:10", "job": "tool:choose3:low-karte", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 353, "t": "18:38:10", "job": "tool:weather1:off-t02", "ok": true, "s": 0.84, "err": null, "verdict": "ok"}
+{"i": 354, "t": "18:38:15", "job": "agent:task_c:low", "ok": true, "s": 5.09, "err": null, "wall_s": 5.1}
+{"i": 355, "t": "18:38:22", "job": "agent:task_c:none", "ok": true, "s": 6.79, "err": null, "wall_s": 6.8}
+{"i": 356, "t": "18:38:23", "job": "picture:colours.png", "ok": true, "s": 1.22, "err": null}
+{"i": 357, "t": "18:38:28", "job": "agent:task_d:low", "ok": true, "s": 4.03, "err": null, "wall_s": 4.0}
+{"i": 358, "t": "18:38:29", "job": "picture:screenshot.png", "ok": true, "s": 1.83, "err": null}
+{"i": 359, "t": "18:38:30", "job": "tool:weather1:off-t02", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 360, "t": "18:38:32", "job": "tool:weather1:low-karte", "ok": true, "s": 1.33, "err": null, "verdict": "ok"}
+{"i": 361, "t": "18:38:32", "job": "tool:weather1:off-karte", "ok": true, "s": 0.84, "err": null, "verdict": "ok"}
+{"i": 362, "t": "18:38:34", "job": "picture:screenshot.png", "ok": true, "s": 1.73, "err": null}
+{"i": 363, "t": "18:39:22", "job": "lang:117000", "ok": true, "s": 48.16, "err": null, "prompt_n": 95689, "pp": 2014.6, "tg": 65.6}
+{"i": 364, "t": "18:39:28", "job": "agent:task_h:none", "ok": true, "s": 5.73, "err": null, "wall_s": 5.7}
+{"i": 365, "t": "18:39:29", "job": "picture:colours.png", "ok": true, "s": 1.24, "err": null}
+{"i": 366, "t": "18:39:51", "job": "agent:task_f:low", "ok": true, "s": 21.34, "err": null, "wall_s": 21.3}
+{"i": 367, "t": "18:39:54", "job": "agent:task_e:none", "ok": true, "s": 3.21, "err": null, "wall_s": 3.2}
+{"i": 368, "t": "18:39:58", "job": "agent:task_a:none", "ok": true, "s": 4.4, "err": null, "wall_s": 4.4}
+{"i": 369, "t": "18:40:00", "job": "agent:task_b:none", "ok": true, "s": 2.14, "err": null, "wall_s": 2.1}
+{"i": 370, "t": "18:40:05", "job": "agent:task_b:low", "ok": true, "s": 4.29, "err": null, "wall_s": 4.3}
+{"i": 371, "t": "18:40:10", "job": "agent:task_c:low", "ok": true, "s": 5.19, "err": null, "wall_s": 5.2}
+{"i": 372, "t": "18:40:14", "job": "agent:task_d:low", "ok": true, "s": 3.74, "err": null, "wall_s": 3.7}
+{"i": 373, "t": "18:40:15", "job": "agent:task_b:low", "ok": true, "s": 1.27, "err": null, "wall_s": 1.3}
+{"i": 374, "t": "18:40:34", "job": "agent:task_f:low", "ok": true, "s": 19.54, "err": null, "wall_s": 19.5}
+{"i": 375, "t": "18:40:50", "job": "lang:40000", "ok": true, "s": 16.03, "err": null, "prompt_n": 32772, "pp": 2131.3, "tg": 66.6}
+{"i": 376, "t": "18:41:06", "job": "lang:40000", "ok": true, "s": 15.83, "err": null, "prompt_n": 32772, "pp": 2148.4, "tg": 72.8}
+{"i": 377, "t": "18:41:10", "job": "agent:task_i:low", "ok": true, "s": 3.79, "err": null, "wall_s": 3.8}
+{"i": 378, "t": "18:41:12", "job": "picture:screenshot.png", "ok": true, "s": 1.76, "err": null}
+{"i": 379, "t": "18:41:14", "job": "picture:screenshot.png", "ok": true, "s": 2.62, "err": null}
+{"i": 380, "t": "18:41:16", "job": "tool:choose3:low-karte", "ok": true, "s": 1.53, "err": null, "verdict": "ok"}
+{"i": 381, "t": "18:41:32", "job": "lang:40000", "ok": true, "s": 15.86, "err": null, "prompt_n": 32772, "pp": 2151.9, "tg": 65.7}
+{"i": 382, "t": "18:41:38", "job": "agent:task_c:none", "ok": true, "s": 6.68, "err": null, "wall_s": 6.7}
+{"i": 383, "t": "18:41:40", "job": "tool:weather1:low-karte", "ok": true, "s": 1.21, "err": null, "verdict": "ok"}
+{"i": 384, "t": "18:41:44", "job": "agent:task_d:none", "ok": true, "s": 3.95, "err": null, "wall_s": 3.9}
+{"i": 385, "t": "18:41:45", "job": "tool:choose3:off-karte", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 386, "t": "18:41:51", "job": "agent:task_c:low", "ok": true, "s": 6.4, "err": null, "wall_s": 6.4}
+{"i": 387, "t": "18:41:55", "job": "agent:task_d:low", "ok": true, "s": 4.13, "err": null, "wall_s": 4.1}
+{"i": 388, "t": "18:41:57", "job": "agent:task_b:none", "ok": true, "s": 2.2, "err": null, "wall_s": 2.2}
+{"i": 389, "t": "18:42:01", "job": "agent:task_h:none", "ok": false, "s": 3.28, "err": null, "wall_s": 3.3}
+{"i": 390, "t": "18:42:02", "job": "picture:invoice.png", "ok": true, "s": 1.33, "err": null}
+{"i": 391, "t": "18:42:03", "job": "picture:colours.png", "ok": true, "s": 1.12, "err": null}
+{"i": 392, "t": "18:42:19", "job": "lang:40000", "ok": true, "s": 15.77, "err": null, "prompt_n": 32772, "pp": 2162.7, "tg": 67.6}
+{"i": 393, "t": "18:42:23", "job": "agent:task_g:none", "ok": true, "s": 3.72, "err": null, "wall_s": 3.7}
+{"i": 394, "t": "18:42:39", "job": "lang:40000", "ok": true, "s": 16.05, "err": null, "prompt_n": 32772, "pp": 2138.3, "tg": 65.6}
+{"i": 395, "t": "18:42:45", "job": "agent:task_b:low", "ok": true, "s": 6.14, "err": null, "wall_s": 6.1}
+{"i": 396, "t": "18:42:46", "job": "tool:weather1:off-karte", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 397, "t": "18:42:47", "job": "tool:choose3:off-karte", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 398, "t": "18:42:49", "job": "picture:screenshot.png", "ok": true, "s": 1.73, "err": null}
+{"i": 399, "t": "18:42:50", "job": "picture:screenshot.png", "ok": true, "s": 1.66, "err": null}
+{"i": 400, "t": "18:42:51", "job": "tool:weather1:off-karte", "ok": true, "s": 0.92, "err": null, "verdict": "ok"}
+{"i": 401, "t": "18:42:56", "job": "agent:task_g:low", "ok": true, "s": 5.36, "err": null, "wall_s": 5.4}
+{"i": 402, "t": "18:42:59", "job": "picture:invoice.png", "ok": true, "s": 2.17, "err": null}
+{"i": 403, "t": "18:43:00", "job": "picture:screenshot.png", "ok": true, "s": 1.79, "err": null}
+{"i": 404, "t": "18:43:06", "job": "agent:task_c:none", "ok": true, "s": 5.69, "err": null, "wall_s": 5.7}
+{"i": 405, "t": "18:43:10", "job": "agent:task_d:low", "ok": true, "s": 4.28, "err": null, "wall_s": 4.3}
+{"i": 406, "t": "18:43:14", "job": "agent:task_i:none", "ok": true, "s": 3.57, "err": null, "wall_s": 3.6}
+{"i": 407, "t": "18:43:16", "job": "tool:choose3:low-denken", "ok": true, "s": 1.66, "err": null, "verdict": "ok"}
+{"i": 408, "t": "18:43:19", "job": "agent:task_e:low", "ok": true, "s": 3.39, "err": null, "wall_s": 3.4}
+{"i": 409, "t": "18:43:20", "job": "tool:choose3:low-denken", "ok": true, "s": 1.3, "err": null, "verdict": "ok"}
+{"i": 410, "t": "18:43:22", "job": "tool:choose3:low-karte", "ok": true, "s": 1.57, "err": null, "verdict": "ok"}
+{"i": 411, "t": "18:43:24", "job": "picture:invoice.png", "ok": true, "s": 1.65, "err": null}
+{"i": 412, "t": "18:43:27", "job": "agent:task_i:low", "ok": true, "s": 3.86, "err": null, "wall_s": 3.9}
+{"i": 413, "t": "18:43:33", "job": "agent:task_g:none", "ok": true, "s": 5.16, "err": null, "wall_s": 5.2}
+{"i": 414, "t": "18:43:38", "job": "agent:task_c:none", "ok": true, "s": 5.04, "err": null, "wall_s": 5.0}
+{"i": 415, "t": "18:43:39", "job": "tool:choose3:off-t02", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 416, "t": "18:43:41", "job": "agent:task_b:none", "ok": true, "s": 2.11, "err": null, "wall_s": 2.1}
+{"i": 417, "t": "18:43:43", "job": "agent:task_g:none", "ok": true, "s": 2.3, "err": null, "wall_s": 2.3}
+{"i": 418, "t": "18:43:44", "job": "picture:invoice.png", "ok": true, "s": 1.36, "err": null}
+{"i": 419, "t": "18:44:00", "job": "lang:40000", "ok": true, "s": 15.77, "err": null, "prompt_n": 32772, "pp": 2160.4, "tg": 68.7}
+{"i": 420, "t": "18:44:01", "job": "tool:weather1:low-karte", "ok": true, "s": 1.23, "err": null, "verdict": "ok"}
+{"i": 421, "t": "18:44:21", "job": "agent:task_f:none", "ok": true, "s": 19.29, "err": null, "wall_s": 19.3}
+{"i": 422, "t": "18:44:22", "job": "tool:weather1:off-karte", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 423, "t": "18:44:23", "job": "picture:colours.png", "ok": true, "s": 1.12, "err": null}
+{"i": 424, "t": "18:44:24", "job": "tool:weather1:off-karte", "ok": true, "s": 0.87, "err": null, "verdict": "ok"}
+{"i": 425, "t": "18:44:25", "job": "picture:invoice.png", "ok": true, "s": 1.27, "err": null}
+{"i": 426, "t": "18:44:27", "job": "picture:screenshot.png", "ok": true, "s": 1.72, "err": null}
+{"i": 427, "t": "18:44:31", "job": "agent:task_b:low", "ok": true, "s": 4.39, "err": null, "wall_s": 4.4}
+{"i": 428, "t": "18:44:37", "job": "agent:task_i:none", "ok": true, "s": 5.92, "err": null, "wall_s": 5.9}
+{"i": 429, "t": "18:44:39", "job": "picture:screenshot.png", "ok": true, "s": 1.81, "err": null}
+{"i": 430, "t": "18:44:59", "job": "agent:task_f:low", "ok": true, "s": 19.79, "err": null, "wall_s": 19.8}
+{"i": 431, "t": "18:45:00", "job": "picture:invoice.png", "ok": false, "s": 1.46, "err": null}
+{"i": 432, "t": "18:45:05", "job": "agent:task_c:none", "ok": true, "s": 4.53, "err": null, "wall_s": 4.5}
+{"i": 433, "t": "18:45:06", "job": "picture:colours.png", "ok": true, "s": 1.25, "err": null}
+{"i": 434, "t": "18:45:10", "job": "agent:task_b:low", "ok": true, "s": 4.29, "err": null, "wall_s": 4.3}
+{"i": 435, "t": "18:45:29", "job": "agent:task_f:none", "ok": true, "s": 19.36, "err": null, "wall_s": 19.4}
+{"i": 436, "t": "18:45:31", "job": "picture:invoice.png", "ok": true, "s": 1.96, "err": null}
+{"i": 437, "t": "18:45:34", "job": "agent:task_c:none", "ok": true, "s": 2.7, "err": null, "wall_s": 2.7}
+{"i": 438, "t": "18:45:35", "job": "tool:weather1:off-karte", "ok": true, "s": 0.97, "err": null, "verdict": "ok"}
+{"i": 439, "t": "18:46:23", "job": "lang:117000", "ok": true, "s": 47.95, "err": null, "prompt_n": 95689, "pp": 2013.5, "tg": 61.4}
+{"i": 440, "t": "18:46:24", "job": "tool:weather1:low-denken", "ok": true, "s": 1.39, "err": null, "verdict": "ok"}
+{"i": 441, "t": "18:47:13", "job": "lang:117000", "ok": true, "s": 48.31, "err": null, "prompt_n": 95689, "pp": 2009.4, "tg": 62.5}
+{"i": 442, "t": "18:47:20", "job": "agent:task_a:low", "ok": true, "s": 7.65, "err": null, "wall_s": 7.6}
+{"i": 443, "t": "18:47:21", "job": "tool:weather1:off-t02", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 444, "t": "18:47:41", "job": "agent:task_f:low", "ok": true, "s": 19.39, "err": null, "wall_s": 19.4}
+{"i": 445, "t": "18:47:46", "job": "agent:task_e:none", "ok": true, "s": 5.2, "err": null, "wall_s": 5.2}
+{"i": 446, "t": "18:47:47", "job": "picture:invoice.png", "ok": true, "s": 1.27, "err": null}
+{"i": 447, "t": "18:47:52", "job": "agent:task_c:low", "ok": true, "s": 5.15, "err": null, "wall_s": 5.2}
+{"i": 448, "t": "18:48:14", "job": "agent:task_f:none", "ok": true, "s": 21.53, "err": null, "wall_s": 21.5}
+{"i": 449, "t": "18:48:19", "job": "agent:task_a:none", "ok": true, "s": 5.2, "err": null, "wall_s": 5.2}
+{"i": 450, "t": "18:48:35", "job": "lang:40000", "ok": true, "s": 15.66, "err": null, "prompt_n": 32772, "pp": 2146.1, "tg": 62.6}
+{"i": 451, "t": "18:48:39", "job": "agent:task_g:low", "ok": true, "s": 3.95, "err": null, "wall_s": 4.0}
+{"i": 452, "t": "18:48:41", "job": "agent:task_b:low", "ok": true, "s": 2.56, "err": null, "wall_s": 2.6}
+{"i": 453, "t": "18:49:29", "job": "lang:117000", "ok": true, "s": 48.15, "err": null, "prompt_n": 95689, "pp": 2005.5, "tg": 60.1}
+{"i": 454, "t": "18:49:33", "job": "agent:task_d:none", "ok": true, "s": 3.66, "err": null, "wall_s": 3.7}
+{"i": 455, "t": "18:49:39", "job": "agent:task_e:low", "ok": true, "s": 6.32, "err": null, "wall_s": 6.3}
+{"i": 456, "t": "18:49:40", "job": "tool:weather1:off-karte", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 457, "t": "18:49:42", "job": "picture:screenshot.png", "ok": true, "s": 1.7, "err": null}
+{"i": 458, "t": "18:49:44", "job": "agent:task_d:none", "ok": true, "s": 2.16, "err": null, "wall_s": 2.2}
+{"i": 459, "t": "18:49:49", "job": "agent:task_b:low", "ok": true, "s": 4.42, "err": null, "wall_s": 4.4}
+{"i": 460, "t": "18:49:50", "job": "picture:invoice.png", "ok": true, "s": 1.29, "err": null}
+{"i": 461, "t": "18:49:54", "job": "agent:task_h:low", "ok": true, "s": 3.91, "err": null, "wall_s": 3.9}
+{"i": 462, "t": "18:49:57", "job": "agent:task_h:none", "ok": true, "s": 3.5, "err": null, "wall_s": 3.5}
+{"i": 463, "t": "18:50:01", "job": "agent:task_h:low", "ok": true, "s": 3.08, "err": null, "wall_s": 3.1}
+{"i": 464, "t": "18:50:04", "job": "agent:task_c:none", "ok": true, "s": 3.84, "err": null, "wall_s": 3.8}
+{"i": 465, "t": "18:50:08", "job": "agent:task_e:low", "ok": true, "s": 3.52, "err": null, "wall_s": 3.5}
+{"i": 466, "t": "18:50:12", "job": "agent:task_a:none", "ok": true, "s": 4.09, "err": null, "wall_s": 4.1}
+{"i": 467, "t": "18:50:13", "job": "agent:task_h:none", "ok": false, "s": 1.04, "err": null, "wall_s": 1.0}
+{"i": 468, "t": "18:50:29", "job": "lang:40000", "ok": true, "s": 15.85, "err": null, "prompt_n": 32772, "pp": 2154.5, "tg": 65.4}
+{"i": 469, "t": "18:50:30", "job": "tool:choose3:off-karte", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 470, "t": "18:51:18", "job": "lang:117000", "ok": true, "s": 47.92, "err": null, "prompt_n": 95689, "pp": 2014.0, "tg": 64.0}
+{"i": 471, "t": "18:51:24", "job": "agent:task_g:low", "ok": true, "s": 6.11, "err": null, "wall_s": 6.1}
+{"i": 472, "t": "18:51:25", "job": "tool:weather1:low-denken", "ok": true, "s": 1.22, "err": null, "verdict": "ok"}
+{"i": 473, "t": "18:51:30", "job": "agent:task_g:none", "ok": true, "s": 5.18, "err": null, "wall_s": 5.2}
+{"i": 474, "t": "18:51:34", "job": "agent:task_a:none", "ok": true, "s": 3.93, "err": null, "wall_s": 3.9}
+{"i": 475, "t": "18:51:36", "job": "picture:screenshot.png", "ok": true, "s": 1.81, "err": null}
+{"i": 476, "t": "18:51:39", "job": "picture:screenshot.png", "ok": true, "s": 3.28, "err": null}
+{"i": 477, "t": "18:51:46", "job": "agent:task_b:low", "ok": true, "s": 6.14, "err": null, "wall_s": 6.1}
+{"i": 478, "t": "18:51:47", "job": "picture:colours.png", "ok": true, "s": 1.26, "err": null}
+{"i": 479, "t": "18:52:03", "job": "lang:40000", "ok": true, "s": 15.8, "err": null, "prompt_n": 32772, "pp": 2158.1, "tg": 67.3}
+{"i": 480, "t": "18:52:51", "job": "lang:117000", "ok": true, "s": 48.1, "err": null, "prompt_n": 95689, "pp": 2015.4, "tg": 70.6}
+{"i": 481, "t": "18:52:52", "job": "picture:colours.png", "ok": true, "s": 1.4, "err": null}
+{"i": 482, "t": "18:52:53", "job": "tool:choose3:low-karte", "ok": true, "s": 1.23, "err": null, "verdict": "ok"}
+{"i": 483, "t": "18:52:57", "job": "agent:task_b:none", "ok": true, "s": 3.94, "err": null, "wall_s": 3.9}
+{"i": 484, "t": "18:53:03", "job": "agent:task_g:low", "ok": true, "s": 5.84, "err": null, "wall_s": 5.8}
+{"i": 485, "t": "18:53:07", "job": "agent:task_b:low", "ok": true, "s": 4.26, "err": null, "wall_s": 4.3}
+{"i": 486, "t": "18:53:08", "job": "tool:choose3:off-t02", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 487, "t": "18:53:24", "job": "lang:40000", "ok": true, "s": 15.82, "err": null, "prompt_n": 32772, "pp": 2157.4, "tg": 66.5}
+{"i": 488, "t": "18:53:31", "job": "agent:task_e:low", "ok": true, "s": 6.88, "err": null, "wall_s": 6.9}
+{"i": 489, "t": "18:53:37", "job": "agent:task_d:none", "ok": true, "s": 5.38, "err": null, "wall_s": 5.4}
+{"i": 490, "t": "18:53:38", "job": "tool:choose3:low-denken", "ok": true, "s": 1.78, "err": null, "verdict": "ok"}
+{"i": 491, "t": "18:53:42", "job": "agent:task_g:low", "ok": true, "s": 3.88, "err": null, "wall_s": 3.9}
+{"i": 492, "t": "18:53:43", "job": "tool:weather1:off-karte", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 493, "t": "18:53:44", "job": "tool:weather1:off-t02", "ok": true, "s": 0.83, "err": null, "verdict": "ok"}
+{"i": 494, "t": "18:53:48", "job": "agent:task_h:low", "ok": true, "s": 4.06, "err": null, "wall_s": 4.1}
+{"i": 495, "t": "18:53:53", "job": "agent:task_i:none", "ok": true, "s": 5.28, "err": null, "wall_s": 5.3}
+{"i": 496, "t": "18:53:55", "job": "agent:task_i:none", "ok": true, "s": 1.71, "err": null, "wall_s": 1.7}
+{"i": 497, "t": "18:53:56", "job": "tool:weather1:off-t02", "ok": true, "s": 0.95, "err": null, "verdict": "ok"}
+{"i": 498, "t": "18:54:16", "job": "agent:task_f:low", "ok": true, "s": 19.46, "err": null, "wall_s": 19.5}
+{"i": 499, "t": "18:54:17", "job": "tool:weather1:low-karte", "ok": true, "s": 1.24, "err": null, "verdict": "ok"}
+{"i": 500, "t": "18:54:33", "job": "lang:40000", "ok": true, "s": 15.84, "err": null, "prompt_n": 32772, "pp": 2154.2, "tg": 66.1}
+{"i": 501, "t": "18:54:48", "job": "lang:40000", "ok": true, "s": 15.63, "err": null, "prompt_n": 32772, "pp": 2144.4, "tg": 69.9}
+{"i": 502, "t": "18:54:52", "job": "agent:task_g:low", "ok": true, "s": 3.97, "err": null, "wall_s": 4.0}
+{"i": 503, "t": "18:54:58", "job": "agent:task_a:none", "ok": true, "s": 5.31, "err": null, "wall_s": 5.3}
+{"i": 504, "t": "18:54:59", "job": "picture:screenshot.png", "ok": false, "s": 1.43, "err": null}
+{"i": 505, "t": "18:55:00", "job": "tool:choose3:off-t02", "ok": true, "s": 0.97, "err": null, "verdict": "ok"}
+{"i": 506, "t": "18:55:01", "job": "tool:choose3:low-karte", "ok": true, "s": 1.56, "err": null, "verdict": "ok"}
+{"i": 507, "t": "18:55:03", "job": "tool:choose3:low-denken", "ok": true, "s": 1.49, "err": null, "verdict": "ok"}
+{"i": 508, "t": "18:55:07", "job": "agent:task_d:none", "ok": true, "s": 3.66, "err": null, "wall_s": 3.7}
+{"i": 509, "t": "18:55:08", "job": "tool:weather1:off-karte", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 510, "t": "18:55:23", "job": "lang:40000", "ok": true, "s": 15.83, "err": null, "prompt_n": 32772, "pp": 2155.7, "tg": 66.1}
+{"i": 511, "t": "18:55:25", "job": "tool:choose3:low-denken", "ok": true, "s": 1.32, "err": null, "verdict": "ok"}
+{"i": 512, "t": "18:55:41", "job": "lang:40000", "ok": true, "s": 15.82, "err": null, "prompt_n": 32772, "pp": 2153.5, "tg": 69.0}
+{"i": 513, "t": "18:55:56", "job": "lang:40000", "ok": true, "s": 15.8, "err": null, "prompt_n": 32772, "pp": 2151.5, "tg": 73.5}
+{"i": 514, "t": "18:56:00", "job": "agent:task_b:none", "ok": true, "s": 4.04, "err": null, "wall_s": 4.0}
+{"i": 515, "t": "18:56:04", "job": "agent:task_g:none", "ok": true, "s": 3.08, "err": null, "wall_s": 3.1}
+{"i": 516, "t": "18:56:04", "job": "tool:weather1:off-t02", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 517, "t": "18:56:05", "job": "tool:choose3:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 518, "t": "18:56:06", "job": "tool:weather1:off-karte", "ok": true, "s": 0.82, "err": null, "verdict": "ok"}
+{"i": 519, "t": "18:56:54", "job": "lang:117000", "ok": true, "s": 48.26, "err": null, "prompt_n": 95689, "pp": 2011.3, "tg": 63.8}
+{"i": 520, "t": "18:56:56", "job": "picture:screenshot.png", "ok": true, "s": 1.99, "err": null}
+{"i": 521, "t": "18:57:02", "job": "agent:task_h:none", "ok": false, "s": 5.53, "err": null, "wall_s": 5.5}
+{"i": 522, "t": "18:57:18", "job": "lang:40000", "ok": true, "s": 15.93, "err": null, "prompt_n": 32772, "pp": 2149.3, "tg": 63.7}
+{"i": 523, "t": "18:57:39", "job": "agent:task_f:low", "ok": true, "s": 21.43, "err": null, "wall_s": 21.4}
+{"i": 524, "t": "18:57:41", "job": "picture:invoice.png", "ok": true, "s": 2.12, "err": null}
+{"i": 525, "t": "18:57:43", "job": "picture:colours.png", "ok": true, "s": 1.14, "err": null}
+{"i": 526, "t": "18:57:44", "job": "picture:invoice.png", "ok": true, "s": 1.53, "err": null}
+{"i": 527, "t": "18:57:46", "job": "picture:screenshot.png", "ok": true, "s": 1.72, "err": null}
+{"i": 528, "t": "18:57:48", "job": "picture:screenshot.png", "ok": true, "s": 1.69, "err": null}
+{"i": 529, "t": "18:57:49", "job": "picture:screenshot.png", "ok": true, "s": 1.65, "err": null}
+{"i": 530, "t": "18:57:51", "job": "picture:screenshot.png", "ok": true, "s": 1.69, "err": null}
+{"i": 531, "t": "18:57:52", "job": "picture:colours.png", "ok": true, "s": 1.14, "err": null}
+{"i": 532, "t": "18:57:53", "job": "picture:invoice.png", "ok": true, "s": 1.29, "err": null}
+{"i": 533, "t": "18:58:00", "job": "agent:task_a:low", "ok": true, "s": 6.45, "err": null, "wall_s": 6.4}
+{"i": 534, "t": "18:58:04", "job": "agent:task_h:low", "ok": true, "s": 3.73, "err": null, "wall_s": 3.7}
+{"i": 535, "t": "18:58:05", "job": "tool:choose3:off-karte", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 536, "t": "18:58:06", "job": "tool:weather1:low-denken", "ok": true, "s": 1.48, "err": null, "verdict": "ok"}
+{"i": 537, "t": "18:58:07", "job": "picture:screenshot.png", "ok": false, "s": 1.44, "err": null}
+{"i": 538, "t": "18:58:09", "job": "tool:choose3:low-karte", "ok": true, "s": 1.2, "err": null, "verdict": "ok"}
+{"i": 539, "t": "18:58:10", "job": "tool:weather1:off-karte", "ok": true, "s": 0.86, "err": null, "verdict": "ok"}
+{"i": 540, "t": "18:58:10", "job": "tool:weather1:off-t02", "ok": true, "s": 0.84, "err": null, "verdict": "ok"}
+{"i": 541, "t": "18:58:12", "job": "picture:invoice.png", "ok": true, "s": 1.82, "err": null}
+{"i": 542, "t": "18:58:13", "job": "tool:choose3:off-t02", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 543, "t": "18:58:15", "job": "picture:screenshot.png", "ok": true, "s": 1.73, "err": null}
+{"i": 544, "t": "18:58:36", "job": "agent:task_f:none", "ok": true, "s": 21.14, "err": null, "wall_s": 21.1}
+{"i": 545, "t": "18:58:38", "job": "picture:invoice.png", "ok": true, "s": 1.76, "err": null}
+{"i": 546, "t": "18:59:26", "job": "lang:117000", "ok": true, "s": 48.13, "err": null, "prompt_n": 95689, "pp": 2015.5, "tg": 67.0}
+{"i": 547, "t": "18:59:32", "job": "agent:task_g:low", "ok": true, "s": 6.03, "err": null, "wall_s": 6.0}
+{"i": 548, "t": "18:59:33", "job": "tool:choose3:off-karte", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 549, "t": "18:59:34", "job": "picture:colours.png", "ok": true, "s": 1.13, "err": null}
+{"i": 550, "t": "18:59:41", "job": "agent:task_d:none", "ok": true, "s": 6.49, "err": null, "wall_s": 6.5}
+{"i": 551, "t": "18:59:42", "job": "tool:weather1:off-karte", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 552, "t": "18:59:43", "job": "tool:choose3:off-karte", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 553, "t": "18:59:44", "job": "tool:choose3:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 554, "t": "18:59:49", "job": "agent:task_i:low", "ok": true, "s": 5.52, "err": null, "wall_s": 5.5}
+{"i": 555, "t": "18:59:51", "job": "picture:invoice.png", "ok": true, "s": 1.92, "err": null}
+{"i": 556, "t": "19:00:12", "job": "agent:task_f:none", "ok": true, "s": 21.37, "err": null, "wall_s": 21.4}
+{"i": 557, "t": "19:00:16", "job": "agent:task_a:none", "ok": true, "s": 4.0, "err": null, "wall_s": 4.0}
+{"i": 558, "t": "19:00:18", "job": "picture:colours.png", "ok": true, "s": 1.22, "err": null}
+{"i": 559, "t": "19:00:21", "job": "agent:task_d:low", "ok": true, "s": 3.67, "err": null, "wall_s": 3.7}
+{"i": 560, "t": "19:00:23", "job": "picture:screenshot.png", "ok": true, "s": 1.76, "err": null}
+{"i": 561, "t": "19:00:25", "job": "picture:screenshot.png", "ok": true, "s": 1.66, "err": null}
+{"i": 562, "t": "19:00:26", "job": "picture:colours.png", "ok": true, "s": 1.13, "err": null}
+{"i": 563, "t": "19:00:27", "job": "tool:weather1:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 564, "t": "19:00:28", "job": "picture:colours.png", "ok": true, "s": 1.1, "err": null}
+{"i": 565, "t": "19:00:29", "job": "picture:colours.png", "ok": true, "s": 1.07, "err": null}
+{"i": 566, "t": "19:00:35", "job": "agent:task_d:low", "ok": true, "s": 6.15, "err": null, "wall_s": 6.2}
+{"i": 567, "t": "19:00:54", "job": "agent:task_f:low", "ok": true, "s": 19.4, "err": null, "wall_s": 19.4}
+{"i": 568, "t": "19:00:59", "job": "agent:task_g:low", "ok": true, "s": 4.2, "err": null, "wall_s": 4.2}
+{"i": 569, "t": "19:01:04", "job": "agent:task_i:none", "ok": true, "s": 4.96, "err": null, "wall_s": 5.0}
+{"i": 570, "t": "19:01:05", "job": "picture:invoice.png", "ok": true, "s": 1.7, "err": null}
+{"i": 571, "t": "19:01:16", "job": "agent:task_e:low", "ok": true, "s": 10.86, "err": null, "wall_s": 10.9}
+{"i": 572, "t": "19:01:18", "job": "picture:screenshot.png", "ok": false, "s": 1.55, "err": null}
+{"i": 573, "t": "19:01:19", "job": "tool:choose3:off-karte", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 574, "t": "19:01:21", "job": "agent:task_b:none", "ok": true, "s": 2.1, "err": null, "wall_s": 2.1}
+{"i": 575, "t": "19:01:22", "job": "tool:choose3:off-karte", "ok": true, "s": 1.02, "err": null, "verdict": "ok"}
+{"i": 576, "t": "19:01:23", "job": "tool:weather1:off-karte", "ok": true, "s": 0.83, "err": null, "verdict": "ok"}
+{"i": 577, "t": "19:01:28", "job": "agent:task_g:low", "ok": true, "s": 5.79, "err": null, "wall_s": 5.8}
+{"i": 578, "t": "19:01:30", "job": "tool:choose3:off-karte", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 579, "t": "19:01:32", "job": "agent:task_g:low", "ok": true, "s": 2.85, "err": null, "wall_s": 2.8}
+{"i": 580, "t": "19:01:39", "job": "agent:task_h:none", "ok": true, "s": 6.15, "err": null, "wall_s": 6.1}
+{"i": 581, "t": "19:01:41", "job": "picture:invoice.png", "ok": true, "s": 2.05, "err": null}
+{"i": 582, "t": "19:01:45", "job": "agent:task_a:none", "ok": true, "s": 4.35, "err": null, "wall_s": 4.3}
+{"i": 583, "t": "19:01:49", "job": "picture:invoice.png", "ok": true, "s": 3.7, "err": null}
+{"i": 584, "t": "19:01:52", "job": "agent:task_g:low", "ok": true, "s": 2.96, "err": null, "wall_s": 3.0}
+{"i": 585, "t": "19:01:53", "job": "picture:screenshot.png", "ok": true, "s": 1.82, "err": null}
+{"i": 586, "t": "19:01:57", "job": "agent:task_h:low", "ok": true, "s": 3.78, "err": null, "wall_s": 3.8}
+{"i": 587, "t": "19:01:59", "job": "tool:choose3:low-karte", "ok": true, "s": 1.76, "err": null, "verdict": "ok"}
+{"i": 588, "t": "19:02:47", "job": "lang:117000", "ok": true, "s": 48.33, "err": null, "prompt_n": 95689, "pp": 2008.0, "tg": 63.4}
+{"i": 589, "t": "19:03:03", "job": "lang:40000", "ok": true, "s": 16.05, "err": null, "prompt_n": 32772, "pp": 2121.5, "tg": 72.5}
+{"i": 590, "t": "19:03:51", "job": "lang:117000", "ok": true, "s": 48.16, "err": null, "prompt_n": 95689, "pp": 2012.7, "tg": 71.1}
+{"i": 591, "t": "19:03:53", "job": "tool:choose3:low-denken", "ok": true, "s": 1.94, "err": null, "verdict": "ok"}
+{"i": 592, "t": "19:03:57", "job": "agent:task_b:none", "ok": true, "s": 3.96, "err": null, "wall_s": 4.0}
+{"i": 593, "t": "19:04:01", "job": "agent:task_g:none", "ok": true, "s": 3.21, "err": null, "wall_s": 3.2}
+{"i": 594, "t": "19:04:02", "job": "tool:choose3:off-t02", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 595, "t": "19:04:06", "job": "agent:task_c:none", "ok": true, "s": 4.18, "err": null, "wall_s": 4.2}
+{"i": 596, "t": "19:04:07", "job": "tool:choose3:low-karte", "ok": true, "s": 1.58, "err": null, "verdict": "ok"}
+{"i": 597, "t": "19:04:13", "job": "agent:task_e:low", "ok": true, "s": 5.61, "err": null, "wall_s": 5.6}
+{"i": 598, "t": "19:04:17", "job": "agent:task_a:none", "ok": true, "s": 4.23, "err": null, "wall_s": 4.2}
+{"i": 599, "t": "19:04:21", "job": "agent:task_g:none", "ok": true, "s": 3.35, "err": null, "wall_s": 3.3}
+{"i": 600, "t": "19:04:23", "job": "agent:task_g:none", "ok": true, "s": 2.6, "err": null, "wall_s": 2.6}
+{"i": 601, "t": "19:04:24", "job": "tool:weather1:low-denken", "ok": true, "s": 1.11, "err": null, "verdict": "ok"}
+{"i": 602, "t": "19:04:27", "job": "agent:task_b:low", "ok": true, "s": 2.46, "err": null, "wall_s": 2.5}
+{"i": 603, "t": "19:04:30", "job": "agent:task_d:none", "ok": true, "s": 3.45, "err": null, "wall_s": 3.5}
+{"i": 604, "t": "19:04:34", "job": "agent:task_h:none", "ok": false, "s": 3.52, "err": null, "wall_s": 3.5}
+{"i": 605, "t": "19:04:36", "job": "agent:task_d:none", "ok": true, "s": 2.22, "err": null, "wall_s": 2.2}
+{"i": 606, "t": "19:04:56", "job": "agent:task_f:low", "ok": true, "s": 19.57, "err": null, "wall_s": 19.6}
+{"i": 607, "t": "19:04:57", "job": "tool:weather1:low-karte", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 608, "t": "19:04:58", "job": "tool:weather1:off-t02", "ok": true, "s": 0.84, "err": null, "verdict": "ok"}
+{"i": 609, "t": "19:04:59", "job": "tool:choose3:low-denken", "ok": true, "s": 1.5, "err": null, "verdict": "ok"}
+{"i": 610, "t": "19:05:01", "job": "picture:screenshot.png", "ok": true, "s": 1.77, "err": null}
+{"i": 611, "t": "19:05:49", "job": "lang:117000", "ok": true, "s": 48.16, "err": null, "prompt_n": 95689, "pp": 2014.3, "tg": 66.1}
+{"i": 612, "t": "19:05:51", "job": "tool:weather1:low-karte", "ok": true, "s": 1.4, "err": null, "verdict": "ok"}
+{"i": 613, "t": "19:06:12", "job": "agent:task_f:none", "ok": true, "s": 21.18, "err": null, "wall_s": 21.2}
+{"i": 614, "t": "19:06:13", "job": "agent:task_f:none", "ok": true, "s": 0.99, "err": null, "wall_s": 1.0}
+{"i": 615, "t": "19:06:14", "job": "tool:choose3:off-t02", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 616, "t": "19:06:15", "job": "agent:task_f:none", "ok": true, "s": 0.94, "err": null, "wall_s": 0.9}
+{"i": 617, "t": "19:06:21", "job": "agent:task_c:low", "ok": true, "s": 6.45, "err": null, "wall_s": 6.5}
+{"i": 618, "t": "19:06:26", "job": "agent:task_a:low", "ok": true, "s": 4.53, "err": null, "wall_s": 4.5}
+{"i": 619, "t": "19:07:14", "job": "lang:117000", "ok": true, "s": 48.39, "err": null, "prompt_n": 95689, "pp": 2005.5, "tg": 64.4}
+{"i": 620, "t": "19:07:15", "job": "tool:weather1:low-denken", "ok": true, "s": 1.25, "err": null, "verdict": "ok"}
+{"i": 621, "t": "19:07:16", "job": "tool:choose3:low-karte", "ok": true, "s": 1.2, "err": null, "verdict": "ok"}
+{"i": 622, "t": "19:07:19", "job": "agent:task_b:low", "ok": true, "s": 2.58, "err": null, "wall_s": 2.6}
+{"i": 623, "t": "19:07:20", "job": "tool:weather1:off-t02", "ok": true, "s": 0.96, "err": null, "verdict": "ok"}
+{"i": 624, "t": "19:07:24", "job": "agent:task_a:low", "ok": true, "s": 3.71, "err": null, "wall_s": 3.7}
+{"i": 625, "t": "19:07:45", "job": "agent:task_f:none", "ok": true, "s": 21.42, "err": null, "wall_s": 21.4}
+{"i": 626, "t": "19:07:46", "job": "tool:weather1:low-karte", "ok": true, "s": 1.29, "err": null, "verdict": "ok"}
+{"i": 627, "t": "19:07:48", "job": "picture:colours.png", "ok": true, "s": 1.17, "err": null}
+{"i": 628, "t": "19:07:51", "job": "agent:task_a:none", "ok": true, "s": 3.66, "err": null, "wall_s": 3.7}
+{"i": 629, "t": "19:07:53", "job": "picture:invoice.png", "ok": true, "s": 1.61, "err": null}
+{"i": 630, "t": "19:07:56", "job": "agent:task_d:none", "ok": true, "s": 3.31, "err": null, "wall_s": 3.3}
+{"i": 631, "t": "19:08:12", "job": "lang:40000", "ok": true, "s": 15.92, "err": null, "prompt_n": 32772, "pp": 2144.3, "tg": 65.6}
+{"i": 632, "t": "19:08:18", "job": "agent:task_h:low", "ok": true, "s": 5.61, "err": null, "wall_s": 5.6}
+{"i": 633, "t": "19:08:20", "job": "agent:task_b:low", "ok": true, "s": 2.61, "err": null, "wall_s": 2.6}
+{"i": 634, "t": "19:08:36", "job": "lang:40000", "ok": true, "s": 15.83, "err": null, "prompt_n": 32772, "pp": 2155.1, "tg": 66.5}
+{"i": 635, "t": "19:08:42", "job": "agent:task_e:low", "ok": true, "s": 5.53, "err": null, "wall_s": 5.5}
+{"i": 636, "t": "19:08:43", "job": "picture:colours.png", "ok": true, "s": 1.24, "err": null}
+{"i": 637, "t": "19:08:44", "job": "tool:choose3:low-karte", "ok": true, "s": 1.29, "err": null, "verdict": "ok"}
+{"i": 638, "t": "19:08:51", "job": "agent:task_c:none", "ok": true, "s": 6.3, "err": null, "wall_s": 6.3}
+{"i": 639, "t": "19:08:52", "job": "tool:choose3:low-karte", "ok": true, "s": 1.86, "err": null, "verdict": "ok"}
+{"i": 640, "t": "19:08:57", "job": "agent:task_c:low", "ok": true, "s": 4.17, "err": null, "wall_s": 4.2}
+{"i": 641, "t": "19:08:58", "job": "tool:choose3:off-karte", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 642, "t": "19:09:02", "job": "agent:task_a:low", "ok": true, "s": 4.59, "err": null, "wall_s": 4.6}
+{"i": 643, "t": "19:09:06", "job": "agent:task_c:low", "ok": true, "s": 3.54, "err": null, "wall_s": 3.5}
+{"i": 644, "t": "19:09:08", "job": "agent:task_b:low", "ok": true, "s": 2.54, "err": null, "wall_s": 2.5}
+{"i": 645, "t": "19:09:14", "job": "agent:task_a:none", "ok": true, "s": 6.07, "err": null, "wall_s": 6.1}
+{"i": 646, "t": "19:09:16", "job": "picture:colours.png", "ok": true, "s": 1.26, "err": null}
+{"i": 647, "t": "19:09:19", "job": "agent:task_a:low", "ok": true, "s": 3.81, "err": null, "wall_s": 3.8}
+{"i": 648, "t": "19:10:08", "job": "lang:117000", "ok": true, "s": 48.1, "err": null, "prompt_n": 95689, "pp": 2007.5, "tg": 59.9}
+{"i": 649, "t": "19:10:27", "job": "agent:task_f:low", "ok": true, "s": 19.66, "err": null, "wall_s": 19.7}
+{"i": 650, "t": "19:10:29", "job": "picture:invoice.png", "ok": true, "s": 2.04, "err": null}
+{"i": 651, "t": "19:10:33", "job": "agent:task_e:low", "ok": true, "s": 3.89, "err": null, "wall_s": 3.9}
+{"i": 652, "t": "19:10:38", "job": "agent:task_e:none", "ok": true, "s": 4.95, "err": null, "wall_s": 4.9}
+{"i": 653, "t": "19:10:40", "job": "picture:screenshot.png", "ok": true, "s": 1.82, "err": null}
+{"i": 654, "t": "19:10:42", "job": "agent:task_b:none", "ok": true, "s": 2.15, "err": null, "wall_s": 2.2}
+{"i": 655, "t": "19:10:44", "job": "agent:task_g:none", "ok": false, "s": 2.12, "err": null, "wall_s": 2.1}
+{"i": 656, "t": "19:10:49", "job": "agent:task_c:low", "ok": true, "s": 4.35, "err": null, "wall_s": 4.3}
+{"i": 657, "t": "19:10:50", "job": "picture:colours.png", "ok": true, "s": 1.24, "err": null}
+{"i": 658, "t": "19:10:51", "job": "tool:choose3:low-karte", "ok": true, "s": 1.72, "err": null, "verdict": "ok"}
+{"i": 659, "t": "19:10:52", "job": "tool:weather1:low-denken", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 660, "t": "19:11:08", "job": "lang:40000", "ok": true, "s": 15.86, "err": null, "prompt_n": 32772, "pp": 2152.1, "tg": 65.5}
+{"i": 661, "t": "19:11:15", "job": "agent:task_c:none", "ok": true, "s": 6.35, "err": null, "wall_s": 6.3}
+{"i": 662, "t": "19:11:16", "job": "tool:choose3:low-karte", "ok": true, "s": 1.76, "err": null, "verdict": "ok"}
+{"i": 663, "t": "19:11:32", "job": "lang:40000", "ok": true, "s": 15.86, "err": null, "prompt_n": 32772, "pp": 2153.2, "tg": 65.1}
+{"i": 664, "t": "19:11:38", "job": "agent:task_g:low", "ok": true, "s": 5.49, "err": null, "wall_s": 5.5}
+{"i": 665, "t": "19:11:40", "job": "agent:task_b:low", "ok": true, "s": 2.46, "err": null, "wall_s": 2.5}
+{"i": 666, "t": "19:11:42", "job": "tool:choose3:low-karte", "ok": true, "s": 1.92, "err": null, "verdict": "ok"}
+{"i": 667, "t": "19:11:47", "job": "agent:task_h:none", "ok": false, "s": 4.86, "err": null, "wall_s": 4.9}
+{"i": 668, "t": "19:11:48", "job": "tool:weather1:low-denken", "ok": true, "s": 1.21, "err": null, "verdict": "ok"}
+{"i": 669, "t": "19:12:36", "job": "lang:117000", "ok": true, "s": 48.09, "err": null, "prompt_n": 95689, "pp": 2008.6, "tg": 57.4}
+{"i": 670, "t": "19:12:40", "job": "agent:task_g:none", "ok": true, "s": 3.46, "err": null, "wall_s": 3.5}
+{"i": 671, "t": "19:12:46", "job": "agent:task_c:low", "ok": true, "s": 6.54, "err": null, "wall_s": 6.5}
+{"i": 672, "t": "19:12:51", "job": "agent:task_b:low", "ok": true, "s": 4.48, "err": null, "wall_s": 4.5}
+{"i": 673, "t": "19:12:57", "job": "agent:task_a:low", "ok": true, "s": 6.66, "err": null, "wall_s": 6.7}
+{"i": 674, "t": "19:13:01", "job": "agent:task_d:none", "ok": true, "s": 3.34, "err": null, "wall_s": 3.3}
+{"i": 675, "t": "19:13:20", "job": "agent:task_f:none", "ok": true, "s": 19.26, "err": null, "wall_s": 19.3}
+{"i": 676, "t": "19:13:23", "job": "agent:task_c:none", "ok": true, "s": 3.41, "err": null, "wall_s": 3.4}
+{"i": 677, "t": "19:13:24", "job": "tool:choose3:off-t02", "ok": true, "s": 1.03, "err": null, "verdict": "ok"}
+{"i": 678, "t": "19:13:26", "job": "tool:choose3:low-denken", "ok": true, "s": 1.72, "err": null, "verdict": "ok"}
+{"i": 679, "t": "19:13:29", "job": "agent:task_e:none", "ok": true, "s": 3.07, "err": null, "wall_s": 3.1}
+{"i": 680, "t": "19:13:31", "job": "tool:weather1:low-denken", "ok": true, "s": 1.23, "err": null, "verdict": "ok"}
+{"i": 681, "t": "19:13:36", "job": "agent:task_a:low", "ok": true, "s": 5.32, "err": null, "wall_s": 5.3}
+{"i": 682, "t": "19:13:37", "job": "tool:choose3:off-t02", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 683, "t": "19:13:41", "job": "agent:task_d:none", "ok": true, "s": 4.23, "err": null, "wall_s": 4.2}
+{"i": 684, "t": "19:13:45", "job": "agent:task_i:none", "ok": true, "s": 3.9, "err": null, "wall_s": 3.9}
+{"i": 685, "t": "19:13:46", "job": "tool:choose3:off-t02", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 686, "t": "19:14:34", "job": "lang:117000", "ok": true, "s": 48.04, "err": null, "prompt_n": 95689, "pp": 2010.3, "tg": 59.6}
+{"i": 687, "t": "19:14:35", "job": "tool:weather1:off-t02", "ok": true, "s": 1.13, "err": null, "verdict": "ok"}
+{"i": 688, "t": "19:15:23", "job": "lang:117000", "ok": true, "s": 47.92, "err": null, "prompt_n": 95689, "pp": 2013.7, "tg": 65.4}
+{"i": 689, "t": "19:15:27", "job": "agent:task_g:none", "ok": true, "s": 3.67, "err": null, "wall_s": 3.7}
+{"i": 690, "t": "19:15:43", "job": "lang:40000", "ok": true, "s": 15.72, "err": null, "prompt_n": 32772, "pp": 2138.0, "tg": 61.9}
+{"i": 691, "t": "19:15:48", "job": "agent:task_h:low", "ok": true, "s": 5.96, "err": null, "wall_s": 6.0}
+{"i": 692, "t": "19:16:08", "job": "agent:task_f:none", "ok": true, "s": 19.39, "err": null, "wall_s": 19.4}
+{"i": 693, "t": "19:16:12", "job": "agent:task_i:low", "ok": true, "s": 3.65, "err": null, "wall_s": 3.7}
+{"i": 694, "t": "19:16:13", "job": "picture:invoice.png", "ok": true, "s": 1.37, "err": null}
+{"i": 695, "t": "19:16:33", "job": "agent:task_f:low", "ok": true, "s": 19.75, "err": null, "wall_s": 19.7}
+{"i": 696, "t": "19:16:35", "job": "agent:task_b:none", "ok": true, "s": 2.22, "err": null, "wall_s": 2.2}
+{"i": 697, "t": "19:16:36", "job": "tool:weather1:low-denken", "ok": true, "s": 1.18, "err": null, "verdict": "ok"}
+{"i": 698, "t": "19:16:37", "job": "tool:choose3:off-t02", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 699, "t": "19:16:41", "job": "agent:task_h:low", "ok": true, "s": 3.58, "err": null, "wall_s": 3.6}
+{"i": 700, "t": "19:16:42", "job": "tool:choose3:low-denken", "ok": true, "s": 1.7, "err": null, "verdict": "ok"}
+{"i": 701, "t": "19:16:54", "job": "agent:task_e:low", "ok": true, "s": 11.96, "err": null, "wall_s": 12.0}
+{"i": 702, "t": "19:17:00", "job": "agent:task_i:none", "ok": true, "s": 5.85, "err": null, "wall_s": 5.9}
+{"i": 703, "t": "19:17:03", "job": "agent:task_g:none", "ok": true, "s": 3.14, "err": null, "wall_s": 3.1}
+{"i": 704, "t": "19:17:04", "job": "tool:choose3:off-t02", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 705, "t": "19:17:06", "job": "picture:invoice.png", "ok": true, "s": 1.92, "err": null}
+{"i": 706, "t": "19:17:08", "job": "picture:screenshot.png", "ok": true, "s": 1.71, "err": null}
+{"i": 707, "t": "19:17:12", "job": "agent:task_d:none", "ok": true, "s": 3.7, "err": null, "wall_s": 3.7}
+{"i": 708, "t": "19:17:13", "job": "picture:screenshot.png", "ok": true, "s": 1.87, "err": null}
+{"i": 709, "t": "19:17:14", "job": "tool:weather1:off-t02", "ok": true, "s": 0.89, "err": null, "verdict": "ok"}
+{"i": 710, "t": "19:17:17", "job": "agent:task_g:none", "ok": true, "s": 3.07, "err": null, "wall_s": 3.1}
+{"i": 711, "t": "19:17:18", "job": "tool:weather1:off-karte", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 712, "t": "19:17:19", "job": "tool:weather1:off-karte", "ok": true, "s": 0.83, "err": null, "verdict": "ok"}
+{"i": 713, "t": "19:17:21", "job": "picture:screenshot.png", "ok": true, "s": 1.76, "err": null}
+{"i": 714, "t": "19:17:22", "job": "picture:colours.png", "ok": true, "s": 1.12, "err": null}
+{"i": 715, "t": "19:17:23", "job": "tool:choose3:off-t02", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 716, "t": "19:17:24", "job": "tool:weather1:off-t02", "ok": true, "s": 0.85, "err": null, "verdict": "ok"}
+{"i": 717, "t": "19:17:25", "job": "tool:choose3:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 718, "t": "19:17:30", "job": "agent:task_e:none", "ok": true, "s": 4.85, "err": null, "wall_s": 4.8}
+{"i": 719, "t": "19:17:35", "job": "agent:task_a:low", "ok": true, "s": 5.12, "err": null, "wall_s": 5.1}
+{"i": 720, "t": "19:17:37", "job": "picture:screenshot.png", "ok": true, "s": 1.78, "err": null}
+{"i": 721, "t": "19:17:38", "job": "tool:weather1:off-karte", "ok": true, "s": 0.9, "err": null, "verdict": "ok"}
+{"i": 722, "t": "19:17:39", "job": "picture:invoice.png", "ok": true, "s": 1.61, "err": null}
+{"i": 723, "t": "19:17:43", "job": "agent:task_d:low", "ok": true, "s": 4.06, "err": null, "wall_s": 4.1}
+{"i": 724, "t": "19:17:44", "job": "tool:choose3:off-karte", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 725, "t": "19:17:46", "job": "picture:invoice.png", "ok": true, "s": 1.77, "err": null}
+{"i": 726, "t": "19:17:50", "job": "agent:task_b:low", "ok": true, "s": 4.36, "err": null, "wall_s": 4.4}
+{"i": 727, "t": "19:17:51", "job": "tool:weather1:off-karte", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 728, "t": "19:17:55", "job": "agent:task_b:none", "ok": true, "s": 3.91, "err": null, "wall_s": 3.9}
+{"i": 729, "t": "19:17:59", "job": "agent:task_h:low", "ok": true, "s": 3.49, "err": null, "wall_s": 3.5}
+{"i": 730, "t": "19:18:01", "job": "tool:choose3:low-denken", "ok": true, "s": 1.7, "err": null, "verdict": "ok"}
+{"i": 731, "t": "19:18:02", "job": "tool:choose3:low-denken", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 732, "t": "19:18:03", "job": "tool:choose3:low-karte", "ok": true, "s": 1.16, "err": null, "verdict": "ok"}
+{"i": 733, "t": "19:18:04", "job": "tool:weather1:low-karte", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 734, "t": "19:18:08", "job": "agent:task_b:none", "ok": true, "s": 3.94, "err": null, "wall_s": 3.9}
+{"i": 735, "t": "19:18:14", "job": "agent:task_d:low", "ok": true, "s": 6.0, "err": null, "wall_s": 6.0}
+{"i": 736, "t": "19:18:16", "job": "picture:screenshot.png", "ok": true, "s": 2.05, "err": null}
+{"i": 737, "t": "19:18:17", "job": "tool:choose3:low-denken", "ok": true, "s": 1.16, "err": null, "verdict": "ok"}
+{"i": 738, "t": "19:18:18", "job": "picture:invoice.png", "ok": true, "s": 1.24, "err": null}
+{"i": 739, "t": "19:18:22", "job": "agent:task_e:low", "ok": true, "s": 3.68, "err": null, "wall_s": 3.7}
+{"i": 740, "t": "19:18:24", "job": "tool:choose3:low-karte", "ok": true, "s": 1.89, "err": null, "verdict": "ok"}
+{"i": 741, "t": "19:18:26", "job": "picture:screenshot.png", "ok": true, "s": 1.77, "err": null}
+{"i": 742, "t": "19:19:14", "job": "lang:117000", "ok": true, "s": 48.1, "err": null, "prompt_n": 95689, "pp": 2017.0, "tg": 66.0}
+{"i": 743, "t": "19:19:19", "job": "agent:task_g:none", "ok": true, "s": 5.49, "err": null, "wall_s": 5.5}
+{"i": 744, "t": "19:19:21", "job": "tool:choose3:low-denken", "ok": true, "s": 1.73, "err": null, "verdict": "ok"}
+{"i": 745, "t": "19:19:25", "job": "agent:task_c:none", "ok": true, "s": 4.13, "err": null, "wall_s": 4.1}
+{"i": 746, "t": "19:19:27", "job": "agent:task_g:none", "ok": true, "s": 2.27, "err": null, "wall_s": 2.3}
+{"i": 747, "t": "19:19:49", "job": "agent:task_f:low", "ok": true, "s": 21.41, "err": null, "wall_s": 21.4}
+{"i": 748, "t": "19:19:51", "job": "picture:invoice.png", "ok": true, "s": 2.06, "err": null}
+{"i": 749, "t": "19:19:55", "job": "agent:task_b:low", "ok": true, "s": 4.37, "err": null, "wall_s": 4.4}
+{"i": 750, "t": "19:20:01", "job": "agent:task_a:low", "ok": true, "s": 5.39, "err": null, "wall_s": 5.4}
+{"i": 751, "t": "19:20:02", "job": "agent:task_b:low", "ok": true, "s": 1.22, "err": null, "wall_s": 1.2}
+{"i": 752, "t": "19:20:05", "job": "agent:task_a:low", "ok": true, "s": 3.15, "err": null, "wall_s": 3.1}
+{"i": 753, "t": "19:20:11", "job": "agent:task_d:none", "ok": true, "s": 5.75, "err": null, "wall_s": 5.7}
+{"i": 754, "t": "19:20:30", "job": "agent:task_f:low", "ok": true, "s": 19.57, "err": null, "wall_s": 19.6}
+{"i": 755, "t": "19:20:31", "job": "tool:weather1:off-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 756, "t": "19:20:32", "job": "tool:choose3:off-t02", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 757, "t": "19:20:33", "job": "picture:colours.png", "ok": true, "s": 1.13, "err": null}
+{"i": 758, "t": "19:20:35", "job": "tool:choose3:low-denken", "ok": true, "s": 1.13, "err": null, "verdict": "ok"}
+{"i": 759, "t": "19:20:40", "job": "agent:task_h:none", "ok": true, "s": 5.28, "err": null, "wall_s": 5.3}
+{"i": 760, "t": "19:21:28", "job": "lang:117000", "ok": true, "s": 48.26, "err": null, "prompt_n": 95689, "pp": 2010.4, "tg": 65.1}
+{"i": 761, "t": "19:21:29", "job": "tool:choose3:off-t02", "ok": true, "s": 1.25, "err": null, "verdict": "ok"}
+{"i": 762, "t": "19:21:45", "job": "lang:40000", "ok": true, "s": 15.87, "err": null, "prompt_n": 32772, "pp": 2159.6, "tg": 68.6}
+{"i": 763, "t": "19:22:01", "job": "lang:40000", "ok": true, "s": 15.83, "err": null, "prompt_n": 32772, "pp": 2147.0, "tg": 73.3}
+{"i": 764, "t": "19:22:03", "job": "picture:screenshot.png", "ok": true, "s": 1.77, "err": null}
+{"i": 765, "t": "19:22:04", "job": "picture:screenshot.png", "ok": true, "s": 1.6, "err": null}
+{"i": 766, "t": "19:22:10", "job": "agent:task_h:low", "ok": true, "s": 5.89, "err": null, "wall_s": 5.9}
+{"i": 767, "t": "19:22:12", "job": "tool:choose3:low-karte", "ok": true, "s": 1.74, "err": null, "verdict": "ok"}
+{"i": 768, "t": "19:22:15", "job": "picture:screenshot.png", "ok": true, "s": 3.2, "err": null}
+{"i": 769, "t": "19:22:16", "job": "tool:weather1:off-karte", "ok": true, "s": 0.92, "err": null, "verdict": "ok"}
+{"i": 770, "t": "19:22:17", "job": "picture:colours.png", "ok": true, "s": 1.19, "err": null}
+{"i": 771, "t": "19:22:21", "job": "agent:task_g:low", "ok": true, "s": 3.79, "err": null, "wall_s": 3.8}
+{"i": 772, "t": "19:22:25", "job": "agent:task_i:low", "ok": true, "s": 3.98, "err": null, "wall_s": 4.0}
+{"i": 773, "t": "19:22:29", "job": "agent:task_b:low", "ok": true, "s": 4.26, "err": null, "wall_s": 4.3}
+{"i": 774, "t": "19:22:33", "job": "agent:task_d:low", "ok": true, "s": 4.07, "err": null, "wall_s": 4.1}
+{"i": 775, "t": "19:22:35", "job": "picture:colours.png", "ok": true, "s": 1.26, "err": null}
+{"i": 776, "t": "19:22:36", "job": "picture:colours.png", "ok": true, "s": 1.08, "err": null}
+{"i": 777, "t": "19:22:39", "job": "agent:task_i:low", "ok": true, "s": 2.8, "err": null, "wall_s": 2.8}
+{"i": 778, "t": "19:22:43", "job": "agent:task_e:none", "ok": true, "s": 4.94, "err": null, "wall_s": 4.9}
+{"i": 779, "t": "19:22:48", "job": "agent:task_c:low", "ok": true, "s": 5.03, "err": null, "wall_s": 5.0}
+{"i": 780, "t": "19:22:50", "job": "tool:choose3:low-karte", "ok": true, "s": 1.85, "err": null, "verdict": "ok"}
+{"i": 781, "t": "19:22:52", "job": "agent:task_b:none", "ok": true, "s": 2.11, "err": null, "wall_s": 2.1}
+{"i": 782, "t": "19:22:54", "job": "picture:invoice.png", "ok": true, "s": 1.32, "err": null}
+{"i": 783, "t": "19:22:57", "job": "agent:task_i:low", "ok": true, "s": 3.28, "err": null, "wall_s": 3.3}
+{"i": 784, "t": "19:22:59", "job": "picture:screenshot.png", "ok": true, "s": 1.81, "err": null}
+{"i": 785, "t": "19:23:00", "job": "tool:weather1:off-t02", "ok": true, "s": 0.89, "err": null, "verdict": "ok"}
+{"i": 786, "t": "19:23:03", "job": "agent:task_d:none", "ok": true, "s": 3.37, "err": null, "wall_s": 3.4}
+{"i": 787, "t": "19:23:04", "job": "tool:weather1:off-karte", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 788, "t": "19:23:05", "job": "tool:choose3:off-karte", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 789, "t": "19:23:16", "job": "agent:task_e:low", "ok": true, "s": 10.87, "err": null, "wall_s": 10.9}
+{"i": 790, "t": "19:23:20", "job": "agent:task_i:low", "ok": true, "s": 3.93, "err": null, "wall_s": 3.9}
+{"i": 791, "t": "19:23:21", "job": "tool:weather1:low-denken", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 792, "t": "19:23:41", "job": "agent:task_f:low", "ok": true, "s": 20.02, "err": null, "wall_s": 20.0}
+{"i": 793, "t": "19:23:44", "job": "agent:task_e:low", "ok": true, "s": 2.91, "err": null, "wall_s": 2.9}
+{"i": 794, "t": "19:23:47", "job": "agent:task_a:low", "ok": true, "s": 3.2, "err": null, "wall_s": 3.2}
+{"i": 795, "t": "19:23:54", "job": "agent:task_e:low", "ok": true, "s": 7.4, "err": null, "wall_s": 7.4}
+{"i": 796, "t": "19:23:59", "job": "agent:task_b:none", "ok": true, "s": 4.06, "err": null, "wall_s": 4.1}
+{"i": 797, "t": "19:23:59", "job": "tool:weather1:off-karte", "ok": true, "s": 0.95, "err": null, "verdict": "ok"}
+{"i": 798, "t": "19:24:01", "job": "picture:screenshot.png", "ok": true, "s": 1.76, "err": null}
+{"i": 799, "t": "19:24:05", "job": "agent:task_c:none", "ok": true, "s": 3.44, "err": null, "wall_s": 3.4}
+{"i": 800, "t": "19:24:08", "job": "agent:task_e:none", "ok": true, "s": 3.12, "err": null, "wall_s": 3.1}
+{"i": 801, "t": "19:24:13", "job": "agent:task_e:low", "ok": true, "s": 5.46, "err": null, "wall_s": 5.5}
+{"i": 802, "t": "19:24:15", "job": "picture:screenshot.png", "ok": true, "s": 1.98, "err": null}
+{"i": 803, "t": "19:24:19", "job": "agent:task_a:none", "ok": true, "s": 4.19, "err": null, "wall_s": 4.2}
+{"i": 804, "t": "19:24:23", "job": "agent:task_g:none", "ok": true, "s": 3.53, "err": null, "wall_s": 3.5}
+{"i": 805, "t": "19:24:27", "job": "agent:task_d:low", "ok": true, "s": 4.1, "err": null, "wall_s": 4.1}
+{"i": 806, "t": "19:24:28", "job": "tool:choose3:low-denken", "ok": true, "s": 1.35, "err": null, "verdict": "ok"}
+{"i": 807, "t": "19:24:29", "job": "tool:weather1:low-karte", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 808, "t": "19:24:32", "job": "agent:task_a:none", "ok": true, "s": 2.32, "err": null, "wall_s": 2.3}
+{"i": 809, "t": "19:24:34", "job": "picture:screenshot.png", "ok": true, "s": 1.77, "err": null}
+{"i": 810, "t": "19:24:38", "job": "agent:task_i:none", "ok": true, "s": 4.54, "err": null, "wall_s": 4.5}
+{"i": 811, "t": "19:24:39", "job": "tool:weather1:low-karte", "ok": true, "s": 1.3, "err": null, "verdict": "ok"}
+{"i": 812, "t": "19:24:43", "job": "agent:task_c:none", "ok": true, "s": 3.86, "err": null, "wall_s": 3.9}
+{"i": 813, "t": "19:24:47", "job": "agent:task_d:none", "ok": true, "s": 4.2, "err": null, "wall_s": 4.2}
+{"i": 814, "t": "19:24:50", "job": "agent:task_g:none", "ok": false, "s": 3.0, "err": null, "wall_s": 3.0}
+{"i": 815, "t": "19:24:56", "job": "agent:task_i:low", "ok": true, "s": 5.52, "err": null, "wall_s": 5.5}
+{"i": 816, "t": "19:24:57", "job": "agent:task_g:none", "ok": false, "s": 1.26, "err": null, "wall_s": 1.3}
+{"i": 817, "t": "19:25:01", "job": "agent:task_h:none", "ok": true, "s": 3.34, "err": null, "wall_s": 3.3}
+{"i": 818, "t": "19:25:02", "job": "picture:colours.png", "ok": true, "s": 1.27, "err": null}
+{"i": 819, "t": "19:25:03", "job": "tool:weather1:low-karte", "ok": true, "s": 1.17, "err": null, "verdict": "ok"}
+{"i": 820, "t": "19:25:07", "job": "agent:task_d:low", "ok": true, "s": 3.99, "err": null, "wall_s": 4.0}
+{"i": 821, "t": "19:25:08", "job": "picture:colours.png", "ok": true, "s": 1.25, "err": null}
+{"i": 822, "t": "19:25:09", "job": "tool:weather1:low-denken", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 823, "t": "19:25:10", "job": "picture:colours.png", "ok": true, "s": 1.11, "err": null}
+{"i": 824, "t": "19:25:11", "job": "tool:weather1:off-karte", "ok": true, "s": 0.86, "err": null, "verdict": "ok"}
+{"i": 825, "t": "19:25:16", "job": "agent:task_i:none", "ok": true, "s": 4.84, "err": null, "wall_s": 4.8}
+{"i": 826, "t": "19:25:22", "job": "agent:task_g:low", "ok": true, "s": 5.85, "err": null, "wall_s": 5.9}
+{"i": 827, "t": "19:25:26", "job": "agent:task_h:low", "ok": true, "s": 3.87, "err": null, "wall_s": 3.9}
+{"i": 828, "t": "19:25:27", "job": "tool:choose3:low-karte", "ok": true, "s": 1.64, "err": null, "verdict": "ok"}
+{"i": 829, "t": "19:25:32", "job": "agent:task_a:low", "ok": true, "s": 4.99, "err": null, "wall_s": 5.0}
+{"i": 830, "t": "19:25:37", "job": "agent:task_h:none", "ok": true, "s": 4.38, "err": null, "wall_s": 4.4}
+{"i": 831, "t": "19:25:41", "job": "agent:task_a:none", "ok": true, "s": 4.03, "err": null, "wall_s": 4.0}
+{"i": 832, "t": "19:25:45", "job": "agent:task_b:low", "ok": true, "s": 4.34, "err": null, "wall_s": 4.3}
+{"i": 833, "t": "19:25:46", "job": "tool:weather1:low-karte", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 834, "t": "19:25:51", "job": "agent:task_c:low", "ok": true, "s": 4.83, "err": null, "wall_s": 4.8}
+{"i": 835, "t": "19:25:55", "job": "agent:task_e:low", "ok": true, "s": 3.72, "err": null, "wall_s": 3.7}
+{"i": 836, "t": "19:25:56", "job": "tool:choose3:low-denken", "ok": true, "s": 1.6, "err": null, "verdict": "ok"}
+{"i": 837, "t": "19:26:00", "job": "agent:task_h:low", "ok": true, "s": 3.63, "err": null, "wall_s": 3.6}
+{"i": 838, "t": "19:26:02", "job": "picture:screenshot.png", "ok": true, "s": 1.8, "err": null}
+{"i": 839, "t": "19:26:06", "job": "agent:task_a:low", "ok": true, "s": 4.52, "err": null, "wall_s": 4.5}
+{"i": 840, "t": "19:26:08", "job": "picture:invoice.png", "ok": true, "s": 1.92, "err": null}
+{"i": 841, "t": "19:26:14", "job": "agent:task_d:none", "ok": true, "s": 5.27, "err": null, "wall_s": 5.3}
+{"i": 842, "t": "19:27:02", "job": "lang:117000", "ok": true, "s": 47.92, "err": null, "prompt_n": 95689, "pp": 2014.8, "tg": 60.8}
+{"i": 843, "t": "19:27:07", "job": "agent:task_h:low", "ok": true, "s": 5.71, "err": null, "wall_s": 5.7}
+{"i": 844, "t": "19:27:11", "job": "agent:task_g:none", "ok": true, "s": 3.46, "err": null, "wall_s": 3.5}
+{"i": 845, "t": "19:27:12", "job": "tool:weather1:low-denken", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 846, "t": "19:27:16", "job": "agent:task_d:low", "ok": true, "s": 3.89, "err": null, "wall_s": 3.9}
+{"i": 847, "t": "19:27:19", "job": "agent:task_a:low", "ok": true, "s": 3.27, "err": null, "wall_s": 3.3}
+{"i": 848, "t": "19:27:21", "job": "picture:invoice.png", "ok": true, "s": 1.85, "err": null}
+{"i": 849, "t": "19:27:40", "job": "agent:task_f:none", "ok": true, "s": 19.49, "err": null, "wall_s": 19.5}
+{"i": 850, "t": "19:27:44", "job": "agent:task_d:low", "ok": true, "s": 3.26, "err": null, "wall_s": 3.3}
+{"i": 851, "t": "19:27:45", "job": "tool:choose3:low-karte", "ok": true, "s": 1.71, "err": null, "verdict": "ok"}
+{"i": 852, "t": "19:27:49", "job": "agent:task_i:none", "ok": true, "s": 3.33, "err": null, "wall_s": 3.3}
+{"i": 853, "t": "19:27:52", "job": "agent:task_e:low", "ok": true, "s": 3.81, "err": null, "wall_s": 3.8}
+{"i": 854, "t": "19:27:54", "job": "picture:screenshot.png", "ok": true, "s": 1.84, "err": null}
+{"i": 855, "t": "19:27:56", "job": "picture:screenshot.png", "ok": true, "s": 1.68, "err": null}
+{"i": 856, "t": "19:28:12", "job": "lang:40000", "ok": true, "s": 15.88, "err": null, "prompt_n": 32772, "pp": 2159.4, "tg": 67.7}
+{"i": 857, "t": "19:28:13", "job": "tool:choose3:off-karte", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 858, "t": "19:28:14", "job": "tool:choose3:low-karte", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 859, "t": "19:28:19", "job": "agent:task_i:none", "ok": true, "s": 5.21, "err": null, "wall_s": 5.2}
+{"i": 860, "t": "19:28:25", "job": "agent:task_a:low", "ok": true, "s": 5.81, "err": null, "wall_s": 5.8}
+{"i": 861, "t": "19:28:26", "job": "tool:weather1:low-denken", "ok": true, "s": 1.18, "err": null, "verdict": "ok"}
+{"i": 862, "t": "19:28:30", "job": "agent:task_c:none", "ok": true, "s": 3.68, "err": null, "wall_s": 3.7}
+{"i": 863, "t": "19:28:32", "job": "agent:task_b:none", "ok": true, "s": 2.16, "err": null, "wall_s": 2.2}
+{"i": 864, "t": "19:28:36", "job": "agent:task_g:low", "ok": true, "s": 3.93, "err": null, "wall_s": 3.9}
+{"i": 865, "t": "19:28:37", "job": "tool:choose3:off-karte", "ok": true, "s": 1.11, "err": null, "verdict": "ok"}
+{"i": 866, "t": "19:28:39", "job": "picture:invoice.png", "ok": false, "s": 2.36, "err": null}
+{"i": 867, "t": "19:28:41", "job": "picture:screenshot.png", "ok": true, "s": 1.8, "err": null}
+{"i": 868, "t": "19:28:43", "job": "picture:invoice.png", "ok": true, "s": 1.64, "err": null}
+{"i": 869, "t": "19:28:44", "job": "tool:weather1:low-karte", "ok": true, "s": 1.16, "err": null, "verdict": "ok"}
+{"i": 870, "t": "19:29:32", "job": "lang:117000", "ok": true, "s": 47.97, "err": null, "prompt_n": 95689, "pp": 2012.7, "tg": 60.6}
+{"i": 871, "t": "19:29:37", "job": "agent:task_h:none", "ok": true, "s": 5.41, "err": null, "wall_s": 5.4}
+{"i": 872, "t": "19:29:53", "job": "lang:40000", "ok": true, "s": 15.83, "err": null, "prompt_n": 32772, "pp": 2153.6, "tg": 67.6}
+{"i": 873, "t": "19:29:55", "job": "agent:task_b:none", "ok": true, "s": 2.17, "err": null, "wall_s": 2.2}
+{"i": 874, "t": "19:30:02", "job": "agent:task_c:low", "ok": true, "s": 6.47, "err": null, "wall_s": 6.5}
+{"i": 875, "t": "19:30:06", "job": "agent:task_b:low", "ok": true, "s": 4.27, "err": null, "wall_s": 4.3}
+{"i": 876, "t": "19:30:07", "job": "tool:choose3:low-denken", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 877, "t": "19:30:11", "job": "agent:task_c:low", "ok": true, "s": 3.41, "err": null, "wall_s": 3.4}
+{"i": 878, "t": "19:30:15", "job": "agent:task_d:low", "ok": true, "s": 4.44, "err": null, "wall_s": 4.4}
+{"i": 879, "t": "19:30:19", "job": "agent:task_d:low", "ok": true, "s": 3.29, "err": null, "wall_s": 3.3}
+{"i": 880, "t": "19:31:07", "job": "lang:117000", "ok": true, "s": 48.25, "err": null, "prompt_n": 95689, "pp": 2011.5, "tg": 63.8}
+{"i": 881, "t": "19:31:27", "job": "agent:task_f:low", "ok": true, "s": 19.73, "err": null, "wall_s": 19.7}
+{"i": 882, "t": "19:31:28", "job": "tool:weather1:low-denken", "ok": true, "s": 1.13, "err": null, "verdict": "ok"}
+{"i": 883, "t": "19:31:29", "job": "tool:weather1:off-t02", "ok": true, "s": 0.86, "err": null, "verdict": "ok"}
+{"i": 884, "t": "19:31:30", "job": "picture:colours.png", "ok": true, "s": 1.16, "err": null}
+{"i": 885, "t": "19:31:35", "job": "agent:task_g:none", "ok": false, "s": 4.86, "err": null, "wall_s": 4.9}
+{"i": 886, "t": "19:31:36", "job": "picture:invoice.png", "ok": true, "s": 1.71, "err": null}
+{"i": 887, "t": "19:31:38", "job": "picture:screenshot.png", "ok": true, "s": 1.7, "err": null}
+{"i": 888, "t": "19:31:41", "job": "agent:task_h:none", "ok": false, "s": 2.98, "err": null, "wall_s": 3.0}
+{"i": 889, "t": "19:32:29", "job": "lang:117000", "ok": true, "s": 48.0, "err": null, "prompt_n": 95689, "pp": 2013.0, "tg": 56.2}
+{"i": 890, "t": "19:32:32", "job": "agent:task_e:none", "ok": true, "s": 3.3, "err": null, "wall_s": 3.3}
+{"i": 891, "t": "19:32:48", "job": "lang:40000", "ok": true, "s": 15.88, "err": null, "prompt_n": 32772, "pp": 2148.2, "tg": 66.7}
+{"i": 892, "t": "19:32:49", "job": "tool:weather1:off-karte", "ok": true, "s": 0.96, "err": null, "verdict": "ok"}
+{"i": 893, "t": "19:33:08", "job": "agent:task_f:none", "ok": true, "s": 19.31, "err": null, "wall_s": 19.3}
+{"i": 894, "t": "19:33:10", "job": "tool:choose3:low-denken", "ok": true, "s": 1.17, "err": null, "verdict": "ok"}
+{"i": 895, "t": "19:33:25", "job": "lang:40000", "ok": true, "s": 15.82, "err": null, "prompt_n": 32772, "pp": 2157.4, "tg": 66.3}
+{"i": 896, "t": "19:33:29", "job": "agent:task_i:none", "ok": true, "s": 3.37, "err": null, "wall_s": 3.4}
+{"i": 897, "t": "19:33:31", "job": "agent:task_i:none", "ok": true, "s": 2.15, "err": null, "wall_s": 2.1}
+{"i": 898, "t": "19:33:32", "job": "tool:choose3:off-t02", "ok": true, "s": 1.02, "err": null, "verdict": "ok"}
+{"i": 899, "t": "19:33:33", "job": "picture:screenshot.png", "ok": true, "s": 1.53, "err": null}
+{"i": 900, "t": "19:33:55", "job": "agent:task_f:low", "ok": true, "s": 21.47, "err": null, "wall_s": 21.5}
+{"i": 901, "t": "19:33:57", "job": "tool:choose3:low-karte", "ok": true, "s": 1.77, "err": null, "verdict": "ok"}
+{"i": 902, "t": "19:34:01", "job": "agent:task_d:low", "ok": true, "s": 3.98, "err": null, "wall_s": 4.0}
+{"i": 903, "t": "19:34:02", "job": "tool:choose3:off-t02", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 904, "t": "19:34:07", "job": "agent:task_a:none", "ok": true, "s": 5.59, "err": null, "wall_s": 5.6}
+{"i": 905, "t": "19:34:27", "job": "agent:task_f:none", "ok": true, "s": 19.44, "err": null, "wall_s": 19.4}
+{"i": 906, "t": "19:34:30", "job": "agent:task_g:none", "ok": true, "s": 3.44, "err": null, "wall_s": 3.4}
+{"i": 907, "t": "19:34:33", "job": "agent:task_a:none", "ok": true, "s": 2.72, "err": null, "wall_s": 2.7}
+{"i": 908, "t": "19:34:34", "job": "tool:choose3:low-karte", "ok": true, "s": 1.32, "err": null, "verdict": "ok"}
+{"i": 909, "t": "19:34:37", "job": "agent:task_i:none", "ok": true, "s": 3.13, "err": null, "wall_s": 3.1}
+{"i": 910, "t": "19:34:39", "job": "picture:invoice.png", "ok": true, "s": 1.89, "err": null}
+{"i": 911, "t": "19:34:43", "job": "agent:task_c:none", "ok": true, "s": 4.03, "err": null, "wall_s": 4.0}
+{"i": 912, "t": "19:35:32", "job": "lang:117000", "ok": true, "s": 48.17, "err": null, "prompt_n": 95690, "pp": 2014.4, "tg": 65.1}
+{"i": 913, "t": "19:35:34", "job": "picture:invoice.png", "ok": true, "s": 2.26, "err": null}
+{"i": 914, "t": "19:35:35", "job": "tool:choose3:low-denken", "ok": true, "s": 1.02, "err": null, "verdict": "ok"}
+{"i": 915, "t": "19:35:38", "job": "agent:task_h:none", "ok": false, "s": 2.89, "err": null, "wall_s": 2.9}
+{"i": 916, "t": "19:35:39", "job": "agent:task_h:none", "ok": false, "s": 1.51, "err": null, "wall_s": 1.5}
+{"i": 917, "t": "19:35:42", "job": "agent:task_e:none", "ok": true, "s": 3.25, "err": null, "wall_s": 3.2}
+{"i": 918, "t": "19:35:45", "job": "agent:task_b:none", "ok": true, "s": 2.14, "err": null, "wall_s": 2.1}
+{"i": 919, "t": "19:35:49", "job": "agent:task_i:none", "ok": true, "s": 4.03, "err": null, "wall_s": 4.0}
+{"i": 920, "t": "19:36:37", "job": "lang:117000", "ok": true, "s": 47.95, "err": null, "prompt_n": 95690, "pp": 2013.4, "tg": 61.1}
+{"i": 921, "t": "19:36:57", "job": "agent:task_f:none", "ok": true, "s": 20.41, "err": null, "wall_s": 20.4}
+{"i": 922, "t": "19:37:00", "job": "agent:task_g:none", "ok": true, "s": 3.21, "err": null, "wall_s": 3.2}
+{"i": 923, "t": "19:37:16", "job": "lang:40000", "ok": true, "s": 15.67, "err": null, "prompt_n": 32773, "pp": 2145.8, "tg": 61.5}
+{"i": 924, "t": "19:37:26", "job": "agent:task_e:low", "ok": true, "s": 10.63, "err": null, "wall_s": 10.6}
+{"i": 925, "t": "19:37:29", "job": "picture:invoice.png", "ok": true, "s": 2.05, "err": null}
+{"i": 926, "t": "19:37:30", "job": "picture:invoice.png", "ok": true, "s": 1.2, "err": null}
+{"i": 927, "t": "19:37:34", "job": "agent:task_c:none", "ok": true, "s": 4.29, "err": null, "wall_s": 4.3}
+{"i": 928, "t": "19:37:36", "job": "agent:task_g:none", "ok": true, "s": 2.29, "err": null, "wall_s": 2.3}
+{"i": 929, "t": "19:37:56", "job": "agent:task_f:none", "ok": true, "s": 19.23, "err": null, "wall_s": 19.2}
+{"i": 930, "t": "19:38:00", "job": "agent:task_b:low", "ok": true, "s": 4.41, "err": null, "wall_s": 4.4}
+{"i": 931, "t": "19:38:01", "job": "agent:task_f:none", "ok": true, "s": 0.97, "err": null, "wall_s": 1.0}
+{"i": 932, "t": "19:38:02", "job": "tool:weather1:low-denken", "ok": true, "s": 1.5, "err": null, "verdict": "ok"}
+{"i": 933, "t": "19:38:04", "job": "tool:choose3:low-karte", "ok": true, "s": 1.52, "err": null, "verdict": "ok"}
+{"i": 934, "t": "19:38:05", "job": "picture:colours.png", "ok": true, "s": 1.17, "err": null}
+{"i": 935, "t": "19:38:53", "job": "lang:117000", "ok": true, "s": 48.18, "err": null, "prompt_n": 95690, "pp": 2014.3, "tg": 64.4}
+{"i": 936, "t": "19:38:57", "job": "agent:task_e:none", "ok": true, "s": 3.39, "err": null, "wall_s": 3.4}
+{"i": 937, "t": "19:38:59", "job": "agent:task_e:none", "ok": true, "s": 1.85, "err": null, "wall_s": 1.9}
+{"i": 938, "t": "19:39:47", "job": "lang:117000", "ok": true, "s": 48.2, "err": null, "prompt_n": 95690, "pp": 2013.5, "tg": 63.8}
+{"i": 939, "t": "19:40:06", "job": "agent:task_f:none", "ok": true, "s": 19.61, "err": null, "wall_s": 19.6}
+{"i": 940, "t": "19:40:08", "job": "agent:task_f:none", "ok": true, "s": 1.41, "err": null, "wall_s": 1.4}
+{"i": 941, "t": "19:40:15", "job": "agent:task_a:low", "ok": true, "s": 7.34, "err": null, "wall_s": 7.3}
+{"i": 942, "t": "19:40:16", "job": "tool:weather1:low-karte", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 943, "t": "19:40:20", "job": "agent:task_g:low", "ok": true, "s": 3.94, "err": null, "wall_s": 3.9}
+{"i": 944, "t": "19:40:21", "job": "tool:choose3:off-karte", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 945, "t": "19:40:37", "job": "lang:40000", "ok": true, "s": 15.87, "err": null, "prompt_n": 32773, "pp": 2150.5, "tg": 66.2}
+{"i": 946, "t": "19:40:42", "job": "agent:task_i:none", "ok": true, "s": 5.06, "err": null, "wall_s": 5.1}
+{"i": 947, "t": "19:40:46", "job": "agent:task_h:low", "ok": true, "s": 3.94, "err": null, "wall_s": 3.9}
+{"i": 948, "t": "19:40:50", "job": "agent:task_i:low", "ok": true, "s": 3.69, "err": null, "wall_s": 3.7}
+{"i": 949, "t": "19:41:38", "job": "lang:117000", "ok": true, "s": 48.3, "err": null, "prompt_n": 95690, "pp": 2009.2, "tg": 64.6}
+{"i": 950, "t": "19:41:40", "job": "tool:choose3:off-t02", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 951, "t": "19:41:41", "job": "picture:invoice.png", "ok": true, "s": 1.24, "err": null}
+{"i": 952, "t": "19:41:45", "job": "agent:task_d:low", "ok": true, "s": 4.02, "err": null, "wall_s": 4.0}
+{"i": 953, "t": "19:41:49", "job": "agent:task_h:none", "ok": false, "s": 4.69, "err": null, "wall_s": 4.7}
+{"i": 954, "t": "19:41:53", "job": "agent:task_d:none", "ok": true, "s": 3.36, "err": null, "wall_s": 3.4}
+{"i": 955, "t": "19:41:54", "job": "tool:choose3:off-karte", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 956, "t": "19:41:55", "job": "tool:weather1:low-karte", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 957, "t": "19:41:57", "job": "picture:screenshot.png", "ok": true, "s": 1.76, "err": null}
+{"i": 958, "t": "19:42:03", "job": "agent:task_a:low", "ok": true, "s": 6.73, "err": null, "wall_s": 6.7}
+{"i": 959, "t": "19:42:05", "job": "picture:screenshot.png", "ok": true, "s": 1.84, "err": null}
+{"i": 960, "t": "19:42:11", "job": "agent:task_a:none", "ok": true, "s": 5.3, "err": null, "wall_s": 5.3}
+{"i": 961, "t": "19:42:12", "job": "tool:choose3:off-t02", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 962, "t": "19:42:13", "job": "picture:screenshot.png", "ok": true, "s": 1.67, "err": null}
+{"i": 963, "t": "19:42:14", "job": "picture:colours.png", "ok": true, "s": 1.12, "err": null}
+{"i": 964, "t": "19:42:17", "job": "agent:task_b:none", "ok": true, "s": 2.12, "err": null, "wall_s": 2.1}
+{"i": 965, "t": "19:42:26", "job": "agent:task_e:low", "ok": true, "s": 9.49, "err": null, "wall_s": 9.5}
+{"i": 966, "t": "19:42:27", "job": "tool:weather1:off-t02", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 967, "t": "19:42:29", "job": "picture:screenshot.png", "ok": true, "s": 1.75, "err": null}
+{"i": 968, "t": "19:42:30", "job": "picture:invoice.png", "ok": true, "s": 1.51, "err": null}
+{"i": 969, "t": "19:42:32", "job": "tool:weather1:low-karte", "ok": true, "s": 1.16, "err": null, "verdict": "ok"}
+{"i": 970, "t": "19:42:32", "job": "tool:choose3:off-t02", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 971, "t": "19:42:48", "job": "lang:40000", "ok": true, "s": 15.84, "err": null, "prompt_n": 32773, "pp": 2154.5, "tg": 65.9}
+{"i": 972, "t": "19:43:36", "job": "lang:117000", "ok": true, "s": 47.96, "err": null, "prompt_n": 95690, "pp": 2011.7, "tg": 66.5}
+{"i": 973, "t": "19:43:58", "job": "agent:task_f:none", "ok": true, "s": 21.43, "err": null, "wall_s": 21.4}
+{"i": 974, "t": "19:44:02", "job": "agent:task_i:none", "ok": true, "s": 4.35, "err": null, "wall_s": 4.4}
+{"i": 975, "t": "19:44:04", "job": "picture:invoice.png", "ok": true, "s": 1.67, "err": null}
+{"i": 976, "t": "19:44:05", "job": "picture:screenshot.png", "ok": true, "s": 1.67, "err": null}
+{"i": 977, "t": "19:44:06", "job": "tool:choose3:off-karte", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 978, "t": "19:44:08", "job": "picture:colours.png", "ok": true, "s": 1.17, "err": null}
+{"i": 979, "t": "19:44:14", "job": "agent:task_i:low", "ok": true, "s": 6.55, "err": null, "wall_s": 6.6}
+{"i": 980, "t": "19:44:20", "job": "agent:task_c:none", "ok": true, "s": 5.46, "err": null, "wall_s": 5.5}
+{"i": 981, "t": "19:44:23", "job": "agent:task_i:none", "ok": true, "s": 3.09, "err": null, "wall_s": 3.1}
+{"i": 982, "t": "19:44:24", "job": "picture:screenshot.png", "ok": true, "s": 1.67, "err": null}
+{"i": 983, "t": "19:44:28", "job": "agent:task_e:low", "ok": true, "s": 3.8, "err": null, "wall_s": 3.8}
+{"i": 984, "t": "19:44:32", "job": "agent:task_b:low", "ok": true, "s": 4.22, "err": null, "wall_s": 4.2}
+{"i": 985, "t": "19:44:36", "job": "agent:task_g:none", "ok": true, "s": 3.21, "err": null, "wall_s": 3.2}
+{"i": 986, "t": "19:44:39", "job": "agent:task_e:none", "ok": true, "s": 3.11, "err": null, "wall_s": 3.1}
+{"i": 987, "t": "19:44:54", "job": "lang:40000", "ok": true, "s": 15.82, "err": null, "prompt_n": 32773, "pp": 2156.7, "tg": 66.4}
+{"i": 988, "t": "19:45:14", "job": "agent:task_f:low", "ok": true, "s": 19.61, "err": null, "wall_s": 19.6}
+{"i": 989, "t": "19:46:02", "job": "lang:117000", "ok": true, "s": 48.15, "err": null, "prompt_n": 95690, "pp": 2004.5, "tg": 63.4}
+{"i": 990, "t": "19:46:07", "job": "agent:task_a:low", "ok": true, "s": 4.7, "err": null, "wall_s": 4.7}
+{"i": 991, "t": "19:46:08", "job": "tool:weather1:off-karte", "ok": true, "s": 1.03, "err": null, "verdict": "ok"}
+{"i": 992, "t": "19:46:12", "job": "agent:task_g:low", "ok": true, "s": 4.18, "err": null, "wall_s": 4.2}
+{"i": 993, "t": "19:46:28", "job": "lang:40000", "ok": true, "s": 15.9, "err": null, "prompt_n": 32773, "pp": 2145.2, "tg": 66.5}
+{"i": 994, "t": "19:46:30", "job": "picture:screenshot.png", "ok": true, "s": 1.79, "err": null}
+{"i": 995, "t": "19:46:49", "job": "agent:task_f:low", "ok": true, "s": 19.47, "err": null, "wall_s": 19.5}
+{"i": 996, "t": "19:46:53", "job": "agent:task_b:none", "ok": true, "s": 4.04, "err": null, "wall_s": 4.0}
+{"i": 997, "t": "19:46:58", "job": "agent:task_c:low", "ok": true, "s": 4.4, "err": null, "wall_s": 4.4}
+{"i": 998, "t": "19:46:59", "job": "tool:weather1:low-karte", "ok": true, "s": 1.24, "err": null, "verdict": "ok"}
+{"i": 999, "t": "19:47:03", "job": "agent:task_b:none", "ok": true, "s": 3.61, "err": null, "wall_s": 3.6}
+{"i": 1000, "t": "19:47:06", "job": "agent:task_i:none", "ok": true, "s": 3.01, "err": null, "wall_s": 3.0}
+{"i": 1001, "t": "19:47:22", "job": "lang:40000", "ok": true, "s": 16.03, "err": null, "prompt_n": 32774, "pp": 2127.7, "tg": 66.4}
+{"i": 1002, "t": "19:47:23", "job": "picture:colours.png", "ok": true, "s": 1.26, "err": null}
+{"i": 1003, "t": "19:47:26", "job": "agent:task_h:none", "ok": true, "s": 3.57, "err": null, "wall_s": 3.6}
+{"i": 1004, "t": "19:47:33", "job": "agent:task_d:low", "ok": true, "s": 6.04, "err": null, "wall_s": 6.0}
+{"i": 1005, "t": "19:47:34", "job": "picture:screenshot.png", "ok": true, "s": 1.79, "err": null}
+{"i": 1006, "t": "19:47:36", "job": "picture:screenshot.png", "ok": true, "s": 1.68, "err": null}
+{"i": 1007, "t": "19:47:40", "job": "agent:task_g:none", "ok": true, "s": 3.55, "err": null, "wall_s": 3.5}
+{"i": 1008, "t": "19:47:41", "job": "tool:choose3:off-karte", "ok": true, "s": 1.11, "err": null, "verdict": "ok"}
+{"i": 1009, "t": "19:47:42", "job": "tool:weather1:low-karte", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1010, "t": "19:47:47", "job": "agent:task_h:low", "ok": true, "s": 5.7, "err": null, "wall_s": 5.7}
+{"i": 1011, "t": "19:47:52", "job": "agent:task_g:low", "ok": true, "s": 4.6, "err": null, "wall_s": 4.6}
+{"i": 1012, "t": "19:47:57", "job": "agent:task_h:none", "ok": false, "s": 4.75, "err": null, "wall_s": 4.7}
+{"i": 1013, "t": "19:48:16", "job": "agent:task_f:low", "ok": true, "s": 19.55, "err": null, "wall_s": 19.6}
+{"i": 1014, "t": "19:48:18", "job": "tool:choose3:low-denken", "ok": true, "s": 2.09, "err": null, "verdict": "ok"}
+{"i": 1015, "t": "19:48:22", "job": "agent:task_g:none", "ok": true, "s": 3.59, "err": null, "wall_s": 3.6}
+{"i": 1016, "t": "19:48:23", "job": "tool:weather1:off-karte", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 1017, "t": "19:48:24", "job": "tool:choose3:off-karte", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 1018, "t": "19:48:25", "job": "tool:choose3:low-denken", "ok": true, "s": 1.18, "err": null, "verdict": "ok"}
+{"i": 1019, "t": "19:48:27", "job": "picture:screenshot.png", "ok": true, "s": 1.78, "err": null}
+{"i": 1020, "t": "19:48:33", "job": "agent:task_h:low", "ok": true, "s": 5.79, "err": null, "wall_s": 5.8}
+{"i": 1021, "t": "19:48:37", "job": "agent:task_i:low", "ok": true, "s": 3.94, "err": null, "wall_s": 3.9}
+{"i": 1022, "t": "19:48:38", "job": "picture:invoice.png", "ok": true, "s": 1.69, "err": null}
+{"i": 1023, "t": "19:48:40", "job": "picture:invoice.png", "ok": true, "s": 1.73, "err": null}
+{"i": 1024, "t": "19:49:01", "job": "agent:task_f:none", "ok": true, "s": 21.2, "err": null, "wall_s": 21.2}
+{"i": 1025, "t": "19:49:04", "job": "agent:task_i:low", "ok": true, "s": 2.81, "err": null, "wall_s": 2.8}
+{"i": 1026, "t": "19:49:09", "job": "agent:task_h:low", "ok": true, "s": 4.58, "err": null, "wall_s": 4.6}
+{"i": 1027, "t": "19:49:10", "job": "tool:weather1:low-denken", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1028, "t": "19:49:11", "job": "picture:invoice.png", "ok": true, "s": 1.76, "err": null}
+{"i": 1029, "t": "19:49:12", "job": "tool:choose3:off-t02", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 1030, "t": "19:49:18", "job": "agent:task_d:low", "ok": true, "s": 5.46, "err": null, "wall_s": 5.5}
+{"i": 1031, "t": "19:49:20", "job": "tool:choose3:low-karte", "ok": true, "s": 1.71, "err": null, "verdict": "ok"}
+{"i": 1032, "t": "19:49:25", "job": "agent:task_g:none", "ok": true, "s": 4.97, "err": null, "wall_s": 5.0}
+{"i": 1033, "t": "19:49:26", "job": "tool:weather1:low-karte", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 1034, "t": "19:49:27", "job": "tool:weather1:low-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 1035, "t": "19:49:28", "job": "picture:colours.png", "ok": true, "s": 1.13, "err": null}
+{"i": 1036, "t": "19:49:30", "job": "picture:screenshot.png", "ok": true, "s": 1.73, "err": null}
+{"i": 1037, "t": "19:49:31", "job": "picture:screenshot.png", "ok": true, "s": 1.69, "err": null}
+{"i": 1038, "t": "19:49:37", "job": "agent:task_h:low", "ok": true, "s": 5.87, "err": null, "wall_s": 5.9}
+{"i": 1039, "t": "19:49:58", "job": "agent:task_f:none", "ok": true, "s": 21.15, "err": null, "wall_s": 21.1}
+{"i": 1040, "t": "19:50:00", "job": "tool:weather1:low-karte", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 1041, "t": "19:50:06", "job": "agent:task_e:low", "ok": true, "s": 6.66, "err": null, "wall_s": 6.7}
+{"i": 1042, "t": "19:50:07", "job": "tool:weather1:off-karte", "ok": true, "s": 1.03, "err": null, "verdict": "ok"}
+{"i": 1043, "t": "19:50:10", "job": "agent:task_b:low", "ok": true, "s": 2.48, "err": null, "wall_s": 2.5}
+{"i": 1044, "t": "19:50:58", "job": "lang:117000", "ok": true, "s": 48.08, "err": null, "prompt_n": 95691, "pp": 2008.0, "tg": 60.5}
+{"i": 1045, "t": "19:51:03", "job": "agent:task_e:none", "ok": true, "s": 5.31, "err": null, "wall_s": 5.3}
+{"i": 1046, "t": "19:51:52", "job": "lang:117000", "ok": true, "s": 48.27, "err": null, "prompt_n": 95691, "pp": 2010.1, "tg": 64.8}
+{"i": 1047, "t": "19:51:56", "job": "agent:task_d:low", "ok": true, "s": 4.47, "err": null, "wall_s": 4.5}
+{"i": 1048, "t": "19:52:12", "job": "lang:40000", "ok": true, "s": 15.79, "err": null, "prompt_n": 32774, "pp": 2127.9, "tg": 63.1}
+{"i": 1049, "t": "19:52:13", "job": "tool:choose3:low-karte", "ok": true, "s": 1.71, "err": null, "verdict": "ok"}
+{"i": 1050, "t": "19:52:17", "job": "agent:task_g:none", "ok": true, "s": 3.12, "err": null, "wall_s": 3.1}
+{"i": 1051, "t": "19:52:18", "job": "tool:weather1:low-denken", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 1052, "t": "19:53:06", "job": "lang:117000", "ok": true, "s": 48.08, "err": null, "prompt_n": 95691, "pp": 2008.8, "tg": 58.9}
+{"i": 1053, "t": "19:53:08", "job": "agent:task_g:none", "ok": true, "s": 2.52, "err": null, "wall_s": 2.5}
+{"i": 1054, "t": "19:53:10", "job": "tool:weather1:low-denken", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1055, "t": "19:53:31", "job": "agent:task_f:low", "ok": true, "s": 21.35, "err": null, "wall_s": 21.3}
+{"i": 1056, "t": "19:54:19", "job": "lang:117000", "ok": true, "s": 48.43, "err": null, "prompt_n": 95691, "pp": 2003.9, "tg": 63.5}
+{"i": 1057, "t": "19:54:23", "job": "agent:task_e:low", "ok": true, "s": 3.97, "err": null, "wall_s": 4.0}
+{"i": 1058, "t": "19:54:39", "job": "lang:40000", "ok": true, "s": 15.96, "err": null, "prompt_n": 32774, "pp": 2135.5, "tg": 67.5}
+{"i": 1059, "t": "19:54:40", "job": "tool:weather1:off-t02", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 1060, "t": "19:54:44", "job": "agent:task_i:low", "ok": true, "s": 3.66, "err": null, "wall_s": 3.7}
+{"i": 1061, "t": "19:54:46", "job": "agent:task_b:low", "ok": true, "s": 2.54, "err": null, "wall_s": 2.5}
+{"i": 1062, "t": "19:55:06", "job": "agent:task_f:low", "ok": true, "s": 19.9, "err": null, "wall_s": 19.9}
+{"i": 1063, "t": "19:55:08", "job": "tool:weather1:low-karte", "ok": true, "s": 1.31, "err": null, "verdict": "ok"}
+{"i": 1064, "t": "19:55:09", "job": "tool:choose3:off-t02", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 1065, "t": "19:55:11", "job": "picture:screenshot.png", "ok": true, "s": 1.87, "err": null}
+{"i": 1066, "t": "19:55:12", "job": "picture:colours.png", "ok": true, "s": 1.11, "err": null}
+{"i": 1067, "t": "19:55:16", "job": "agent:task_a:low", "ok": true, "s": 3.96, "err": null, "wall_s": 4.0}
+{"i": 1068, "t": "19:55:20", "job": "agent:task_d:none", "ok": false, "s": 4.14, "err": null, "wall_s": 4.1}
+{"i": 1069, "t": "19:55:21", "job": "picture:colours.png", "ok": true, "s": 1.2, "err": null}
+{"i": 1070, "t": "19:55:24", "job": "agent:task_e:none", "ok": true, "s": 3.02, "err": null, "wall_s": 3.0}
+{"i": 1071, "t": "19:55:40", "job": "lang:40000", "ok": true, "s": 15.96, "err": null, "prompt_n": 32774, "pp": 2136.1, "tg": 66.9}
+{"i": 1072, "t": "19:56:28", "job": "lang:117000", "ok": true, "s": 48.12, "err": null, "prompt_n": 95691, "pp": 2014.4, "tg": 70.2}
+{"i": 1073, "t": "19:56:30", "job": "agent:task_e:none", "ok": true, "s": 2.16, "err": null, "wall_s": 2.2}
+{"i": 1074, "t": "19:56:31", "job": "picture:colours.png", "ok": true, "s": 1.19, "err": null}
+{"i": 1075, "t": "19:56:32", "job": "tool:choose3:off-karte", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 1076, "t": "19:56:33", "job": "tool:weather1:low-denken", "ok": true, "s": 0.9, "err": null, "verdict": "ok"}
+{"i": 1077, "t": "19:56:39", "job": "agent:task_g:low", "ok": true, "s": 5.75, "err": null, "wall_s": 5.7}
+{"i": 1078, "t": "19:56:55", "job": "lang:40000", "ok": true, "s": 15.81, "err": null, "prompt_n": 32774, "pp": 2127.0, "tg": 61.4}
+{"i": 1079, "t": "19:57:00", "job": "agent:task_a:low", "ok": true, "s": 4.81, "err": null, "wall_s": 4.8}
+{"i": 1080, "t": "19:57:02", "job": "picture:screenshot.png", "ok": true, "s": 2.23, "err": null}
+{"i": 1081, "t": "19:57:03", "job": "picture:colours.png", "ok": true, "s": 1.11, "err": null}
+{"i": 1082, "t": "19:57:04", "job": "tool:choose3:off-t02", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 1083, "t": "19:57:05", "job": "tool:weather1:low-karte", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1084, "t": "19:57:09", "job": "agent:task_b:none", "ok": true, "s": 3.96, "err": null, "wall_s": 4.0}
+{"i": 1085, "t": "19:57:10", "job": "tool:choose3:off-t02", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 1086, "t": "19:57:11", "job": "agent:task_b:none", "ok": true, "s": 0.73, "err": null, "wall_s": 0.7}
+{"i": 1087, "t": "19:57:13", "job": "picture:invoice.png", "ok": true, "s": 2.1, "err": null}
+{"i": 1088, "t": "19:57:17", "job": "agent:task_b:low", "ok": true, "s": 4.4, "err": null, "wall_s": 4.4}
+{"i": 1089, "t": "19:57:18", "job": "tool:weather1:low-denken", "ok": true, "s": 1.21, "err": null, "verdict": "ok"}
+{"i": 1090, "t": "19:57:22", "job": "agent:task_e:low", "ok": true, "s": 3.85, "err": null, "wall_s": 3.8}
+{"i": 1091, "t": "19:57:23", "job": "agent:task_b:low", "ok": true, "s": 1.16, "err": null, "wall_s": 1.2}
+{"i": 1092, "t": "19:57:25", "job": "picture:colours.png", "ok": true, "s": 1.22, "err": null}
+{"i": 1093, "t": "19:57:26", "job": "tool:weather1:off-karte", "ok": true, "s": 0.89, "err": null, "verdict": "ok"}
+{"i": 1094, "t": "19:57:31", "job": "agent:task_d:low", "ok": true, "s": 4.97, "err": null, "wall_s": 5.0}
+{"i": 1095, "t": "19:57:32", "job": "tool:choose3:off-t02", "ok": true, "s": 1.13, "err": null, "verdict": "ok"}
+{"i": 1096, "t": "19:57:33", "job": "picture:colours.png", "ok": true, "s": 1.13, "err": null}
+{"i": 1097, "t": "19:57:38", "job": "agent:task_e:none", "ok": true, "s": 5.06, "err": null, "wall_s": 5.1}
+{"i": 1098, "t": "19:57:39", "job": "tool:weather1:low-denken", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1099, "t": "19:57:47", "job": "agent:task_e:low", "ok": true, "s": 7.78, "err": null, "wall_s": 7.8}
+{"i": 1100, "t": "19:57:49", "job": "picture:invoice.png", "ok": true, "s": 2.1, "err": null}
+{"i": 1101, "t": "19:58:05", "job": "lang:40000", "ok": true, "s": 15.88, "err": null, "prompt_n": 32774, "pp": 2146.5, "tg": 68.0}
+{"i": 1102, "t": "19:58:06", "job": "tool:weather1:off-t02", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 1103, "t": "19:58:22", "job": "lang:40000", "ok": true, "s": 15.85, "err": null, "prompt_n": 32774, "pp": 2147.2, "tg": 70.8}
+{"i": 1104, "t": "19:59:10", "job": "lang:117000", "ok": true, "s": 48.22, "err": null, "prompt_n": 95691, "pp": 2010.0, "tg": 70.8}
+{"i": 1105, "t": "19:59:26", "job": "lang:40000", "ok": true, "s": 16.07, "err": null, "prompt_n": 32774, "pp": 2112.6, "tg": 74.5}
+{"i": 1106, "t": "19:59:42", "job": "lang:40000", "ok": true, "s": 15.92, "err": null, "prompt_n": 32774, "pp": 2133.9, "tg": 74.7}
+{"i": 1107, "t": "19:59:43", "job": "picture:colours.png", "ok": true, "s": 1.25, "err": null}
+{"i": 1108, "t": "19:59:49", "job": "agent:task_g:none", "ok": true, "s": 5.46, "err": null, "wall_s": 5.5}
+{"i": 1109, "t": "19:59:50", "job": "tool:choose3:off-karte", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 1110, "t": "19:59:55", "job": "agent:task_d:low", "ok": true, "s": 5.81, "err": null, "wall_s": 5.8}
+{"i": 1111, "t": "19:59:58", "job": "agent:task_d:low", "ok": true, "s": 2.59, "err": null, "wall_s": 2.6}
+{"i": 1112, "t": "20:00:01", "job": "agent:task_d:low", "ok": true, "s": 2.93, "err": null, "wall_s": 2.9}
+{"i": 1113, "t": "20:00:02", "job": "picture:invoice.png", "ok": true, "s": 1.3, "err": null}
+{"i": 1114, "t": "20:00:07", "job": "agent:task_b:low", "ok": true, "s": 4.39, "err": null, "wall_s": 4.4}
+{"i": 1115, "t": "20:00:08", "job": "tool:choose3:off-t02", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 1116, "t": "20:00:10", "job": "picture:invoice.png", "ok": true, "s": 2.01, "err": null}
+{"i": 1117, "t": "20:00:14", "job": "agent:task_c:low", "ok": true, "s": 4.58, "err": null, "wall_s": 4.6}
+{"i": 1118, "t": "20:00:15", "job": "tool:weather1:low-denken", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 1119, "t": "20:00:17", "job": "tool:choose3:low-karte", "ok": true, "s": 1.53, "err": null, "verdict": "ok"}
+{"i": 1120, "t": "20:00:26", "job": "agent:task_e:low", "ok": true, "s": 8.69, "err": null, "wall_s": 8.7}
+{"i": 1121, "t": "20:00:27", "job": "picture:invoice.png", "ok": true, "s": 1.33, "err": null}
+{"i": 1122, "t": "20:00:28", "job": "tool:weather1:low-karte", "ok": true, "s": 1.12, "err": null, "verdict": "ok"}
+{"i": 1123, "t": "20:00:32", "job": "agent:task_h:low", "ok": true, "s": 3.9, "err": null, "wall_s": 3.9}
+{"i": 1124, "t": "20:00:33", "job": "tool:choose3:low-denken", "ok": true, "s": 1.32, "err": null, "verdict": "ok"}
+{"i": 1125, "t": "20:00:38", "job": "agent:task_e:none", "ok": true, "s": 4.89, "err": null, "wall_s": 4.9}
+{"i": 1126, "t": "20:00:41", "job": "agent:task_h:low", "ok": true, "s": 3.17, "err": null, "wall_s": 3.2}
+{"i": 1127, "t": "20:01:04", "job": "agent:task_f:low", "ok": true, "s": 22.1, "err": null, "wall_s": 22.1}
+{"i": 1128, "t": "20:01:07", "job": "agent:task_d:none", "ok": true, "s": 3.6, "err": null, "wall_s": 3.6}
+{"i": 1129, "t": "20:01:08", "job": "tool:choose3:off-t02", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1130, "t": "20:01:09", "job": "tool:choose3:low-karte", "ok": true, "s": 1.19, "err": null, "verdict": "ok"}
+{"i": 1131, "t": "20:01:13", "job": "agent:task_d:low", "ok": true, "s": 3.91, "err": null, "wall_s": 3.9}
+{"i": 1132, "t": "20:01:15", "job": "picture:screenshot.png", "ok": true, "s": 1.85, "err": null}
+{"i": 1133, "t": "20:01:18", "job": "agent:task_d:low", "ok": true, "s": 3.17, "err": null, "wall_s": 3.2}
+{"i": 1134, "t": "20:01:20", "job": "picture:invoice.png", "ok": true, "s": 1.96, "err": null}
+{"i": 1135, "t": "20:01:21", "job": "tool:weather1:low-karte", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 1136, "t": "20:01:22", "job": "tool:weather1:low-denken", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 1137, "t": "20:01:24", "job": "picture:colours.png", "ok": true, "s": 1.17, "err": null}
+{"i": 1138, "t": "20:01:25", "job": "tool:weather1:low-karte", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 1139, "t": "20:01:41", "job": "lang:40000", "ok": true, "s": 15.93, "err": null, "prompt_n": 32774, "pp": 2141.6, "tg": 66.0}
+{"i": 1140, "t": "20:01:48", "job": "agent:task_c:none", "ok": true, "s": 7.15, "err": null, "wall_s": 7.1}
+{"i": 1141, "t": "20:01:50", "job": "picture:screenshot.png", "ok": true, "s": 1.83, "err": null}
+{"i": 1142, "t": "20:01:51", "job": "tool:choose3:low-karte", "ok": true, "s": 1.57, "err": null, "verdict": "ok"}
+{"i": 1143, "t": "20:01:52", "job": "tool:choose3:low-karte", "ok": true, "s": 1.17, "err": null, "verdict": "ok"}
+{"i": 1144, "t": "20:01:54", "job": "picture:colours.png", "ok": true, "s": 1.19, "err": null}
+{"i": 1145, "t": "20:01:57", "job": "agent:task_g:none", "ok": true, "s": 3.37, "err": null, "wall_s": 3.4}
+{"i": 1146, "t": "20:02:45", "job": "lang:117000", "ok": true, "s": 48.08, "err": null, "prompt_n": 95691, "pp": 2008.5, "tg": 59.2}
+{"i": 1147, "t": "20:02:46", "job": "tool:weather1:off-karte", "ok": true, "s": 1.17, "err": null, "verdict": "ok"}
+{"i": 1148, "t": "20:02:47", "job": "tool:choose3:off-t02", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 1149, "t": "20:02:48", "job": "tool:choose3:low-denken", "ok": true, "s": 1.14, "err": null, "verdict": "ok"}
+{"i": 1150, "t": "20:02:52", "job": "picture:screenshot.png", "ok": true, "s": 3.24, "err": null}
+{"i": 1151, "t": "20:02:57", "job": "agent:task_h:none", "ok": true, "s": 5.7, "err": null, "wall_s": 5.7}
+{"i": 1152, "t": "20:02:59", "job": "tool:choose3:low-karte", "ok": true, "s": 1.74, "err": null, "verdict": "ok"}
+{"i": 1153, "t": "20:03:18", "job": "agent:task_f:none", "ok": true, "s": 19.45, "err": null, "wall_s": 19.5}
+{"i": 1154, "t": "20:03:21", "job": "agent:task_b:none", "ok": true, "s": 2.17, "err": null, "wall_s": 2.2}
+{"i": 1155, "t": "20:03:26", "job": "agent:task_i:low", "ok": true, "s": 5.69, "err": null, "wall_s": 5.7}
+{"i": 1156, "t": "20:04:15", "job": "lang:117000", "ok": true, "s": 48.28, "err": null, "prompt_n": 95691, "pp": 2010.0, "tg": 64.9}
+{"i": 1157, "t": "20:04:16", "job": "picture:invoice.png", "ok": true, "s": 1.49, "err": null}
+{"i": 1158, "t": "20:04:20", "job": "agent:task_h:none", "ok": true, "s": 3.77, "err": null, "wall_s": 3.8}
+{"i": 1159, "t": "20:04:36", "job": "lang:40000", "ok": true, "s": 15.97, "err": null, "prompt_n": 32774, "pp": 2135.2, "tg": 67.4}
+{"i": 1160, "t": "20:04:39", "job": "agent:task_a:none", "ok": true, "s": 3.2, "err": null, "wall_s": 3.2}
+{"i": 1161, "t": "20:04:41", "job": "picture:screenshot.png", "ok": true, "s": 1.74, "err": null}
+{"i": 1162, "t": "20:04:47", "job": "agent:task_h:low", "ok": true, "s": 5.83, "err": null, "wall_s": 5.8}
+{"i": 1163, "t": "20:04:48", "job": "tool:weather1:off-karte", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 1164, "t": "20:04:50", "job": "agent:task_a:none", "ok": true, "s": 2.31, "err": null, "wall_s": 2.3}
+{"i": 1165, "t": "20:05:38", "job": "lang:117000", "ok": true, "s": 48.07, "err": null, "prompt_n": 95691, "pp": 2008.6, "tg": 60.5}
+{"i": 1166, "t": "20:05:42", "job": "agent:task_g:low", "ok": true, "s": 4.24, "err": null, "wall_s": 4.2}
+{"i": 1167, "t": "20:05:46", "job": "agent:task_g:low", "ok": true, "s": 3.43, "err": null, "wall_s": 3.4}
+{"i": 1168, "t": "20:05:47", "job": "picture:invoice.png", "ok": true, "s": 1.39, "err": null}
+{"i": 1169, "t": "20:05:49", "job": "picture:screenshot.png", "ok": true, "s": 1.73, "err": null}
+{"i": 1170, "t": "20:06:37", "job": "lang:117000", "ok": true, "s": 47.92, "err": null, "prompt_n": 95691, "pp": 2014.5, "tg": 62.4}
+{"i": 1171, "t": "20:06:41", "job": "agent:task_i:low", "ok": true, "s": 4.62, "err": null, "wall_s": 4.6}
+{"i": 1172, "t": "20:06:46", "job": "agent:task_a:low", "ok": true, "s": 4.25, "err": null, "wall_s": 4.2}
+{"i": 1173, "t": "20:06:49", "job": "agent:task_i:low", "ok": true, "s": 3.11, "err": null, "wall_s": 3.1}
+{"i": 1174, "t": "20:06:50", "job": "picture:screenshot.png", "ok": true, "s": 1.8, "err": null}
+{"i": 1175, "t": "20:06:52", "job": "picture:invoice.png", "ok": true, "s": 1.56, "err": null}
+{"i": 1176, "t": "20:07:12", "job": "agent:task_f:low", "ok": true, "s": 19.48, "err": null, "wall_s": 19.5}
+{"i": 1177, "t": "20:07:17", "job": "agent:task_d:none", "ok": true, "s": 5.4, "err": null, "wall_s": 5.4}
+{"i": 1178, "t": "20:07:18", "job": "tool:choose3:off-karte", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1179, "t": "20:07:19", "job": "picture:colours.png", "ok": true, "s": 1.12, "err": null}
+{"i": 1180, "t": "20:07:20", "job": "tool:choose3:low-denken", "ok": true, "s": 1.19, "err": null, "verdict": "ok"}
+{"i": 1181, "t": "20:07:23", "job": "agent:task_d:none", "ok": true, "s": 2.63, "err": null, "wall_s": 2.6}
+{"i": 1182, "t": "20:07:26", "job": "agent:task_e:none", "ok": true, "s": 3.02, "err": null, "wall_s": 3.0}
+{"i": 1183, "t": "20:07:28", "job": "agent:task_e:none", "ok": true, "s": 1.95, "err": null, "wall_s": 2.0}
+{"i": 1184, "t": "20:07:29", "job": "tool:weather1:off-karte", "ok": true, "s": 0.96, "err": null, "verdict": "ok"}
+{"i": 1185, "t": "20:07:35", "job": "agent:task_d:low", "ok": true, "s": 5.76, "err": null, "wall_s": 5.8}
+{"i": 1186, "t": "20:07:58", "job": "agent:task_f:none", "ok": true, "s": 22.99, "err": null, "wall_s": 23.0}
+{"i": 1187, "t": "20:08:01", "job": "agent:task_i:none", "ok": true, "s": 3.53, "err": null, "wall_s": 3.5}
+{"i": 1188, "t": "20:08:05", "job": "agent:task_i:low", "ok": true, "s": 3.72, "err": null, "wall_s": 3.7}
+{"i": 1189, "t": "20:08:06", "job": "picture:invoice.png", "ok": true, "s": 1.34, "err": null}
+{"i": 1190, "t": "20:08:10", "job": "agent:task_g:low", "ok": true, "s": 3.91, "err": null, "wall_s": 3.9}
+{"i": 1191, "t": "20:08:12", "job": "picture:invoice.png", "ok": true, "s": 1.67, "err": null}
+{"i": 1192, "t": "20:08:14", "job": "agent:task_b:none", "ok": true, "s": 2.13, "err": null, "wall_s": 2.1}
+{"i": 1193, "t": "20:08:15", "job": "tool:weather1:low-karte", "ok": true, "s": 1.18, "err": null, "verdict": "ok"}
+{"i": 1194, "t": "20:09:03", "job": "lang:117000", "ok": true, "s": 48.01, "err": null, "prompt_n": 95691, "pp": 2011.1, "tg": 61.2}
+{"i": 1195, "t": "20:09:51", "job": "lang:117000", "ok": true, "s": 48.11, "err": null, "prompt_n": 95691, "pp": 2006.5, "tg": 62.4}
+{"i": 1196, "t": "20:09:53", "job": "tool:choose3:low-karte", "ok": true, "s": 1.91, "err": null, "verdict": "ok"}
+{"i": 1197, "t": "20:09:57", "job": "agent:task_d:none", "ok": true, "s": 3.46, "err": null, "wall_s": 3.5}
+{"i": 1198, "t": "20:09:58", "job": "tool:choose3:off-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 1199, "t": "20:10:01", "job": "agent:task_a:none", "ok": true, "s": 3.89, "err": null, "wall_s": 3.9}
+{"i": 1200, "t": "20:10:50", "job": "lang:117000", "ok": true, "s": 48.17, "err": null, "prompt_n": 95691, "pp": 2006.2, "tg": 54.0}
+{"i": 1201, "t": "20:10:52", "job": "agent:task_d:none", "ok": true, "s": 2.42, "err": null, "wall_s": 2.4}
+{"i": 1202, "t": "20:10:53", "job": "tool:weather1:off-karte", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 1203, "t": "20:10:56", "job": "agent:task_e:none", "ok": true, "s": 3.01, "err": null, "wall_s": 3.0}
+{"i": 1204, "t": "20:10:57", "job": "tool:choose3:off-karte", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1205, "t": "20:10:58", "job": "tool:weather1:low-karte", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 1206, "t": "20:10:59", "job": "tool:weather1:low-denken", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 1207, "t": "20:11:02", "job": "agent:task_g:none", "ok": true, "s": 3.22, "err": null, "wall_s": 3.2}
+{"i": 1208, "t": "20:11:51", "job": "lang:117000", "ok": true, "s": 48.29, "err": null, "prompt_n": 95691, "pp": 2009.8, "tg": 63.7}
+{"i": 1209, "t": "20:11:52", "job": "tool:choose3:off-karte", "ok": true, "s": 1.25, "err": null, "verdict": "ok"}
+{"i": 1210, "t": "20:11:53", "job": "tool:weather1:off-karte", "ok": true, "s": 0.84, "err": null, "verdict": "ok"}
+{"i": 1211, "t": "20:11:56", "job": "agent:task_d:none", "ok": true, "s": 3.38, "err": null, "wall_s": 3.4}
+{"i": 1212, "t": "20:11:57", "job": "tool:choose3:off-karte", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1213, "t": "20:12:02", "job": "agent:task_c:none", "ok": true, "s": 4.32, "err": null, "wall_s": 4.3}
+{"i": 1214, "t": "20:12:03", "job": "picture:colours.png", "ok": true, "s": 1.26, "err": null}
+{"i": 1215, "t": "20:12:04", "job": "tool:choose3:off-t02", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 1216, "t": "20:12:05", "job": "tool:choose3:low-karte", "ok": true, "s": 1.55, "err": null, "verdict": "ok"}
+{"i": 1217, "t": "20:12:07", "job": "tool:weather1:low-karte", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 1218, "t": "20:12:09", "job": "agent:task_h:none", "ok": false, "s": 2.43, "err": null, "wall_s": 2.4}
+{"i": 1219, "t": "20:12:10", "job": "tool:choose3:low-karte", "ok": true, "s": 1.3, "err": null, "verdict": "ok"}
+{"i": 1220, "t": "20:12:11", "job": "tool:choose3:off-t02", "ok": true, "s": 0.92, "err": null, "verdict": "ok"}
+{"i": 1221, "t": "20:12:13", "job": "agent:task_h:none", "ok": false, "s": 1.3, "err": null, "wall_s": 1.3}
+{"i": 1222, "t": "20:12:14", "job": "tool:weather1:low-denken", "ok": true, "s": 1.12, "err": null, "verdict": "ok"}
+{"i": 1223, "t": "20:12:33", "job": "agent:task_f:none", "ok": true, "s": 19.22, "err": null, "wall_s": 19.2}
+{"i": 1224, "t": "20:12:34", "job": "agent:task_h:none", "ok": false, "s": 1.64, "err": null, "wall_s": 1.6}
+{"i": 1225, "t": "20:12:41", "job": "agent:task_c:low", "ok": true, "s": 6.84, "err": null, "wall_s": 6.8}
+{"i": 1226, "t": "20:12:42", "job": "tool:weather1:off-karte", "ok": true, "s": 1.03, "err": null, "verdict": "ok"}
+{"i": 1227, "t": "20:12:46", "job": "agent:task_i:none", "ok": true, "s": 3.76, "err": null, "wall_s": 3.8}
+{"i": 1228, "t": "20:13:34", "job": "lang:117000", "ok": true, "s": 48.18, "err": null, "prompt_n": 95691, "pp": 2014.0, "tg": 65.4}
+{"i": 1229, "t": "20:13:39", "job": "agent:task_g:low", "ok": true, "s": 4.56, "err": null, "wall_s": 4.6}
+{"i": 1230, "t": "20:13:40", "job": "tool:weather1:low-karte", "ok": true, "s": 1.25, "err": null, "verdict": "ok"}
+{"i": 1231, "t": "20:13:41", "job": "tool:weather1:low-karte", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 1232, "t": "20:13:42", "job": "picture:colours.png", "ok": true, "s": 1.12, "err": null}
+{"i": 1233, "t": "20:13:58", "job": "lang:40000", "ok": true, "s": 15.93, "err": null, "prompt_n": 32774, "pp": 2141.3, "tg": 67.0}
+{"i": 1234, "t": "20:14:00", "job": "picture:screenshot.png", "ok": true, "s": 1.93, "err": null}
+{"i": 1235, "t": "20:14:06", "job": "agent:task_b:low", "ok": true, "s": 6.11, "err": null, "wall_s": 6.1}
+{"i": 1236, "t": "20:14:11", "job": "agent:task_i:none", "ok": true, "s": 4.98, "err": null, "wall_s": 5.0}
+{"i": 1237, "t": "20:14:15", "job": "agent:task_g:none", "ok": true, "s": 3.32, "err": null, "wall_s": 3.3}
+{"i": 1238, "t": "20:14:16", "job": "picture:invoice.png", "ok": true, "s": 1.35, "err": null}
+{"i": 1239, "t": "20:15:04", "job": "lang:117000", "ok": true, "s": 48.21, "err": null, "prompt_n": 95691, "pp": 2012.2, "tg": 66.7}
+{"i": 1240, "t": "20:15:06", "job": "agent:task_i:none", "ok": true, "s": 2.31, "err": null, "wall_s": 2.3}
+{"i": 1241, "t": "20:15:08", "job": "picture:colours.png", "ok": true, "s": 1.24, "err": null}
+{"i": 1242, "t": "20:15:09", "job": "picture:screenshot.png", "ok": true, "s": 1.76, "err": null}
+{"i": 1243, "t": "20:15:11", "job": "tool:weather1:low-denken", "ok": true, "s": 1.17, "err": null, "verdict": "ok"}
+{"i": 1244, "t": "20:15:18", "job": "agent:task_e:low", "ok": true, "s": 7.71, "err": null, "wall_s": 7.7}
+{"i": 1245, "t": "20:15:20", "job": "picture:colours.png", "ok": true, "s": 1.31, "err": null}
+{"i": 1246, "t": "20:15:24", "job": "agent:task_b:low", "ok": true, "s": 4.36, "err": null, "wall_s": 4.4}
+{"i": 1247, "t": "20:15:27", "job": "agent:task_a:low", "ok": true, "s": 3.41, "err": null, "wall_s": 3.4}
+{"i": 1248, "t": "20:15:33", "job": "agent:task_d:none", "ok": true, "s": 5.51, "err": null, "wall_s": 5.5}
+{"i": 1249, "t": "20:15:34", "job": "agent:task_b:low", "ok": true, "s": 1.28, "err": null, "wall_s": 1.3}
+{"i": 1250, "t": "20:15:37", "job": "agent:task_i:none", "ok": true, "s": 3.1, "err": null, "wall_s": 3.1}
+{"i": 1251, "t": "20:15:39", "job": "tool:weather1:low-denken", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 1252, "t": "20:15:42", "job": "agent:task_i:low", "ok": true, "s": 3.88, "err": null, "wall_s": 3.9}
+{"i": 1253, "t": "20:16:04", "job": "agent:task_f:none", "ok": true, "s": 21.96, "err": null, "wall_s": 22.0}
+{"i": 1254, "t": "20:16:07", "job": "agent:task_b:none", "ok": true, "s": 2.23, "err": null, "wall_s": 2.2}
+{"i": 1255, "t": "20:16:08", "job": "agent:task_f:none", "ok": true, "s": 0.98, "err": null, "wall_s": 1.0}
+{"i": 1256, "t": "20:16:09", "job": "tool:choose3:low-karte", "ok": true, "s": 1.67, "err": null, "verdict": "ok"}
+{"i": 1257, "t": "20:16:12", "job": "agent:task_h:none", "ok": false, "s": 2.32, "err": null, "wall_s": 2.3}
+{"i": 1258, "t": "20:16:14", "job": "picture:invoice.png", "ok": true, "s": 1.95, "err": null}
+{"i": 1259, "t": "20:16:14", "job": "tool:weather1:off-karte", "ok": true, "s": 0.92, "err": null, "verdict": "ok"}
+{"i": 1260, "t": "20:16:15", "job": "tool:weather1:off-t02", "ok": true, "s": 0.87, "err": null, "verdict": "ok"}
+{"i": 1261, "t": "20:16:22", "job": "agent:task_b:low", "ok": true, "s": 6.38, "err": null, "wall_s": 6.4}
+{"i": 1262, "t": "20:16:23", "job": "tool:choose3:off-t02", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 1263, "t": "20:16:27", "job": "agent:task_h:none", "ok": false, "s": 4.31, "err": null, "wall_s": 4.3}
+{"i": 1264, "t": "20:16:28", "job": "picture:colours.png", "ok": true, "s": 1.19, "err": null}
+{"i": 1265, "t": "20:16:30", "job": "tool:choose3:low-denken", "ok": true, "s": 1.49, "err": null, "verdict": "ok"}
+{"i": 1266, "t": "20:16:31", "job": "tool:weather1:off-karte", "ok": true, "s": 0.86, "err": null, "verdict": "ok"}
+{"i": 1267, "t": "20:17:19", "job": "lang:117000", "ok": true, "s": 48.21, "err": null, "prompt_n": 95691, "pp": 2014.7, "tg": 60.7}
+{"i": 1268, "t": "20:17:23", "job": "agent:task_g:none", "ok": true, "s": 4.0, "err": null, "wall_s": 4.0}
+{"i": 1269, "t": "20:17:26", "job": "agent:task_d:none", "ok": true, "s": 3.48, "err": null, "wall_s": 3.5}
+{"i": 1270, "t": "20:17:33", "job": "agent:task_a:low", "ok": true, "s": 6.29, "err": null, "wall_s": 6.3}
+{"i": 1271, "t": "20:17:37", "job": "agent:task_d:low", "ok": true, "s": 3.97, "err": null, "wall_s": 4.0}
+{"i": 1272, "t": "20:17:38", "job": "tool:weather1:low-karte", "ok": true, "s": 1.19, "err": null, "verdict": "ok"}
+{"i": 1273, "t": "20:17:40", "job": "agent:task_a:low", "ok": true, "s": 2.53, "err": null, "wall_s": 2.5}
+{"i": 1274, "t": "20:17:56", "job": "lang:40000", "ok": true, "s": 15.99, "err": null, "prompt_n": 32774, "pp": 2131.8, "tg": 67.4}
+{"i": 1275, "t": "20:17:57", "job": "tool:choose3:off-t02", "ok": true, "s": 1.11, "err": null, "verdict": "ok"}
+{"i": 1276, "t": "20:17:58", "job": "tool:weather1:low-karte", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 1277, "t": "20:17:59", "job": "tool:weather1:low-denken", "ok": true, "s": 0.9, "err": null, "verdict": "ok"}
+{"i": 1278, "t": "20:18:02", "job": "agent:task_a:low", "ok": true, "s": 2.14, "err": null, "wall_s": 2.1}
+{"i": 1279, "t": "20:18:03", "job": "tool:choose3:low-karte", "ok": true, "s": 1.58, "err": null, "verdict": "ok"}
+{"i": 1280, "t": "20:18:08", "job": "agent:task_h:none", "ok": false, "s": 4.81, "err": null, "wall_s": 4.8}
+{"i": 1281, "t": "20:18:11", "job": "agent:task_h:none", "ok": true, "s": 3.08, "err": null, "wall_s": 3.1}
+{"i": 1282, "t": "20:18:12", "job": "tool:choose3:off-t02", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1283, "t": "20:18:13", "job": "tool:choose3:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 1284, "t": "20:18:15", "job": "picture:invoice.png", "ok": true, "s": 1.89, "err": null}
+{"i": 1285, "t": "20:18:16", "job": "tool:weather1:low-karte", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 1286, "t": "20:18:22", "job": "agent:task_h:low", "ok": true, "s": 6.18, "err": null, "wall_s": 6.2}
+{"i": 1287, "t": "20:18:24", "job": "tool:choose3:low-denken", "ok": true, "s": 1.37, "err": null, "verdict": "ok"}
+{"i": 1288, "t": "20:18:27", "job": "agent:task_i:low", "ok": true, "s": 3.55, "err": null, "wall_s": 3.5}
+{"i": 1289, "t": "20:18:33", "job": "agent:task_e:low", "ok": true, "s": 5.69, "err": null, "wall_s": 5.7}
+{"i": 1290, "t": "20:18:34", "job": "picture:colours.png", "ok": true, "s": 1.2, "err": null}
+{"i": 1291, "t": "20:18:38", "job": "agent:task_g:low", "ok": true, "s": 3.89, "err": null, "wall_s": 3.9}
+{"i": 1292, "t": "20:18:42", "job": "agent:task_d:low", "ok": true, "s": 4.01, "err": null, "wall_s": 4.0}
+{"i": 1293, "t": "20:18:45", "job": "agent:task_g:low", "ok": true, "s": 3.49, "err": null, "wall_s": 3.5}
+{"i": 1294, "t": "20:19:01", "job": "lang:40000", "ok": true, "s": 16.02, "err": null, "prompt_n": 32774, "pp": 2128.7, "tg": 66.3}
+{"i": 1295, "t": "20:19:21", "job": "agent:task_f:low", "ok": true, "s": 19.47, "err": null, "wall_s": 19.5}
+{"i": 1296, "t": "20:19:22", "job": "tool:weather1:low-karte", "ok": true, "s": 1.29, "err": null, "verdict": "ok"}
+{"i": 1297, "t": "20:19:38", "job": "lang:40000", "ok": true, "s": 15.93, "err": null, "prompt_n": 32774, "pp": 2140.2, "tg": 67.1}
+{"i": 1298, "t": "20:19:40", "job": "picture:invoice.png", "ok": true, "s": 2.07, "err": null}
+{"i": 1299, "t": "20:19:41", "job": "tool:weather1:low-denken", "ok": true, "s": 1.17, "err": null, "verdict": "ok"}
+{"i": 1300, "t": "20:19:57", "job": "lang:40000", "ok": true, "s": 15.93, "err": null, "prompt_n": 32774, "pp": 2142.4, "tg": 65.9}
+{"i": 1301, "t": "20:19:58", "job": "tool:choose3:off-karte", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1302, "t": "20:20:05", "job": "agent:task_a:low", "ok": true, "s": 6.31, "err": null, "wall_s": 6.3}
+{"i": 1303, "t": "20:20:09", "job": "agent:task_h:low", "ok": true, "s": 4.0, "err": null, "wall_s": 4.0}
+{"i": 1304, "t": "20:20:16", "job": "agent:task_c:none", "ok": true, "s": 7.13, "err": null, "wall_s": 7.1}
+{"i": 1305, "t": "20:21:04", "job": "lang:117000", "ok": true, "s": 48.21, "err": null, "prompt_n": 95691, "pp": 2013.5, "tg": 63.4}
+{"i": 1306, "t": "20:21:05", "job": "tool:weather1:low-denken", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 1307, "t": "20:21:06", "job": "tool:weather1:low-denken", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 1308, "t": "20:21:11", "job": "agent:task_c:low", "ok": true, "s": 4.52, "err": null, "wall_s": 4.5}
+{"i": 1309, "t": "20:21:13", "job": "picture:screenshot.png", "ok": true, "s": 1.82, "err": null}
+{"i": 1310, "t": "20:21:18", "job": "agent:task_g:none", "ok": true, "s": 4.96, "err": null, "wall_s": 5.0}
+{"i": 1311, "t": "20:21:21", "job": "agent:task_e:none", "ok": true, "s": 3.12, "err": null, "wall_s": 3.1}
+{"i": 1312, "t": "20:21:37", "job": "lang:40000", "ok": true, "s": 15.95, "err": null, "prompt_n": 32774, "pp": 2143.0, "tg": 66.8}
+{"i": 1313, "t": "20:21:40", "job": "agent:task_h:none", "ok": false, "s": 2.89, "err": null, "wall_s": 2.9}
+{"i": 1314, "t": "20:21:45", "job": "agent:task_i:low", "ok": true, "s": 5.76, "err": null, "wall_s": 5.8}
+{"i": 1315, "t": "20:21:46", "job": "tool:choose3:off-karte", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1316, "t": "20:21:52", "job": "agent:task_c:low", "ok": true, "s": 5.12, "err": null, "wall_s": 5.1}
+{"i": 1317, "t": "20:21:55", "job": "agent:task_g:none", "ok": true, "s": 3.19, "err": null, "wall_s": 3.2}
+{"i": 1318, "t": "20:21:56", "job": "tool:weather1:low-denken", "ok": true, "s": 1.23, "err": null, "verdict": "ok"}
+{"i": 1319, "t": "20:21:59", "job": "agent:task_d:none", "ok": true, "s": 3.41, "err": null, "wall_s": 3.4}
+{"i": 1320, "t": "20:22:01", "job": "tool:choose3:low-denken", "ok": true, "s": 1.32, "err": null, "verdict": "ok"}
+{"i": 1321, "t": "20:22:05", "job": "agent:task_a:low", "ok": true, "s": 4.33, "err": null, "wall_s": 4.3}
+{"i": 1322, "t": "20:22:25", "job": "agent:task_f:none", "ok": true, "s": 19.47, "err": null, "wall_s": 19.5}
+{"i": 1323, "t": "20:22:29", "job": "agent:task_h:none", "ok": true, "s": 4.03, "err": null, "wall_s": 4.0}
+{"i": 1324, "t": "20:22:30", "job": "picture:invoice.png", "ok": true, "s": 1.27, "err": null}
+{"i": 1325, "t": "20:22:34", "job": "agent:task_a:none", "ok": true, "s": 4.1, "err": null, "wall_s": 4.1}
+{"i": 1326, "t": "20:22:37", "job": "agent:task_g:none", "ok": true, "s": 3.17, "err": null, "wall_s": 3.2}
+{"i": 1327, "t": "20:22:58", "job": "agent:task_f:low", "ok": true, "s": 21.37, "err": null, "wall_s": 21.4}
+{"i": 1328, "t": "20:23:02", "job": "agent:task_d:none", "ok": true, "s": 3.55, "err": null, "wall_s": 3.5}
+{"i": 1329, "t": "20:23:04", "job": "picture:invoice.png", "ok": true, "s": 1.63, "err": null}
+{"i": 1330, "t": "20:23:05", "job": "picture:colours.png", "ok": true, "s": 1.14, "err": null}
+{"i": 1331, "t": "20:23:06", "job": "tool:weather1:low-karte", "ok": true, "s": 1.18, "err": null, "verdict": "ok"}
+{"i": 1332, "t": "20:23:08", "job": "tool:choose3:low-denken", "ok": true, "s": 1.6, "err": null, "verdict": "ok"}
+{"i": 1333, "t": "20:23:09", "job": "tool:weather1:low-denken", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 1334, "t": "20:23:09", "job": "tool:weather1:off-karte", "ok": true, "s": 0.85, "err": null, "verdict": "ok"}
+{"i": 1335, "t": "20:23:11", "job": "tool:choose3:low-denken", "ok": true, "s": 1.16, "err": null, "verdict": "ok"}
+{"i": 1336, "t": "20:23:12", "job": "tool:weather1:low-karte", "ok": true, "s": 1.09, "err": null, "verdict": "ok"}
+{"i": 1337, "t": "20:23:17", "job": "agent:task_d:none", "ok": false, "s": 5.3, "err": null, "wall_s": 5.3}
+{"i": 1338, "t": "20:23:20", "job": "agent:task_g:none", "ok": true, "s": 3.08, "err": null, "wall_s": 3.1}
+{"i": 1339, "t": "20:23:21", "job": "picture:colours.png", "ok": true, "s": 1.23, "err": null}
+{"i": 1340, "t": "20:23:27", "job": "agent:task_d:low", "ok": true, "s": 6.09, "err": null, "wall_s": 6.1}
+{"i": 1341, "t": "20:23:43", "job": "lang:40000", "ok": true, "s": 15.72, "err": null, "prompt_n": 32774, "pp": 2137.8, "tg": 62.0}
+{"i": 1342, "t": "20:23:45", "job": "tool:choose3:low-karte", "ok": true, "s": 1.71, "err": null, "verdict": "ok"}
+{"i": 1343, "t": "20:23:48", "job": "agent:task_d:none", "ok": true, "s": 3.09, "err": null, "wall_s": 3.1}
+{"i": 1344, "t": "20:24:08", "job": "agent:task_f:low", "ok": true, "s": 20.41, "err": null, "wall_s": 20.4}
+{"i": 1345, "t": "20:24:10", "job": "picture:invoice.png", "ok": true, "s": 1.43, "err": null}
+{"i": 1346, "t": "20:24:11", "job": "tool:choose3:off-karte", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 1347, "t": "20:24:27", "job": "lang:40000", "ok": true, "s": 15.93, "err": null, "prompt_n": 32774, "pp": 2143.7, "tg": 64.5}
+{"i": 1348, "t": "20:24:30", "job": "agent:task_i:none", "ok": true, "s": 3.15, "err": null, "wall_s": 3.2}
+{"i": 1349, "t": "20:24:32", "job": "tool:choose3:low-karte", "ok": true, "s": 1.7, "err": null, "verdict": "ok"}
+{"i": 1350, "t": "20:24:33", "job": "picture:invoice.png", "ok": true, "s": 1.25, "err": null}
+{"i": 1351, "t": "20:24:35", "job": "agent:task_i:none", "ok": true, "s": 2.51, "err": null, "wall_s": 2.5}
+{"i": 1352, "t": "20:24:36", "job": "tool:weather1:off-t02", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 1353, "t": "20:24:38", "job": "tool:choose3:low-denken", "ok": true, "s": 1.59, "err": null, "verdict": "ok"}
+{"i": 1354, "t": "20:24:44", "job": "agent:task_a:low", "ok": true, "s": 6.4, "err": null, "wall_s": 6.4}
+{"i": 1355, "t": "20:24:45", "job": "tool:choose3:off-karte", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 1356, "t": "20:24:46", "job": "tool:choose3:off-karte", "ok": true, "s": 0.92, "err": null, "verdict": "ok"}
+{"i": 1357, "t": "20:24:51", "job": "agent:task_d:none", "ok": true, "s": 5.2, "err": null, "wall_s": 5.2}
+{"i": 1358, "t": "20:24:52", "job": "tool:weather1:off-karte", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 1359, "t": "20:24:54", "job": "tool:choose3:low-denken", "ok": true, "s": 1.53, "err": null, "verdict": "ok"}
+{"i": 1360, "t": "20:25:01", "job": "agent:task_a:low", "ok": true, "s": 6.55, "err": null, "wall_s": 6.5}
+{"i": 1361, "t": "20:25:06", "job": "agent:task_a:none", "ok": true, "s": 5.77, "err": null, "wall_s": 5.8}
+{"i": 1362, "t": "20:25:09", "job": "agent:task_e:none", "ok": true, "s": 3.12, "err": null, "wall_s": 3.1}
+{"i": 1363, "t": "20:25:57", "job": "lang:117000", "ok": true, "s": 47.93, "err": null, "prompt_n": 95691, "pp": 2014.7, "tg": 60.7}
+{"i": 1364, "t": "20:25:59", "job": "picture:screenshot.png", "ok": true, "s": 1.98, "err": null}
+{"i": 1365, "t": "20:26:04", "job": "agent:task_i:none", "ok": true, "s": 4.65, "err": null, "wall_s": 4.6}
+{"i": 1366, "t": "20:26:05", "job": "tool:weather1:off-t02", "ok": true, "s": 1.01, "err": null, "verdict": "ok"}
+{"i": 1367, "t": "20:26:08", "job": "agent:task_d:none", "ok": true, "s": 3.42, "err": null, "wall_s": 3.4}
+{"i": 1368, "t": "20:26:20", "job": "agent:task_e:low", "ok": true, "s": 12.0, "err": null, "wall_s": 12.0}
+{"i": 1369, "t": "20:26:42", "job": "agent:task_f:none", "ok": true, "s": 21.27, "err": null, "wall_s": 21.3}
+{"i": 1370, "t": "20:26:43", "job": "tool:weather1:off-karte", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1371, "t": "20:26:47", "job": "agent:task_h:low", "ok": true, "s": 3.96, "err": null, "wall_s": 4.0}
+{"i": 1372, "t": "20:26:49", "job": "agent:task_d:none", "ok": true, "s": 2.25, "err": null, "wall_s": 2.2}
+{"i": 1373, "t": "20:27:09", "job": "agent:task_f:low", "ok": true, "s": 19.85, "err": null, "wall_s": 19.9}
+{"i": 1374, "t": "20:27:57", "job": "lang:117000", "ok": true, "s": 48.14, "err": null, "prompt_n": 95691, "pp": 2006.0, "tg": 59.4}
+{"i": 1375, "t": "20:28:01", "job": "agent:task_i:low", "ok": true, "s": 3.99, "err": null, "wall_s": 4.0}
+{"i": 1376, "t": "20:28:03", "job": "picture:screenshot.png", "ok": true, "s": 1.82, "err": null}
+{"i": 1377, "t": "20:28:51", "job": "lang:117000", "ok": true, "s": 47.91, "err": null, "prompt_n": 95691, "pp": 2014.8, "tg": 62.4}
+{"i": 1378, "t": "20:28:54", "job": "agent:task_i:low", "ok": true, "s": 2.93, "err": null, "wall_s": 2.9}
+{"i": 1379, "t": "20:28:57", "job": "agent:task_h:low", "ok": true, "s": 3.61, "err": null, "wall_s": 3.6}
+{"i": 1380, "t": "20:29:02", "job": "agent:task_b:low", "ok": true, "s": 4.41, "err": null, "wall_s": 4.4}
+{"i": 1381, "t": "20:29:06", "job": "agent:task_h:none", "ok": false, "s": 3.93, "err": null, "wall_s": 3.9}
+{"i": 1382, "t": "20:29:54", "job": "lang:117000", "ok": true, "s": 47.99, "err": null, "prompt_n": 95691, "pp": 2014.0, "tg": 53.4}
+{"i": 1383, "t": "20:29:55", "job": "agent:task_b:low", "ok": true, "s": 1.44, "err": null, "wall_s": 1.4}
+{"i": 1384, "t": "20:30:00", "job": "agent:task_d:none", "ok": true, "s": 5.07, "err": null, "wall_s": 5.1}
+{"i": 1385, "t": "20:30:19", "job": "agent:task_f:none", "ok": true, "s": 19.27, "err": null, "wall_s": 19.3}
+{"i": 1386, "t": "20:30:39", "job": "agent:task_f:low", "ok": true, "s": 19.55, "err": null, "wall_s": 19.5}
+{"i": 1387, "t": "20:30:40", "job": "tool:choose3:low-karte", "ok": true, "s": 1.38, "err": null, "verdict": "ok"}
+{"i": 1388, "t": "20:30:43", "job": "agent:task_d:none", "ok": true, "s": 2.47, "err": null, "wall_s": 2.5}
+{"i": 1389, "t": "20:30:45", "job": "agent:task_f:low", "ok": true, "s": 2.03, "err": null, "wall_s": 2.0}
+{"i": 1390, "t": "20:30:46", "job": "picture:colours.png", "ok": true, "s": 1.25, "err": null}
+{"i": 1391, "t": "20:30:50", "job": "agent:task_e:low", "ok": true, "s": 3.93, "err": null, "wall_s": 3.9}
+{"i": 1392, "t": "20:30:52", "job": "tool:choose3:low-karte", "ok": true, "s": 1.79, "err": null, "verdict": "ok"}
+{"i": 1393, "t": "20:30:53", "job": "picture:screenshot.png", "ok": true, "s": 1.75, "err": null}
+{"i": 1394, "t": "20:30:57", "job": "agent:task_b:none", "ok": true, "s": 3.91, "err": null, "wall_s": 3.9}
+{"i": 1395, "t": "20:30:58", "job": "tool:weather1:off-karte", "ok": true, "s": 0.95, "err": null, "verdict": "ok"}
+{"i": 1396, "t": "20:31:03", "job": "agent:task_c:low", "ok": true, "s": 4.73, "err": null, "wall_s": 4.7}
+{"i": 1397, "t": "20:31:08", "job": "agent:task_h:low", "ok": true, "s": 4.82, "err": null, "wall_s": 4.8}
+{"i": 1398, "t": "20:31:09", "job": "agent:task_b:none", "ok": true, "s": 0.91, "err": null, "wall_s": 0.9}
+{"i": 1399, "t": "20:31:10", "job": "tool:choose3:off-t02", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 1400, "t": "20:31:11", "job": "picture:colours.png", "ok": true, "s": 1.15, "err": null}
+{"i": 1401, "t": "20:31:31", "job": "agent:task_f:low", "ok": true, "s": 19.66, "err": null, "wall_s": 19.7}
+{"i": 1402, "t": "20:31:33", "job": "picture:screenshot.png", "ok": true, "s": 1.91, "err": null}
+{"i": 1403, "t": "20:31:34", "job": "picture:screenshot.png", "ok": true, "s": 1.68, "err": null}
+{"i": 1404, "t": "20:31:38", "job": "agent:task_b:none", "ok": true, "s": 3.97, "err": null, "wall_s": 4.0}
+{"i": 1405, "t": "20:31:39", "job": "tool:weather1:off-t02", "ok": true, "s": 0.97, "err": null, "verdict": "ok"}
+{"i": 1406, "t": "20:31:43", "job": "agent:task_d:none", "ok": true, "s": 3.36, "err": null, "wall_s": 3.4}
+{"i": 1407, "t": "20:31:44", "job": "tool:choose3:off-t02", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 1408, "t": "20:31:45", "job": "tool:choose3:low-karte", "ok": true, "s": 1.55, "err": null, "verdict": "ok"}
+{"i": 1409, "t": "20:31:49", "job": "agent:task_h:none", "ok": true, "s": 3.5, "err": null, "wall_s": 3.5}
+{"i": 1410, "t": "20:32:10", "job": "agent:task_f:low", "ok": true, "s": 21.35, "err": null, "wall_s": 21.4}
+{"i": 1411, "t": "20:32:11", "job": "tool:choose3:off-t02", "ok": true, "s": 1.13, "err": null, "verdict": "ok"}
+{"i": 1412, "t": "20:32:12", "job": "tool:weather1:low-denken", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 1413, "t": "20:32:14", "job": "picture:invoice.png", "ok": true, "s": 2.05, "err": null}
+{"i": 1414, "t": "20:32:15", "job": "tool:choose3:low-karte", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 1415, "t": "20:32:19", "job": "agent:task_d:low", "ok": true, "s": 4.07, "err": null, "wall_s": 4.1}
+{"i": 1416, "t": "20:32:23", "job": "agent:task_h:low", "ok": true, "s": 3.81, "err": null, "wall_s": 3.8}
+{"i": 1417, "t": "20:32:40", "job": "agent:task_e:low", "ok": true, "s": 16.96, "err": null, "wall_s": 17.0}
+{"i": 1418, "t": "20:32:41", "job": "tool:weather1:low-karte", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 1419, "t": "20:32:46", "job": "agent:task_e:none", "ok": true, "s": 4.87, "err": null, "wall_s": 4.9}
+{"i": 1420, "t": "20:32:51", "job": "agent:task_c:low", "ok": true, "s": 4.8, "err": null, "wall_s": 4.8}
+{"i": 1421, "t": "20:32:52", "job": "tool:weather1:off-t02", "ok": true, "s": 1.04, "err": null, "verdict": "ok"}
+{"i": 1422, "t": "20:32:56", "job": "agent:task_d:low", "ok": true, "s": 4.02, "err": null, "wall_s": 4.0}
+{"i": 1423, "t": "20:32:57", "job": "tool:choose3:off-t02", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 1424, "t": "20:32:59", "job": "tool:choose3:low-karte", "ok": true, "s": 1.54, "err": null, "verdict": "ok"}
+{"i": 1425, "t": "20:33:00", "job": "tool:choose3:low-denken", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 1426, "t": "20:33:05", "job": "agent:task_e:none", "ok": true, "s": 4.92, "err": null, "wall_s": 4.9}
+{"i": 1427, "t": "20:33:09", "job": "agent:task_h:none", "ok": true, "s": 4.14, "err": null, "wall_s": 4.1}
+{"i": 1428, "t": "20:33:10", "job": "tool:choose3:off-t02", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 1429, "t": "20:33:29", "job": "agent:task_f:none", "ok": true, "s": 19.22, "err": null, "wall_s": 19.2}
+{"i": 1430, "t": "20:33:34", "job": "agent:task_b:low", "ok": true, "s": 4.45, "err": null, "wall_s": 4.5}
+{"i": 1431, "t": "20:33:35", "job": "tool:weather1:off-karte", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 1432, "t": "20:33:36", "job": "agent:task_b:low", "ok": true, "s": 1.1, "err": null, "wall_s": 1.1}
+{"i": 1433, "t": "20:33:39", "job": "agent:task_g:none", "ok": true, "s": 3.24, "err": null, "wall_s": 3.2}
+{"i": 1434, "t": "20:33:40", "job": "agent:task_f:none", "ok": true, "s": 1.3, "err": null, "wall_s": 1.3}
+{"i": 1435, "t": "20:33:57", "job": "lang:40000", "ok": true, "s": 16.05, "err": null, "prompt_n": 32774, "pp": 2125.3, "tg": 66.3}
+{"i": 1436, "t": "20:34:01", "job": "agent:task_c:none", "ok": true, "s": 4.61, "err": null, "wall_s": 4.6}
+{"i": 1437, "t": "20:34:02", "job": "tool:weather1:low-denken", "ok": true, "s": 1.24, "err": null, "verdict": "ok"}
+{"i": 1438, "t": "20:34:04", "job": "tool:choose3:low-denken", "ok": true, "s": 1.16, "err": null, "verdict": "ok"}
+{"i": 1439, "t": "20:34:05", "job": "picture:screenshot.png", "ok": true, "s": 1.75, "err": null}
+{"i": 1440, "t": "20:34:06", "job": "tool:weather1:off-t02", "ok": true, "s": 0.88, "err": null, "verdict": "ok"}
+{"i": 1441, "t": "20:34:22", "job": "lang:40000", "ok": true, "s": 15.95, "err": null, "prompt_n": 32774, "pp": 2137.3, "tg": 67.1}
+{"i": 1442, "t": "20:34:27", "job": "agent:task_e:none", "ok": true, "s": 5.13, "err": null, "wall_s": 5.1}
+{"i": 1443, "t": "20:34:28", "job": "picture:colours.png", "ok": true, "s": 1.17, "err": null}
+{"i": 1444, "t": "20:34:32", "job": "agent:task_a:none", "ok": true, "s": 3.22, "err": null, "wall_s": 3.2}
+{"i": 1445, "t": "20:34:39", "job": "agent:task_e:low", "ok": true, "s": 7.3, "err": null, "wall_s": 7.3}
+{"i": 1446, "t": "20:34:43", "job": "agent:task_g:none", "ok": true, "s": 3.62, "err": null, "wall_s": 3.6}
+{"i": 1447, "t": "20:34:45", "job": "agent:task_a:none", "ok": true, "s": 2.07, "err": null, "wall_s": 2.1}
+{"i": 1448, "t": "20:35:05", "job": "agent:task_f:low", "ok": true, "s": 20.45, "err": null, "wall_s": 20.4}
+{"i": 1449, "t": "20:35:06", "job": "tool:choose3:low-denken", "ok": true, "s": 1.38, "err": null, "verdict": "ok"}
+{"i": 1450, "t": "20:35:11", "job": "agent:task_g:low", "ok": true, "s": 4.08, "err": null, "wall_s": 4.1}
+{"i": 1451, "t": "20:35:12", "job": "tool:choose3:low-karte", "ok": true, "s": 1.33, "err": null, "verdict": "ok"}
+{"i": 1452, "t": "20:35:14", "job": "picture:screenshot.png", "ok": true, "s": 2.46, "err": null}
+{"i": 1453, "t": "20:35:16", "job": "tool:choose3:low-karte", "ok": true, "s": 1.27, "err": null, "verdict": "ok"}
+{"i": 1454, "t": "20:35:17", "job": "picture:colours.png", "ok": true, "s": 1.15, "err": null}
+{"i": 1455, "t": "20:35:18", "job": "tool:weather1:low-karte", "ok": true, "s": 1.11, "err": null, "verdict": "ok"}
+{"i": 1456, "t": "20:35:19", "job": "tool:choose3:low-karte", "ok": true, "s": 1.6, "err": null, "verdict": "ok"}
+{"i": 1457, "t": "20:35:20", "job": "tool:weather1:off-t02", "ok": true, "s": 0.86, "err": null, "verdict": "ok"}
+{"i": 1458, "t": "20:35:22", "job": "picture:invoice.png", "ok": true, "s": 1.82, "err": null}
+{"i": 1459, "t": "20:35:23", "job": "tool:weather1:low-denken", "ok": true, "s": 1.16, "err": null, "verdict": "ok"}
+{"i": 1460, "t": "20:35:39", "job": "lang:40000", "ok": true, "s": 15.97, "err": null, "prompt_n": 32774, "pp": 2136.5, "tg": 65.9}
+{"i": 1461, "t": "20:35:41", "job": "picture:screenshot.png", "ok": true, "s": 1.84, "err": null}
+{"i": 1462, "t": "20:35:47", "job": "agent:task_i:low", "ok": true, "s": 5.78, "err": null, "wall_s": 5.8}
+{"i": 1463, "t": "20:35:51", "job": "agent:task_a:low", "ok": true, "s": 3.8, "err": null, "wall_s": 3.8}
+{"i": 1464, "t": "20:36:39", "job": "lang:117000", "ok": true, "s": 48.25, "err": null, "prompt_n": 95691, "pp": 2011.1, "tg": 64.3}
+{"i": 1465, "t": "20:36:44", "job": "agent:task_e:none", "ok": true, "s": 5.13, "err": null, "wall_s": 5.1}
+{"i": 1466, "t": "20:36:45", "job": "tool:weather1:off-karte", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 1467, "t": "20:36:49", "job": "agent:task_g:low", "ok": true, "s": 3.99, "err": null, "wall_s": 4.0}
+{"i": 1468, "t": "20:36:53", "job": "agent:task_h:low", "ok": true, "s": 4.23, "err": null, "wall_s": 4.2}
+{"i": 1469, "t": "20:36:55", "job": "picture:screenshot.png", "ok": true, "s": 1.82, "err": null}
+{"i": 1470, "t": "20:36:56", "job": "picture:colours.png", "ok": true, "s": 1.15, "err": null}
+{"i": 1471, "t": "20:37:02", "job": "agent:task_c:none", "ok": true, "s": 6.05, "err": null, "wall_s": 6.1}
+{"i": 1472, "t": "20:37:22", "job": "agent:task_f:low", "ok": true, "s": 19.72, "err": null, "wall_s": 19.7}
+{"i": 1473, "t": "20:37:23", "job": "tool:weather1:off-karte", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1474, "t": "20:37:24", "job": "tool:choose3:off-karte", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 1475, "t": "20:37:25", "job": "agent:task_f:low", "ok": true, "s": 1.25, "err": null, "wall_s": 1.3}
+{"i": 1476, "t": "20:37:29", "job": "agent:task_e:none", "ok": true, "s": 3.44, "err": null, "wall_s": 3.4}
+{"i": 1477, "t": "20:37:32", "job": "agent:task_g:none", "ok": true, "s": 3.39, "err": null, "wall_s": 3.4}
+{"i": 1478, "t": "20:37:36", "job": "agent:task_i:none", "ok": true, "s": 3.92, "err": null, "wall_s": 3.9}
+{"i": 1479, "t": "20:37:40", "job": "agent:task_c:none", "ok": true, "s": 3.62, "err": null, "wall_s": 3.6}
+{"i": 1480, "t": "20:37:44", "job": "agent:task_b:low", "ok": true, "s": 4.33, "err": null, "wall_s": 4.3}
+{"i": 1481, "t": "20:38:32", "job": "lang:117000", "ok": true, "s": 47.92, "err": null, "prompt_n": 95691, "pp": 2015.0, "tg": 61.0}
+{"i": 1482, "t": "20:38:37", "job": "agent:task_a:none", "ok": true, "s": 4.81, "err": null, "wall_s": 4.8}
+{"i": 1483, "t": "20:38:39", "job": "agent:task_a:none", "ok": true, "s": 2.72, "err": null, "wall_s": 2.7}
+{"i": 1484, "t": "20:38:40", "job": "tool:choose3:off-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 1485, "t": "20:38:43", "job": "agent:task_e:none", "ok": true, "s": 2.98, "err": null, "wall_s": 3.0}
+{"i": 1486, "t": "20:38:49", "job": "agent:task_h:low", "ok": true, "s": 5.52, "err": null, "wall_s": 5.5}
+{"i": 1487, "t": "20:38:50", "job": "tool:choose3:low-denken", "ok": true, "s": 1.3, "err": null, "verdict": "ok"}
+{"i": 1488, "t": "20:38:52", "job": "picture:invoice.png", "ok": true, "s": 1.79, "err": null}
+{"i": 1489, "t": "20:38:54", "job": "tool:choose3:low-denken", "ok": true, "s": 1.55, "err": null, "verdict": "ok"}
+{"i": 1490, "t": "20:38:59", "job": "agent:task_e:low", "ok": true, "s": 5.31, "err": null, "wall_s": 5.3}
+{"i": 1491, "t": "20:39:01", "job": "picture:invoice.png", "ok": true, "s": 1.93, "err": null}
+{"i": 1492, "t": "20:39:05", "job": "agent:task_h:none", "ok": false, "s": 3.84, "err": null, "wall_s": 3.8}
+{"i": 1493, "t": "20:39:08", "job": "agent:task_c:none", "ok": true, "s": 3.52, "err": null, "wall_s": 3.5}
+{"i": 1494, "t": "20:39:09", "job": "picture:invoice.png", "ok": true, "s": 1.3, "err": null}
+{"i": 1495, "t": "20:39:13", "job": "agent:task_a:none", "ok": true, "s": 3.66, "err": null, "wall_s": 3.7}
+{"i": 1496, "t": "20:39:14", "job": "tool:choose3:off-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 1497, "t": "20:39:16", "job": "picture:screenshot.png", "ok": true, "s": 1.73, "err": null}
+{"i": 1498, "t": "20:39:20", "job": "agent:task_d:none", "ok": true, "s": 3.77, "err": null, "wall_s": 3.8}
+{"i": 1499, "t": "20:40:08", "job": "lang:117000", "ok": true, "s": 48.15, "err": null, "prompt_n": 95691, "pp": 2015.8, "tg": 64.0}
+{"i": 1500, "t": "20:40:12", "job": "agent:task_c:none", "ok": true, "s": 4.29, "err": null, "wall_s": 4.3}
+{"i": 1501, "t": "20:41:00", "job": "lang:117000", "ok": true, "s": 47.92, "err": null, "prompt_n": 95691, "pp": 2015.1, "tg": 59.2}
+{"i": 1502, "t": "20:41:05", "job": "agent:task_b:low", "ok": true, "s": 4.65, "err": null, "wall_s": 4.6}
+{"i": 1503, "t": "20:41:15", "job": "agent:task_e:low", "ok": true, "s": 10.29, "err": null, "wall_s": 10.3}
+{"i": 1504, "t": "20:41:16", "job": "picture:colours.png", "ok": true, "s": 1.22, "err": null}
+{"i": 1505, "t": "20:41:32", "job": "lang:40000", "ok": true, "s": 15.85, "err": null, "prompt_n": 32774, "pp": 2152.1, "tg": 67.0}
+{"i": 1506, "t": "20:41:36", "job": "agent:task_b:none", "ok": true, "s": 4.13, "err": null, "wall_s": 4.1}
+{"i": 1507, "t": "20:41:38", "job": "picture:screenshot.png", "ok": true, "s": 1.77, "err": null}
+{"i": 1508, "t": "20:41:39", "job": "picture:invoice.png", "ok": true, "s": 1.24, "err": null}
+{"i": 1509, "t": "20:41:59", "job": "agent:task_f:none", "ok": true, "s": 19.59, "err": null, "wall_s": 19.6}
+{"i": 1510, "t": "20:42:01", "job": "picture:invoice.png", "ok": true, "s": 1.98, "err": null}
+{"i": 1511, "t": "20:42:02", "job": "tool:weather1:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 1512, "t": "20:42:50", "job": "lang:117000", "ok": true, "s": 47.99, "err": null, "prompt_n": 95691, "pp": 2012.2, "tg": 60.3}
+{"i": 1513, "t": "20:42:51", "job": "tool:weather1:low-denken", "ok": true, "s": 1.36, "err": null, "verdict": "ok"}
+{"i": 1514, "t": "20:42:52", "job": "agent:task_f:none", "ok": true, "s": 1.09, "err": null, "wall_s": 1.1}
+{"i": 1515, "t": "20:43:08", "job": "lang:40000", "ok": true, "s": 16.04, "err": null, "prompt_n": 32774, "pp": 2130.0, "tg": 63.2}
+{"i": 1516, "t": "20:43:09", "job": "tool:choose3:low-denken", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 1517, "t": "20:43:12", "job": "agent:task_b:none", "ok": true, "s": 2.07, "err": null, "wall_s": 2.1}
+{"i": 1518, "t": "20:43:28", "job": "lang:40000", "ok": true, "s": 16.01, "err": null, "prompt_n": 32774, "pp": 2135.1, "tg": 63.0}
+{"i": 1519, "t": "20:43:31", "job": "agent:task_g:none", "ok": true, "s": 3.77, "err": null, "wall_s": 3.8}
+{"i": 1520, "t": "20:43:39", "job": "agent:task_a:low", "ok": true, "s": 7.23, "err": null, "wall_s": 7.2}
+{"i": 1521, "t": "20:43:55", "job": "lang:40000", "ok": true, "s": 16.02, "err": null, "prompt_n": 32774, "pp": 2134.4, "tg": 62.4}
+{"i": 1522, "t": "20:43:57", "job": "agent:task_g:none", "ok": true, "s": 2.56, "err": null, "wall_s": 2.6}
+{"i": 1523, "t": "20:44:45", "job": "lang:117000", "ok": true, "s": 48.25, "err": null, "prompt_n": 95691, "pp": 2011.1, "tg": 64.2}
+{"i": 1524, "t": "20:44:47", "job": "picture:colours.png", "ok": true, "s": 1.42, "err": null}
+{"i": 1525, "t": "20:44:48", "job": "tool:choose3:low-karte", "ok": true, "s": 1.22, "err": null, "verdict": "ok"}
+{"i": 1526, "t": "20:44:52", "job": "agent:task_d:none", "ok": true, "s": 3.93, "err": null, "wall_s": 3.9}
+{"i": 1527, "t": "20:44:53", "job": "tool:choose3:off-t02", "ok": true, "s": 1.07, "err": null, "verdict": "ok"}
+{"i": 1528, "t": "20:44:56", "job": "agent:task_c:none", "ok": true, "s": 3.28, "err": null, "wall_s": 3.3}
+{"i": 1529, "t": "20:44:57", "job": "picture:colours.png", "ok": true, "s": 1.2, "err": null}
+{"i": 1530, "t": "20:45:01", "job": "agent:task_e:none", "ok": true, "s": 3.24, "err": null, "wall_s": 3.2}
+{"i": 1531, "t": "20:45:02", "job": "tool:choose3:off-t02", "ok": true, "s": 1.03, "err": null, "verdict": "ok"}
+{"i": 1532, "t": "20:45:07", "job": "agent:task_i:low", "ok": true, "s": 5.48, "err": null, "wall_s": 5.5}
+{"i": 1533, "t": "20:45:11", "job": "agent:task_d:low", "ok": true, "s": 4.23, "err": null, "wall_s": 4.2}
+{"i": 1534, "t": "20:45:13", "job": "picture:colours.png", "ok": true, "s": 1.24, "err": null}
+{"i": 1535, "t": "20:45:16", "job": "picture:screenshot.png", "ok": true, "s": 3.24, "err": null}
+{"i": 1536, "t": "20:45:32", "job": "lang:40000", "ok": true, "s": 15.87, "err": null, "prompt_n": 32774, "pp": 2147.5, "tg": 68.6}
+{"i": 1537, "t": "20:45:33", "job": "tool:choose3:low-denken", "ok": true, "s": 1.38, "err": null, "verdict": "ok"}
+{"i": 1538, "t": "20:45:35", "job": "picture:invoice.png", "ok": true, "s": 1.88, "err": null}
+{"i": 1539, "t": "20:45:42", "job": "agent:task_h:low", "ok": true, "s": 6.84, "err": null, "wall_s": 6.8}
+{"i": 1540, "t": "20:45:43", "job": "tool:choose3:off-t02", "ok": true, "s": 1.14, "err": null, "verdict": "ok"}
+{"i": 1541, "t": "20:45:48", "job": "agent:task_a:none", "ok": true, "s": 5.19, "err": null, "wall_s": 5.2}
+{"i": 1542, "t": "20:45:52", "job": "agent:task_h:none", "ok": true, "s": 3.74, "err": null, "wall_s": 3.7}
+{"i": 1543, "t": "20:45:55", "job": "agent:task_a:none", "ok": true, "s": 3.07, "err": null, "wall_s": 3.1}
+{"i": 1544, "t": "20:45:59", "job": "agent:task_d:none", "ok": true, "s": 3.58, "err": null, "wall_s": 3.6}
+{"i": 1545, "t": "20:46:04", "job": "agent:task_i:low", "ok": true, "s": 5.57, "err": null, "wall_s": 5.6}
+{"i": 1546, "t": "20:46:06", "job": "agent:task_b:none", "ok": true, "s": 2.16, "err": null, "wall_s": 2.2}
+{"i": 1547, "t": "20:46:07", "job": "tool:choose3:off-t02", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1548, "t": "20:46:10", "job": "agent:task_g:none", "ok": false, "s": 3.05, "err": null, "wall_s": 3.1}
+{"i": 1549, "t": "20:46:13", "job": "agent:task_i:low", "ok": true, "s": 2.86, "err": null, "wall_s": 2.9}
+{"i": 1550, "t": "20:46:16", "job": "agent:task_e:none", "ok": true, "s": 3.16, "err": null, "wall_s": 3.2}
+{"i": 1551, "t": "20:46:18", "job": "tool:choose3:off-t02", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1552, "t": "20:46:19", "job": "picture:invoice.png", "ok": true, "s": 1.85, "err": null}
+{"i": 1553, "t": "20:46:21", "job": "picture:screenshot.png", "ok": true, "s": 1.92, "err": null}
+{"i": 1554, "t": "20:46:26", "job": "agent:task_b:low", "ok": true, "s": 4.35, "err": null, "wall_s": 4.3}
+{"i": 1555, "t": "20:46:28", "job": "picture:screenshot.png", "ok": true, "s": 2.19, "err": null}
+{"i": 1556, "t": "20:46:33", "job": "agent:task_d:low", "ok": true, "s": 5.0, "err": null, "wall_s": 5.0}
+{"i": 1557, "t": "20:46:34", "job": "picture:colours.png", "ok": true, "s": 1.24, "err": null}
+{"i": 1558, "t": "20:46:38", "job": "agent:task_a:low", "ok": true, "s": 3.82, "err": null, "wall_s": 3.8}
+{"i": 1559, "t": "20:46:39", "job": "tool:weather1:off-t02", "ok": true, "s": 0.96, "err": null, "verdict": "ok"}
+{"i": 1560, "t": "20:46:44", "job": "agent:task_e:low", "ok": true, "s": 5.1, "err": null, "wall_s": 5.1}
+{"i": 1561, "t": "20:46:48", "job": "agent:task_c:low", "ok": true, "s": 4.33, "err": null, "wall_s": 4.3}
+{"i": 1562, "t": "20:46:49", "job": "tool:weather1:off-karte", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 1563, "t": "20:46:53", "job": "picture:screenshot.png", "ok": true, "s": 3.41, "err": null}
+{"i": 1564, "t": "20:46:54", "job": "picture:invoice.png", "ok": true, "s": 1.25, "err": null}
+{"i": 1565, "t": "20:47:10", "job": "lang:40000", "ok": true, "s": 15.87, "err": null, "prompt_n": 32774, "pp": 2146.8, "tg": 69.2}
+{"i": 1566, "t": "20:47:13", "job": "agent:task_i:low", "ok": true, "s": 3.63, "err": null, "wall_s": 3.6}
+{"i": 1567, "t": "20:47:15", "job": "tool:weather1:low-denken", "ok": true, "s": 1.28, "err": null, "verdict": "ok"}
+{"i": 1568, "t": "20:47:17", "job": "picture:invoice.png", "ok": true, "s": 1.84, "err": null}
+{"i": 1569, "t": "20:47:20", "job": "agent:task_i:low", "ok": true, "s": 3.6, "err": null, "wall_s": 3.6}
+{"i": 1570, "t": "20:47:27", "job": "agent:task_c:none", "ok": true, "s": 6.4, "err": null, "wall_s": 6.4}
+{"i": 1571, "t": "20:47:28", "job": "tool:choose3:low-karte", "ok": true, "s": 1.32, "err": null, "verdict": "ok"}
+{"i": 1572, "t": "20:47:30", "job": "picture:screenshot.png", "ok": true, "s": 1.75, "err": null}
+{"i": 1573, "t": "20:47:31", "job": "tool:choose3:off-karte", "ok": true, "s": 0.96, "err": null, "verdict": "ok"}
+{"i": 1574, "t": "20:47:31", "job": "tool:choose3:off-karte", "ok": true, "s": 0.93, "err": null, "verdict": "ok"}
+{"i": 1575, "t": "20:47:38", "job": "agent:task_d:low", "ok": true, "s": 6.1, "err": null, "wall_s": 6.1}
+{"i": 1576, "t": "20:47:40", "job": "picture:screenshot.png", "ok": true, "s": 2.03, "err": null}
+{"i": 1577, "t": "20:47:55", "job": "lang:40000", "ok": true, "s": 15.84, "err": null, "prompt_n": 32774, "pp": 2149.6, "tg": 69.8}
+{"i": 1578, "t": "20:47:57", "job": "picture:screenshot.png", "ok": true, "s": 1.81, "err": null}
+{"i": 1579, "t": "20:48:02", "job": "agent:task_c:low", "ok": true, "s": 4.38, "err": null, "wall_s": 4.4}
+{"i": 1580, "t": "20:48:03", "job": "tool:choose3:low-denken", "ok": true, "s": 1.64, "err": null, "verdict": "ok"}
+{"i": 1581, "t": "20:48:09", "job": "agent:task_d:none", "ok": true, "s": 5.22, "err": null, "wall_s": 5.2}
+{"i": 1582, "t": "20:48:24", "job": "lang:40000", "ok": true, "s": 15.93, "err": null, "prompt_n": 32774, "pp": 2141.5, "tg": 66.6}
+{"i": 1583, "t": "20:48:33", "job": "agent:task_e:low", "ok": true, "s": 8.64, "err": null, "wall_s": 8.6}
+{"i": 1584, "t": "20:48:35", "job": "picture:invoice.png", "ok": true, "s": 1.66, "err": null}
+{"i": 1585, "t": "20:48:37", "job": "agent:task_d:none", "ok": true, "s": 2.69, "err": null, "wall_s": 2.7}
+{"i": 1586, "t": "20:48:40", "job": "agent:task_b:none", "ok": true, "s": 2.11, "err": null, "wall_s": 2.1}
+{"i": 1587, "t": "20:48:43", "job": "agent:task_i:none", "ok": true, "s": 3.26, "err": null, "wall_s": 3.3}
+{"i": 1588, "t": "20:48:44", "job": "picture:colours.png", "ok": true, "s": 1.2, "err": null}
+{"i": 1589, "t": "20:48:45", "job": "tool:weather1:low-denken", "ok": true, "s": 1.05, "err": null, "verdict": "ok"}
+{"i": 1590, "t": "20:49:01", "job": "lang:40000", "ok": true, "s": 15.9, "err": null, "prompt_n": 32774, "pp": 2142.7, "tg": 68.7}
+{"i": 1591, "t": "20:49:03", "job": "picture:invoice.png", "ok": true, "s": 1.93, "err": null}
+{"i": 1592, "t": "20:49:09", "job": "agent:task_g:low", "ok": true, "s": 5.84, "err": null, "wall_s": 5.8}
+{"i": 1593, "t": "20:49:57", "job": "lang:117000", "ok": true, "s": 48.3, "err": null, "prompt_n": 95691, "pp": 2009.5, "tg": 64.4}
+{"i": 1594, "t": "20:50:01", "job": "agent:task_e:low", "ok": true, "s": 3.89, "err": null, "wall_s": 3.9}
+{"i": 1595, "t": "20:50:20", "job": "agent:task_f:low", "ok": true, "s": 19.35, "err": null, "wall_s": 19.4}
+{"i": 1596, "t": "20:50:22", "job": "picture:screenshot.png", "ok": true, "s": 1.85, "err": null}
+{"i": 1597, "t": "20:50:26", "job": "agent:task_b:low", "ok": true, "s": 4.19, "err": null, "wall_s": 4.2}
+{"i": 1598, "t": "20:50:28", "job": "agent:task_f:low", "ok": true, "s": 1.32, "err": null, "wall_s": 1.3}
+{"i": 1599, "t": "20:50:30", "job": "picture:invoice.png", "ok": true, "s": 1.91, "err": null}
+{"i": 1600, "t": "20:50:34", "job": "agent:task_c:low", "ok": true, "s": 4.8, "err": null, "wall_s": 4.8}
+{"i": 1601, "t": "20:50:38", "job": "agent:task_i:low", "ok": true, "s": 3.95, "err": null, "wall_s": 4.0}
+{"i": 1602, "t": "20:50:44", "job": "agent:task_i:none", "ok": true, "s": 5.95, "err": null, "wall_s": 5.9}
+{"i": 1603, "t": "20:51:04", "job": "agent:task_f:none", "ok": true, "s": 19.42, "err": null, "wall_s": 19.4}
+{"i": 1604, "t": "20:51:06", "job": "agent:task_i:low", "ok": true, "s": 2.81, "err": null, "wall_s": 2.8}
+{"i": 1605, "t": "20:51:09", "job": "picture:screenshot.png", "ok": true, "s": 2.02, "err": null}
+{"i": 1606, "t": "20:51:13", "job": "agent:task_c:none", "ok": true, "s": 4.1, "err": null, "wall_s": 4.1}
+{"i": 1607, "t": "20:52:01", "job": "lang:117000", "ok": true, "s": 48.1, "err": null, "prompt_n": 95691, "pp": 2017.7, "tg": 63.6}
+{"i": 1608, "t": "20:52:06", "job": "agent:task_a:low", "ok": true, "s": 5.06, "err": null, "wall_s": 5.1}
+{"i": 1609, "t": "20:52:08", "job": "picture:invoice.png", "ok": true, "s": 1.97, "err": null}
+{"i": 1610, "t": "20:52:09", "job": "tool:weather1:low-denken", "ok": true, "s": 1.2, "err": null, "verdict": "ok"}
+{"i": 1611, "t": "20:52:10", "job": "picture:colours.png", "ok": true, "s": 1.12, "err": null}
+{"i": 1612, "t": "20:52:14", "job": "agent:task_d:low", "ok": true, "s": 4.09, "err": null, "wall_s": 4.1}
+{"i": 1613, "t": "20:52:20", "job": "agent:task_d:none", "ok": true, "s": 5.82, "err": null, "wall_s": 5.8}
+{"i": 1614, "t": "20:52:23", "job": "agent:task_g:none", "ok": true, "s": 3.18, "err": null, "wall_s": 3.2}
+{"i": 1615, "t": "20:52:25", "job": "tool:choose3:low-karte", "ok": true, "s": 1.63, "err": null, "verdict": "ok"}
+{"i": 1616, "t": "20:52:27", "job": "agent:task_b:low", "ok": true, "s": 2.52, "err": null, "wall_s": 2.5}
+{"i": 1617, "t": "20:52:29", "job": "picture:screenshot.png", "ok": true, "s": 1.8, "err": null}
+{"i": 1618, "t": "20:52:33", "job": "agent:task_h:none", "ok": true, "s": 3.9, "err": null, "wall_s": 3.9}
+{"i": 1619, "t": "20:52:34", "job": "tool:weather1:off-t02", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 1620, "t": "20:52:50", "job": "lang:40000", "ok": true, "s": 15.86, "err": null, "prompt_n": 32774, "pp": 2150.0, "tg": 67.0}
+{"i": 1621, "t": "20:52:51", "job": "tool:weather1:low-karte", "ok": true, "s": 1.21, "err": null, "verdict": "ok"}
+{"i": 1622, "t": "20:52:56", "job": "agent:task_h:low", "ok": true, "s": 5.38, "err": null, "wall_s": 5.4}
+{"i": 1623, "t": "20:52:58", "job": "tool:choose3:off-karte", "ok": true, "s": 1.06, "err": null, "verdict": "ok"}
+{"i": 1624, "t": "20:52:59", "job": "tool:choose3:low-karte", "ok": true, "s": 1.55, "err": null, "verdict": "ok"}
+{"i": 1625, "t": "20:53:00", "job": "tool:choose3:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 1626, "t": "20:53:04", "job": "agent:task_d:low", "ok": true, "s": 3.99, "err": null, "wall_s": 4.0}
+{"i": 1627, "t": "20:53:10", "job": "agent:task_i:none", "ok": true, "s": 5.82, "err": null, "wall_s": 5.8}
+{"i": 1628, "t": "20:53:12", "job": "picture:screenshot.png", "ok": true, "s": 1.91, "err": null}
+{"i": 1629, "t": "20:53:13", "job": "tool:weather1:low-denken", "ok": true, "s": 1.16, "err": null, "verdict": "ok"}
+{"i": 1630, "t": "20:53:15", "job": "picture:invoice.png", "ok": true, "s": 1.81, "err": null}
+{"i": 1631, "t": "20:53:16", "job": "tool:weather1:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 1632, "t": "20:53:19", "job": "agent:task_e:none", "ok": true, "s": 3.04, "err": null, "wall_s": 3.0}
+{"i": 1633, "t": "20:53:24", "job": "agent:task_d:low", "ok": true, "s": 5.86, "err": null, "wall_s": 5.9}
+{"i": 1634, "t": "20:53:26", "job": "picture:invoice.png", "ok": true, "s": 1.29, "err": null}
+{"i": 1635, "t": "20:53:45", "job": "agent:task_f:low", "ok": true, "s": 19.62, "err": null, "wall_s": 19.6}
+{"i": 1636, "t": "20:53:47", "job": "picture:invoice.png", "ok": true, "s": 2.11, "err": null}
+{"i": 1637, "t": "20:53:49", "job": "tool:weather1:low-denken", "ok": true, "s": 1.02, "err": null, "verdict": "ok"}
+{"i": 1638, "t": "20:53:52", "job": "agent:task_i:low", "ok": true, "s": 3.71, "err": null, "wall_s": 3.7}
+{"i": 1639, "t": "20:53:53", "job": "picture:colours.png", "ok": true, "s": 1.22, "err": null}
+{"i": 1640, "t": "20:53:55", "job": "tool:choose3:low-karte", "ok": true, "s": 1.6, "err": null, "verdict": "ok"}
+{"i": 1641, "t": "20:53:59", "job": "agent:task_b:low", "ok": true, "s": 4.24, "err": null, "wall_s": 4.2}
+{"i": 1642, "t": "20:54:06", "job": "agent:task_a:none", "ok": true, "s": 6.25, "err": null, "wall_s": 6.2}
+{"i": 1643, "t": "20:54:11", "job": "agent:task_e:low", "ok": true, "s": 5.85, "err": null, "wall_s": 5.8}
+{"i": 1644, "t": "20:54:14", "job": "agent:task_a:none", "ok": true, "s": 2.9, "err": null, "wall_s": 2.9}
+{"i": 1645, "t": "20:54:18", "job": "agent:task_g:low", "ok": true, "s": 3.91, "err": null, "wall_s": 3.9}
+{"i": 1646, "t": "20:54:20", "job": "tool:choose3:low-denken", "ok": true, "s": 1.66, "err": null, "verdict": "ok"}
+{"i": 1647, "t": "20:54:23", "job": "agent:task_a:none", "ok": true, "s": 2.75, "err": null, "wall_s": 2.7}
+{"i": 1648, "t": "20:54:42", "job": "agent:task_f:low", "ok": true, "s": 19.38, "err": null, "wall_s": 19.4}
+{"i": 1649, "t": "20:54:58", "job": "lang:40000", "ok": true, "s": 16.04, "err": null, "prompt_n": 32774, "pp": 2125.8, "tg": 66.7}
+{"i": 1650, "t": "20:55:14", "job": "lang:40000", "ok": true, "s": 15.95, "err": null, "prompt_n": 32774, "pp": 2130.7, "tg": 73.1}
+{"i": 1651, "t": "20:55:15", "job": "tool:choose3:low-karte", "ok": true, "s": 1.35, "err": null, "verdict": "ok"}
+{"i": 1652, "t": "20:55:19", "job": "agent:task_h:none", "ok": true, "s": 3.76, "err": null, "wall_s": 3.8}
+{"i": 1653, "t": "20:55:20", "job": "picture:colours.png", "ok": true, "s": 1.24, "err": null}
+{"i": 1654, "t": "20:55:21", "job": "tool:choose3:off-t02", "ok": true, "s": 0.99, "err": null, "verdict": "ok"}
+{"i": 1655, "t": "20:55:22", "job": "tool:choose3:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 1656, "t": "20:55:26", "job": "agent:task_d:none", "ok": true, "s": 3.39, "err": null, "wall_s": 3.4}
+{"i": 1657, "t": "20:55:27", "job": "tool:weather1:low-denken", "ok": true, "s": 1.22, "err": null, "verdict": "ok"}
+{"i": 1658, "t": "20:55:29", "job": "agent:task_h:none", "ok": false, "s": 2.25, "err": null, "wall_s": 2.3}
+{"i": 1659, "t": "20:55:32", "job": "agent:task_e:none", "ok": true, "s": 3.05, "err": null, "wall_s": 3.1}
+{"i": 1660, "t": "20:55:34", "job": "agent:task_b:none", "ok": true, "s": 2.1, "err": null, "wall_s": 2.1}
+{"i": 1661, "t": "20:55:36", "job": "picture:invoice.png", "ok": true, "s": 1.84, "err": null}
+{"i": 1662, "t": "20:55:37", "job": "picture:colours.png", "ok": true, "s": 1.12, "err": null}
+{"i": 1663, "t": "20:55:43", "job": "agent:task_h:low", "ok": true, "s": 5.48, "err": null, "wall_s": 5.5}
+{"i": 1664, "t": "20:55:45", "job": "agent:task_h:low", "ok": true, "s": 2.76, "err": null, "wall_s": 2.8}
+{"i": 1665, "t": "20:55:46", "job": "tool:weather1:off-karte", "ok": true, "s": 0.96, "err": null, "verdict": "ok"}
+{"i": 1666, "t": "20:55:48", "job": "picture:invoice.png", "ok": true, "s": 1.92, "err": null}
+{"i": 1667, "t": "20:55:49", "job": "picture:colours.png", "ok": true, "s": 1.13, "err": null}
+{"i": 1668, "t": "20:55:55", "job": "agent:task_g:none", "ok": true, "s": 5.35, "err": null, "wall_s": 5.4}
+{"i": 1669, "t": "20:55:57", "job": "agent:task_b:none", "ok": true, "s": 2.14, "err": null, "wall_s": 2.1}
+{"i": 1670, "t": "20:56:00", "job": "agent:task_d:none", "ok": true, "s": 3.36, "err": null, "wall_s": 3.4}
+{"i": 1671, "t": "20:56:07", "job": "agent:task_c:low", "ok": true, "s": 6.54, "err": null, "wall_s": 6.5}
+{"i": 1672, "t": "20:56:08", "job": "tool:weather1:off-t02", "ok": true, "s": 0.98, "err": null, "verdict": "ok"}
+{"i": 1673, "t": "20:56:11", "job": "agent:task_e:none", "ok": true, "s": 3.02, "err": null, "wall_s": 3.0}
+{"i": 1674, "t": "20:56:15", "job": "agent:task_i:low", "ok": true, "s": 3.76, "err": null, "wall_s": 3.8}
+{"i": 1675, "t": "20:56:16", "job": "tool:choose3:low-denken", "ok": true, "s": 1.35, "err": null, "verdict": "ok"}
+{"i": 1676, "t": "20:56:17", "job": "tool:choose3:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 1677, "t": "20:56:19", "job": "picture:screenshot.png", "ok": true, "s": 1.75, "err": null}
+{"i": 1678, "t": "20:56:20", "job": "tool:choose3:low-karte", "ok": true, "s": 1.24, "err": null, "verdict": "ok"}
+{"i": 1679, "t": "20:56:21", "job": "tool:weather1:off-t02", "ok": true, "s": 0.84, "err": null, "verdict": "ok"}
+{"i": 1680, "t": "20:56:27", "job": "agent:task_c:none", "ok": true, "s": 5.94, "err": null, "wall_s": 5.9}
+{"i": 1681, "t": "20:56:28", "job": "tool:choose3:off-karte", "ok": true, "s": 1.08, "err": null, "verdict": "ok"}
+{"i": 1682, "t": "20:56:29", "job": "tool:choose3:off-karte", "ok": true, "s": 0.91, "err": null, "verdict": "ok"}
+{"i": 1683, "t": "20:56:30", "job": "tool:choose3:low-karte", "ok": true, "s": 1.49, "err": null, "verdict": "ok"}
+{"i": 1684, "t": "20:56:31", "job": "tool:weather1:off-t02", "ok": true, "s": 0.86, "err": null, "verdict": "ok"}
+{"i": 1685, "t": "20:56:33", "job": "agent:task_c:none", "ok": true, "s": 2.48, "err": null, "wall_s": 2.5}
+{"i": 1686, "t": "20:56:35", "job": "tool:weather1:low-karte", "ok": true, "s": 1.21, "err": null, "verdict": "ok"}
+{"i": 1687, "t": "20:56:36", "job": "tool:choose3:low-denken", "ok": true, "s": 1.0, "err": null, "verdict": "ok"}
+{"i": 1688, "t": "20:56:37", "job": "tool:weather1:low-denken", "ok": true, "s": 1.02, "err": null, "verdict": "ok"}
+{"i": 1689, "t": "20:56:57", "job": "agent:task_f:none", "ok": true, "s": 20.62, "err": null, "wall_s": 20.6}
+{"i": 1690, "t": "20:56:58", "job": "tool:choose3:off-t02", "ok": true, "s": 1.15, "err": null, "verdict": "ok"}
+{"i": 1691, "t": "20:57:00", "job": "picture:colours.png", "ok": true, "s": 1.1, "err": null}
+{"i": 1692, "t": "20:57:05", "job": "agent:task_h:low", "ok": true, "s": 5.73, "err": null, "wall_s": 5.7}
+{"i": 1693, "t": "20:57:06", "job": "tool:weather1:low-denken", "ok": true, "s": 1.1, "err": null, "verdict": "ok"}
+{"i": 1694, "t": "20:57:07", "job": "tool:choose3:off-t02", "ok": true, "s": 0.94, "err": null, "verdict": "ok"}
+{"i": 1695, "t": "20:57:09", "job": "picture:invoice.png", "ok": true, "s": 1.82, "err": null}
+{"i": 1696, "t": "20:57:11", "job": "tool:choose3:low-karte", "ok": true, "s": 1.64, "err": null, "verdict": "ok"}
+{"i": 1697, "t": "20:57:15", "job": "agent:task_a:low", "ok": true, "s": 4.28, "err": null, "wall_s": 4.3}
+{"i": 1698, "t": "20:57:16", "job": "tool:choose3:low-denken", "ok": true, "s": 1.34, "err": null, "verdict": "ok"}
+{"i": 1699, "t": "20:57:22", "job": "agent:task_i:none", "ok": true, "s": 5.74, "err": null, "wall_s": 5.7}
+{"i": 1700, "t": "20:57:24", "job": "tool:choose3:low-karte", "ok": true, "s": 1.69, "err": null, "verdict": "ok"}
+{"i": 1701, "t": "20:57:43", "job": "agent:task_f:low", "ok": true, "s": 19.33, "err": null, "wall_s": 19.3}
+{"i": 1702, "t": "20:57:44", "job": "tool:weather1:low-karte", "ok": true, "s": 1.24, "err": null, "verdict": "ok"}
+{"i": 1703, "t": "20:57:48", "job": "agent:task_h:low", "ok": true, "s": 3.92, "err": null, "wall_s": 3.9}
+{"i": 1704, "t": "20:57:53", "job": "agent:task_c:none", "ok": true, "s": 4.84, "err": null, "wall_s": 4.8}
+{"i": 1705, "t": "20:58:09", "job": "lang:40000", "ok": true, "s": 15.98, "err": null, "prompt_n": 32774, "pp": 2136.2, "tg": 64.8}
+{"i": 1706, "t": "20:58:57", "job": "lang:117000", "ok": true, "s": 48.09, "err": null, "prompt_n": 95691, "pp": 2015.9, "tg": 70.8}

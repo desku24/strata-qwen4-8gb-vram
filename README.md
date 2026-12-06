@@ -4,7 +4,7 @@
 
 *Measured on Strata v0.2.26, December 2026. Newer releases are not tested.*
 
-**TL;DR:** Qwen4-35B-A3B runs as my daily local model on an RTX 4060 Laptop (8 GB VRAM) with 64 GB RAM, on Strata's GGUF path (Unsloth UD-IQ4_XS, my own `q4_lite` build of v0.2.26). Prefill is ~1,900 tok/s (1,777 tok/s at 107K tokens), and context goes up to 128K. Decode is typically ~77 tok/s per request and ~100 tok/s token-weighted in agent use, thanks to prompt lookup. `--ple-io direct` is what makes it fit (~10.6 GiB less RSS). A 3 h and a 1 h mixed-load soak ran without a crash or slowdown. For quality, the maintainer measured 97.05 % same next word as BF16 for this GGUF on an RTX 3090 (see "Quality"). System RAM is the real condition: 64 GB measured, 48 GB estimated as the minimum, 32 GB too tight. Setup would not pick this path on an 8 GB card; it picks the Compact pack, which I have not tested.
+**TL;DR:** Qwen4-35B-A3B runs as my daily local model on an RTX 4060 Laptop (8 GB VRAM) with 64 GB RAM, on Strata's GGUF path (Unsloth UD-IQ4_XS, my own `q4_lite` build of v0.2.26). Prefill is ~1,900 tok/s (1,777 tok/s at 107K tokens), and context goes up to 128K. Decode is typically ~77 tok/s per request and ~100 tok/s token-weighted in agent use, thanks to prompt lookup. `--ple-io direct` saves ~10.6 GiB RSS, which is likely what makes 48 GB machines work (not measured). A 3 h and a 1 h mixed-load soak ran without a crash or slowdown. For quality, the maintainer measured 97.05 % same next word as BF16 for this GGUF on an RTX 3090 (see "Quality"). System RAM is the real condition: 64 GB measured, 48 GB estimated as the minimum, 32 GB likely too tight (computed, not tested). Setup would not pick this path on an 8 GB card; it picks the Compact pack, which I have not tested.
 
 Background: the "12 GB of VRAM or more" figure for Strata comes from the time of the Qwen3.8-Flash-Next README (a 125B model, e.g. [v0.1.44.1](https://github.com/Niko1221/Strata/blob/v0.1.44.1/README.md#L58)). The [current README](https://github.com/Niko1221/Strata/blob/067c61cde981cb20703cad2961608107b644a8a5/README.md#L33-L45) maps the Qwen4-35B-A3B packs to 12 / 24 / 32 GiB cards and says every pack starts on 6 GiB. Flash-Next was not tested on 8 GB, and this report says nothing about other models or about the `.strata` packs other than Balanced.
 
@@ -94,11 +94,11 @@ No gain on this machine: `--prefill 8192`, `--spec 4`, `--kv q4_0` / `k8v4` (fre
 
 ## Results (reasoning off unless noted)
 
-Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qwen4 mapping treats as `off`. Needle prompts carry 3 markers; "all found" means all 3 in every run.
+Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qwen4 mapping treats as `off`. Needle prompts carry 3 markers; the marker column counts runs in which all 3 were found.
 
 **v0.2.26** (the build I run now):
 
-| Context | Prompt tokens | Time to first token | Prefill | Decode | Needle recall | Source |
+| Context | Prompt tokens | Time to first token | Prefill | Decode | Runs with all 3 markers | Source |
 |---|---|---|---|---|---|---|
 | 8K | 6,767 | 3.6 s | 1,871 tok/s (1,865 / 1,877) | 71.3 tok/s (68.5 / 74.2) | 2/2 | A/B run, 2 runs |
 | 32K | 26,861 | 13.9 s | 1,939 tok/s | 76.6 tok/s | 1/1 | A/B run, 1 run |
@@ -107,7 +107,7 @@ Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qw
 
 **Tuned PR build** (`ac85058`), measured before v0.2.26 was released:
 
-| Context | Prompt tokens | Time to first token | Prefill | Decode | Needle recall |
+| Context | Prompt tokens | Time to first token | Prefill | Decode | Runs with all 3 markers |
 |---|---|---|---|---|---|
 | 8K | 6,763 | 3.4 s | 2,000 tok/s (1,991 / 2,008) | 66.8 tok/s (62.9 / 70.8) | 2/2 |
 | 32K | 26,862 | 12.8 s | 2,108 tok/s | 62.1 tok/s | 1/1 |
@@ -128,7 +128,7 @@ The maintainer's commit [`dcfc17bfa`](https://github.com/Niko1221/Strata/commit/
 | `Q4_OPT` on, `Q8_INPLACE=0` (the default after that commit) | 97.05 % | 0.0207 |
 | `STRATA_Q4_OPT=0` | 97.07 % | 0.0203 |
 
-For comparison, the model card for the `.strata` packs (36 prompts, 160 tokens each): Ultra 97.6 % / 0.0134, Balanced 96.8 % / 0.0266, Compact 89.3 % / 0.2131. The model card and the commit both use 36 probes against BF16; that it is the same probe set I infer from the description of `engine/tests/qwen4/q4_drift.py`, it is not stated in either place.
+For comparison, the model card for the `.strata` packs (36 prompts, 160 tokens each): Ultra 97.6 % / 0.0134, Balanced 96.8 % / 0.0266, Compact 89.3 % / 0.2131. The model card and the commit both use 36 probes against BF16; that it is the same probe set I infer from the description of `engine/tests/qwen4/q4_drift.py`, it is not stated in either place. Unsloth's own evaluation of the same file, as quoted by Travellerr0x, gives 91.83 % top-1 agreement and a mean KLD of 0.0532 with a different method ([source](https://github.com/Travellerr0x/qwen4-35b-8gb-vram)), so these values depend on the probe set and are not directly comparable.
 
 These values were measured with all experts on the GPU. On my machine only 19 % of the experts fit in VRAM, and the CPU computes a routed expert whenever it is not in the cache (cache hit rate 81–88 % in the A/B runs, see the config section), so the numbers here could differ; I have not checked. I could not run `q4_drift.py` myself, because it needs the maintainer's golden file, which is not in the repository.
 
@@ -252,7 +252,7 @@ I keep the default (on). Rough break-even from the medians above: with `Q4_OPT` 
 
 Tested with `strata-q4-lite` (v0.2.26, own sm_89 build), `Qwen4-35B-A3B-Balanced.strata` + `PLE-Q4.gguf`, `--max-ctx 131072 --kv int8`, same server. The current README maps Balanced to a 24 GiB card, so being slow on 8 GB is expected; I tested it to see how far off it is.
 
-| | Prefill | Decode | Time to first token | Needle recall |
+| | Prefill | Decode | Time to first token | Runs with all 3 markers |
 |---|---|---|---|---|
 | short (85–193 tokens) | 62–122 tok/s | 15.7–18.3 tok/s | 0.5–1.6 s | – |
 | 8K (6,764) | 130 tok/s | 16 tok/s | 52 s | 2/2 |
@@ -277,7 +277,7 @@ Two other reports on Qwen4-35B-A3B with 8 GB VRAM, as stated there; I have not r
 - [Travellerr0x/qwen4-35b-8gb-vram](https://github.com/Travellerr0x/qwen4-35b-8gb-vram) uses llama.cpp b12977 with DFlash2 drafts on Windows 11, an RTX 5060 Ti 8 GB, an i7-12700F and 32 GB DDR5 running at 4800 MT/s, with Unsloth UD-IQ4_XS and q4_0 KV in the 128K profile. Short prompts decode at 76.5 tok/s on average in the 32K profile and 68.9 tok/s in the 128K profile. At 116,981 prompt tokens the report gives 220 tok/s prefill (531 s) and 40.6 tok/s decode, with 4–5 GB of system RAM free. The DFlash2 output is not bit-identical to decoding without drafts, and task quality is 10/12, the same as the f16 baseline.
 - [8GB Lab on dev.to](https://dev.to/8gblab/qwen4-35b-a3b-hits-5122-toks-on-8gb-vram-the-official-strata-release-beat-the-pr-trial-49ed) uses Strata v0.2.27 with `strata-q4-lite` 0.1.74 on an RTX 3070 Ti 8 GB, an i7-12700 and 32 GB RAM, with UD-Q4_K_M. Decode is 51.22 tok/s on average, prefill ~770 tok/s. There, UD-IQ4_XS on Strata fell into a repeating loop on one task, while the same file worked on llama.cpp.
 
-Because of the loop report I ran the task from the article on my setup: how many integers from 1 to 200 are divisible by none of 3, 5 or 7 (answer 92). In 12 runs (English and German prompt, reasoning `low` and off, 3 each, default sampling, `max_tokens` 4096) every answer reached 92 and ended normally, the longest after 929 tokens, and no 8-word sequence occurred more than three times ([raw data](rawdata/loop-92.jsonl)). My service runs the `strata` binary of v0.2.26 on the GGUF path, not `strata-q4-lite` of v0.2.27, and the article does not give its exact prompt and sampling, so this does not rule out the loop seen there. I also checked my own logs. My lab server log records the finish reason of each answer. Of 5,713 answers, 254 ended at a token limit, and all of these limits were set on purpose: 252 one-token probes, the picture test with `max_tokens` 300 and one request capped at 128 tokens. Of the 221 non-empty answer texts stored from the benchmark runs, only one contains a 4-word sequence twice, and none more often (the raw data does not include them, since answers were removed). The soaks keep no answer texts; no soak request took longer than 53 s. In daily use, the 11 requests that ended at 8,192 generated tokens were file writes by my coding agent cut off by its own limit, not loops (see "Daily use").
+Because of the loop report I ran the task from the article on my setup: how many integers from 1 to 200 are divisible by none of 3, 5 or 7 (answer 92). In 12 runs (English and German prompt, reasoning `low` and off, 3 each, default sampling, `max_tokens` 4096) every answer reached 92 and ended normally, the longest after 929 tokens, and no 8-word sequence occurred more than three times ([raw data](rawdata/loop-92.jsonl)). The article does not say clearly on which build the loop occurred, nor its exact prompt and sampling, and my setup differs (Strata v0.2.26, GGUF path), so this does not rule out the loop seen there. I also checked my own logs. My lab server log records the finish reason of each answer. Of 5,713 answers, 254 ended at a token limit, and all of these limits were set on purpose: 252 one-token probes, the picture test with `max_tokens` 300 and one request capped at 128 tokens. Of the 221 non-empty answer texts stored from the benchmark runs, only one contains a 4-word sequence twice, and none more often (the raw data does not include them, since answers were removed). The soaks keep no answer texts; no soak request took longer than 53 s. In daily use, the 11 requests that ended at 8,192 generated tokens were file writes by my coding agent cut off by its own limit, not loops (see "Daily use").
 
 ## Not tested yet
 

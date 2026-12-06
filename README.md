@@ -102,7 +102,7 @@ Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qw
 |---|---|---|---|---|---|---|
 | 8K | 6,767 | 3.6 s | 1,871 tok/s (1,865 / 1,877) | 71.3 tok/s (68.5 / 74.2) | 2/2 | A/B run, 2 runs |
 | 32K | 26,861 | 13.9 s | 1,939 tok/s | 76.6 tok/s | 1/1 | A/B run, 1 run |
-| ~96K | 95,689 | – | 1,825–1,836 tok/s | 58.7–73.4 tok/s | 23/23 | 1 h soak, 23 runs |
+| ~96K | 95,689 | ~52 s | 1,825–1,836 tok/s | 58.7–73.4 tok/s | 23/23 | 1 h soak, 23 runs |
 | 128K | 107,195 | 60.4 s | 1,777 tok/s | 66.2 tok/s | 3/3 | 3 runs, median |
 
 **Tuned PR build** (`ac85058`), measured before v0.2.26 was released:

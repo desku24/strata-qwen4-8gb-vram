@@ -1,7 +1,5 @@
 # Qwen4-35B-A3B on an 8 GB graphics card with 64 GB RAM, via Strata's GGUF path
 
-*Deutsche Fassung: [lokale-ki-8gb-vram](https://github.com/desku24/lokale-ki-8gb-vram)*
-
 *Measured on Strata v0.2.26, December 2026. v0.2.27 and v0.2.28 are out and not yet tested here; I will retest and add the results with a date.*
 
 **TL;DR:** Qwen4-35B-A3B runs as my daily local model on an RTX 4060 Laptop (8 GB VRAM) with 64 GB RAM, on Strata's GGUF path (Unsloth UD-IQ4_XS, my own `q4_lite` build of v0.2.26). Prefill is ~1,900 tok/s (1,771 tok/s with the full 128K window: 130,892 prompt tokens, 74 s to first token). Decode is typically ~77 tok/s per request and ~100 tok/s token-weighted in agent use, thanks to prompt lookup. `--ple-io direct` saves ~10.6 GiB RSS, which is likely what makes 48 GB machines work (not measured). A 3 h and a 1 h mixed-load soak ran without a crash or slowdown. For quality, the maintainer measured 97.05 % same next token as BF16 for this GGUF on an RTX 3090 (see "Quality"). System RAM is the real condition: 64 GB measured, 48 GB estimated as the minimum, 32 GB likely too tight (computed, not tested). Setup would not pick this path on an 8 GB card; it picks the Compact pack, which I have not tested.
@@ -104,7 +102,7 @@ Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qw
 | 32K | 26,861 | 13.9 s | 1,939 tok/s | 76.6 tok/s | 1/1 | A/B run, 1 run |
 | ~96K | 95,689 | ~52 s | 1,825–1,836 tok/s | 58.7–73.4 tok/s | 23/23 | 1 h soak, 23 runs |
 | ~107K | 107,195 | 60.4 s | 1,777 tok/s | 66.2 tok/s | 3/3 | 3 runs, median |
-| 128K (full) | 130,892 | 74.0 s | 1,771 tok/s | 63.3 tok/s | 3/3, picture read | fresh server, 3 runs, median, no warm-up |
+| 128K (full) | 130,892 | 74.0 s | 1,771 tok/s | 63.3 tok/s | 3/3 | fresh server, 3 runs, median, no warm-up; the prompt includes a picture in the middle, read correctly in all 3 runs |
 
 **Tuned PR build** (`ac85058`), measured before v0.2.26 was released:
 
@@ -232,7 +230,7 @@ I keep the default (on). Rough break-even from the medians above: with `Q4_OPT` 
 
 ## RAM: why I say 48–64 GB (64 measured, 48 estimated)
 
-- Engine + server + picture reader: **~23–26 GiB RSS** on a freshly started service, also with a full 128K prompt (max 25.3 GiB; max 25.1 GiB in the soaks); ~33.5 GiB without `--ple-io direct`.
+- Engine + server + picture reader: **23.3–25.3 GiB RSS** on a freshly started service, also with a full 128K prompt (25.1 GiB max in the soaks); ~33.5 GiB without `--ple-io direct`.
 - The conversation cache (parked conversations, what makes long agent sessions fast) lives in the engine's RAM and counts toward its RSS once filled. Serve sizes it from the free RAM at start, here 13,312–14,080 MiB depending on the start. Full, that would be up to ~38–39 GiB RSS on this machine; I have not seen that.
 - On top of that the OS keeps the trunk and PLE files in the page cache, which helps prefill after restarts.
 - The experts that are not on the card are computed by the CPU (pool workers), so memory bandwidth probably matters as well as capacity (expected, not measured). This machine has dual-channel DDR4-3200, 51.2 GB/s in theory. Single-channel or slower RAM may give lower decode and prefill; DDR5 is probably faster (not measured).
@@ -284,7 +282,7 @@ Because of the loop report I ran the task from the article on my setup: how many
 
 - `.strata` Compact (11.5 GB) and Ultra (28.1 GB). Compact is the pack setup would pick for this card (see "Scope"). I skipped it because its model-card agreement with BF16 (89.3 %) is well below the 97.05 % the maintainer reports for UD-IQ4_XS, measured on an RTX 3090 with all experts on the GPU; on my card about 80 % of expert calls are served from the GPU cache and the CPU computes the rest (see "Quality"). Its speed on 8 GB is not measured.
 - `q4_drift.py` on my machine (needs a golden reference file that is not part of the repository, see "Quality").
-- The Loop add-on (two passes per token; slower by design, meant for quality, not speed).
+- The Loop add-on (two passes per token; slower by design).
 - More than one parallel slot (concurrent requests need extra VRAM and RAM for their context).
 - Newer Strata releases (v0.2.27 and later).
 

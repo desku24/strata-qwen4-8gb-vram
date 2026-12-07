@@ -1,10 +1,10 @@
-# Qwen4-35B-A3B on an 8 GB graphics card (laptop or desktop) with 64 GB RAM, via Strata's GGUF path
+# Qwen4-35B-A3B on an 8 GB graphics card with 64 GB RAM, via Strata's GGUF path
 
 *Deutsche Fassung: [lokale-ki-8gb-vram](https://github.com/desku24/lokale-ki-8gb-vram)*
 
-*Measured on Strata v0.2.26, December 2026. Newer releases are not tested.*
+*Measured on Strata v0.2.26, December 2026. v0.2.27 and v0.2.28 are out and not yet tested here; I will retest and add the results with a date.*
 
-**TL;DR:** Qwen4-35B-A3B runs as my daily local model on an RTX 4060 Laptop (8 GB VRAM) with 64 GB RAM, on Strata's GGUF path (Unsloth UD-IQ4_XS, my own `q4_lite` build of v0.2.26). Prefill is ~1,900 tok/s (1,777 tok/s at 107K tokens), and context goes up to 128K. Decode is typically ~77 tok/s per request and ~100 tok/s token-weighted in agent use, thanks to prompt lookup. `--ple-io direct` saves ~10.6 GiB RSS, which is likely what makes 48 GB machines work (not measured). A 3 h and a 1 h mixed-load soak ran without a crash or slowdown. For quality, the maintainer measured 97.05 % same next word as BF16 for this GGUF on an RTX 3090 (see "Quality"). System RAM is the real condition: 64 GB measured, 48 GB estimated as the minimum, 32 GB likely too tight (computed, not tested). Setup would not pick this path on an 8 GB card; it picks the Compact pack, which I have not tested.
+**TL;DR:** Qwen4-35B-A3B runs as my daily local model on an RTX 4060 Laptop (8 GB VRAM) with 64 GB RAM, on Strata's GGUF path (Unsloth UD-IQ4_XS, my own `q4_lite` build of v0.2.26). Prefill is ~1,900 tok/s (1,771 tok/s with the full 128K window: 130,892 prompt tokens, 74 s to first token). Decode is typically ~77 tok/s per request and ~100 tok/s token-weighted in agent use, thanks to prompt lookup. `--ple-io direct` saves ~10.6 GiB RSS, which is likely what makes 48 GB machines work (not measured). A 3 h and a 1 h mixed-load soak ran without a crash or slowdown. For quality, the maintainer measured 97.05 % same next token as BF16 for this GGUF on an RTX 3090 (see "Quality"). System RAM is the real condition: 64 GB measured, 48 GB estimated as the minimum, 32 GB likely too tight (computed, not tested). Setup would not pick this path on an 8 GB card; it picks the Compact pack, which I have not tested.
 
 Background: the "12 GB of VRAM or more" figure for Strata comes from the time of the Qwen3.8-Flash-Next README (a 125B model, e.g. [v0.1.44.1](https://github.com/Niko1221/Strata/blob/v0.1.44.1/README.md#L58)). The [current README](https://github.com/Niko1221/Strata/blob/067c61cde981cb20703cad2961608107b644a8a5/README.md#L33-L45) maps the Qwen4-35B-A3B packs to 12 / 24 / 32 GiB cards and says every pack starts on 6 GiB. Flash-Next was not tested on 8 GB, and this report says nothing about other models or about the `.strata` packs other than Balanced.
 
@@ -22,7 +22,7 @@ Background: the "12 GB of VRAM or more" figure for Strata comes from the time of
 
 ## Scope
 
-- The condition is an 8 GB graphics card in a laptop or a desktop, plus enough system RAM. I measured on one machine, a laptop with an i7-13700H (6 P-cores), dual-channel DDR4-3200 and an RTX 4060 Laptop 8 GB. On another CPU, other RAM or another card the numbers can differ.
+- The condition is an 8 GB graphics card plus enough system RAM. I measured on one machine, a laptop with an i7-13700H (6 P-cores), dual-channel DDR4-3200 and an RTX 4060 Laptop 8 GB. A desktop with an 8 GB card should behave similarly, but I have not tested one. On another CPU, other RAM or another card the numbers can differ.
 - DDR5 is probably faster for this path, because the CPU computes the experts that are not on the card; not measured.
 - Linux only; Windows not tested.
 - Built from source, model prepared by hand as in `docs/QWEN4_35B.md`, not through setup or the app.
@@ -94,7 +94,7 @@ No gain on this machine: `--prefill 8192`, `--spec 4`, `--kv q4_0` / `k8v4` (fre
 
 ## Results (reasoning off unless noted)
 
-Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qwen4 mapping treats as `off`. Needle prompts carry 3 markers; the marker column counts runs in which all 3 were found.
+Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qwen4 mapping treats as `off`. Needle prompts carry 3 markers; the marker column counts runs in which all 3 were found. The context labels name the test profiles; the actual prompt length is in the next column.
 
 **v0.2.26** (the build I run now):
 
@@ -103,7 +103,8 @@ Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qw
 | 8K | 6,767 | 3.6 s | 1,871 tok/s (1,865 / 1,877) | 71.3 tok/s (68.5 / 74.2) | 2/2 | A/B run, 2 runs |
 | 32K | 26,861 | 13.9 s | 1,939 tok/s | 76.6 tok/s | 1/1 | A/B run, 1 run |
 | ~96K | 95,689 | ~52 s | 1,825–1,836 tok/s | 58.7–73.4 tok/s | 23/23 | 1 h soak, 23 runs |
-| 128K | 107,195 | 60.4 s | 1,777 tok/s | 66.2 tok/s | 3/3 | 3 runs, median |
+| ~107K | 107,195 | 60.4 s | 1,777 tok/s | 66.2 tok/s | 3/3 | 3 runs, median |
+| 128K (full) | 130,892 | 74.0 s | 1,771 tok/s | 63.3 tok/s | 3/3, picture read | fresh server, 3 runs, median, no warm-up |
 
 **Tuned PR build** (`ac85058`), measured before v0.2.26 was released:
 
@@ -111,7 +112,7 @@ Reasoning off means `reasoning_effort: "none"` in the request, which Strata's Qw
 |---|---|---|---|---|---|
 | 8K | 6,763 | 3.4 s | 2,000 tok/s (1,991 / 2,008) | 66.8 tok/s (62.9 / 70.8) | 2/2 |
 | 32K | 26,862 | 12.8 s | 2,108 tok/s | 62.1 tok/s | 1/1 |
-| 128K | 107,195 | 54.1 s | 1,985 tok/s | 68.8 tok/s | 1/1 |
+| ~107K | 107,195 | 54.1 s | 1,985 tok/s | 68.8 tok/s | 1/1 |
 
 Between the two builds, prefill is 6–10 % lower on v0.2.26 in these tables (8–10 % in the same-session A/B below). `STRATA_Q4_OPT` accounts for that: v0.2.26 with `STRATA_Q4_OPT=0` matches the PR build (2,010 vs. 2,028 at 8K, 2,136 vs. 2,142 at 32K). Its +4 % decode gain (measured below) is too small to show in these single ~40-token runs.
 
@@ -123,14 +124,14 @@ Pictures (CPU only, no VRAM, ~0.9 GB RAM for `strata-vision`): colour quadrants,
 
 The maintainer's commit [`dcfc17bfa`](https://github.com/Niko1221/Strata/commit/dcfc17bfa59dce8e7f115780110f0c7da856c898) (by the repository owner) gives numbers for exactly the GGUF I use, UD-IQ4_XS, measured on an RTX 3090 with all 10,240 experts resident, "36-probe golden (K=256)":
 
-| Variant (RTX 3090) | Same next word as BF16 | KL |
+| Variant (RTX 3090) | Same next token as BF16 | KL |
 |---|---|---|
 | `Q4_OPT` on, `Q8_INPLACE=0` (the default after that commit) | 97.05 % | 0.0207 |
 | `STRATA_Q4_OPT=0` | 97.07 % | 0.0203 |
 
 For comparison, the model card for the `.strata` packs (36 prompts, 160 tokens each): Ultra 97.6 % / 0.0134, Balanced 96.8 % / 0.0266, Compact 89.3 % / 0.2131. The model card and the commit both use 36 probes against BF16; that it is the same probe set I infer from the description of `engine/tests/qwen4/q4_drift.py`, it is not stated in either place. Unsloth's own evaluation of the same file, as quoted by Travellerr0x, gives 91.83 % top-1 agreement and a mean KLD of 0.0532 with a different method ([source](https://github.com/Travellerr0x/qwen4-35b-8gb-vram)), so these values depend on the probe set and are not directly comparable.
 
-These values were measured with all experts on the GPU. On my machine only 19 % of the experts fit in VRAM, and the CPU computes a routed expert whenever it is not in the cache (cache hit rate 81–88 % in the A/B runs, see the config section), so the numbers here could differ; I have not checked. I could not run `q4_drift.py` myself, because it needs the maintainer's golden file, which is not in the repository.
+These values were measured with all experts on the GPU. On my machine only 19 % of the experts fit in VRAM, and the CPU computes a routed expert whenever it is not in the cache (cache hit rate 81–88 % in the A/B runs, see the config section), so the numbers here could differ; I have not checked. `q4_drift.py` needs a golden reference file that is not part of the repository, so I could not run it on this machine.
 
 ## Daily use
 
@@ -231,7 +232,7 @@ I keep the default (on). Rough break-even from the medians above: with `Q4_OPT` 
 
 ## RAM: why I say 48–64 GB (64 measured, 48 estimated)
 
-- Engine + server + picture reader: **~23–26 GiB RSS** in steady use (max 25.1 GiB in the soaks, 25.7 GiB in the 128K runs on a service that had been running for hours; ~33.5 GiB without `--ple-io direct`).
+- Engine + server + picture reader: **~23–26 GiB RSS** on a freshly started service, also with a full 128K prompt (max 25.3 GiB; max 25.1 GiB in the soaks); ~33.5 GiB without `--ple-io direct`.
 - The conversation cache (parked conversations, what makes long agent sessions fast) lives in the engine's RAM and counts toward its RSS once filled. Serve sizes it from the free RAM at start, here 13,312–14,080 MiB depending on the start. Full, that would be up to ~38–39 GiB RSS on this machine; I have not seen that.
 - On top of that the OS keeps the trunk and PLE files in the page cache, which helps prefill after restarts.
 - The experts that are not on the card are computed by the CPU (pool workers), so memory bandwidth probably matters as well as capacity (expected, not measured). This machine has dual-channel DDR4-3200, 51.2 GB/s in theory. Single-channel or slower RAM may give lower decode and prefill; DDR5 is probably faster (not measured).
@@ -281,9 +282,9 @@ Because of the loop report I ran the task from the article on my setup: how many
 
 ## Not tested yet
 
-- `.strata` Compact (11.5 GB) and Ultra (28.1 GB). Compact is the pack setup would pick for this card (see "Scope"); its speed on 8 GB is not measured.
-- `q4_drift.py` on my machine (needs the maintainer's golden file, see "Quality").
-- The Loop add-on (two passes per token; slower by design, so unlikely to help on 8 GB).
+- `.strata` Compact (11.5 GB) and Ultra (28.1 GB). Compact is the pack setup would pick for this card (see "Scope"). I skipped it because its model-card agreement with BF16 (89.3 %) is well below the 97.05 % the maintainer reports for UD-IQ4_XS, measured on an RTX 3090 with all experts on the GPU; on my card about 80 % of expert calls are served from the GPU cache and the CPU computes the rest (see "Quality"). Its speed on 8 GB is not measured.
+- `q4_drift.py` on my machine (needs a golden reference file that is not part of the repository, see "Quality").
+- The Loop add-on (two passes per token; slower by design, meant for quality, not speed).
 - More than one parallel slot (concurrent requests need extra VRAM and RAM for their context).
 - Newer Strata releases (v0.2.27 and later).
 

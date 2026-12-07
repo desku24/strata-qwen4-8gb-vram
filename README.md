@@ -2,7 +2,7 @@
 
 *Measured on Strata v0.2.26, December 2026. v0.2.27 and v0.2.28 are out and not yet tested here; I will retest and add the results with a date.*
 
-**TL;DR:** Qwen4-35B-A3B runs as my daily local model on an RTX 4060 Laptop (8 GB VRAM) with 64 GB RAM, on Strata's GGUF path (Unsloth UD-IQ4_XS, my own `q4_lite` build of v0.2.26). Prefill is ~1,900 tok/s (1,771 tok/s with the full 128K window: 130,892 prompt tokens, 74 s to first token). Decode is typically ~77 tok/s per request and ~100 tok/s token-weighted in agent use, thanks to prompt lookup. `--ple-io direct` saves ~10.6 GiB RSS, which is likely what makes 48 GB machines work (not measured). A 3 h and a 1 h mixed-load soak ran without a crash or slowdown. For quality, the maintainer measured 97.05 % same next token as BF16 for this GGUF on an RTX 3090 (see "Quality"). System RAM is the real condition: 64 GB measured, 48 GB estimated as the minimum, 32 GB likely too tight (computed, not tested). Setup would not pick this path on an 8 GB card; it picks the Compact pack, which I have not tested.
+**TL;DR:** Qwen4-35B-A3B runs as my daily local model on an RTX 4060 Laptop (8 GB VRAM) with 64 GB RAM, on Strata's GGUF path (Unsloth UD-IQ4_XS, my own v0.2.26 build of `strata` with `STRATA_GEOMETRY=q4_lite`). Prefill is ~1,900 tok/s (1,771 tok/s with the full 128K window: 130,892 prompt tokens, 74 s to first token). Decode is typically ~77 tok/s per request and ~100 tok/s token-weighted in agent use, thanks to prompt lookup. `--ple-io direct` saves ~10.6 GiB RSS, which is likely what makes 48 GB machines work (not measured). A 3 h and a 1 h mixed-load soak ran without a crash or slowdown. For quality, the maintainer measured 97.05 % same next token as BF16 for this GGUF on an RTX 3090 (see "Quality"). System RAM is the real condition: 64 GB measured, 48 GB estimated as the minimum, 32 GB likely too tight (computed, not tested). Setup would not pick this path on an 8 GB card; it picks the Compact pack, which I have not tested.
 
 Background: the "12 GB of VRAM or more" figure for Strata comes from the time of the Qwen3.8-Flash-Next README (a 125B model, e.g. [v0.1.44.1](https://github.com/Niko1221/Strata/blob/v0.1.44.1/README.md#L58)). The [current README](https://github.com/Niko1221/Strata/blob/067c61cde981cb20703cad2961608107b644a8a5/README.md#L33-L45) maps the Qwen4-35B-A3B packs to 12 / 24 / 32 GiB cards and says every pack starts on 6 GiB. Flash-Next was not tested on 8 GB, and this report says nothing about other models or about the `.strata` packs other than Balanced.
 
@@ -23,8 +23,8 @@ Background: the "12 GB of VRAM or more" figure for Strata comes from the time of
 - The condition is an 8 GB graphics card plus enough system RAM. I measured on one machine, a laptop with an i7-13700H (6 P-cores), dual-channel DDR4-3200 and an RTX 4060 Laptop 8 GB. A desktop with an 8 GB card should behave similarly, but I have not tested one. On another CPU, other RAM or another card the numbers can differ.
 - DDR5 is probably faster for this path, because the CPU computes the experts that are not on the card; not measured.
 - Linux only; Windows not tested.
-- Built from source, model prepared by hand as in `docs/QWEN4_35B.md`, not through setup or the app.
-- The normal installer would not choose this path on an 8 GB card. Its rule gives every discrete card below 22 GiB the `.strata` Compact build on `strata-q4-lite` ([`qwen4_fit.py` L6](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/strata_control/qwen4_fit.py#L6), [L42](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/strata_control/qwen4_fit.py#L42), [L169–L177](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/strata_control/qwen4_fit.py#L169-L177), called from [`setup.py` L11881](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/setup.py#L11881)), and the Unsloth GGUF builds are "NEVER recommended by the rule, offered next to the three" ([L29](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/strata_control/qwen4_fit.py#L29)). Read in the code, not run.
+- Built from source, model prepared by hand with the steps from `docs/QWEN4_35B.md` (written for 3× V100 and UD-Q4_K_M), not through setup or the app.
+- The normal installer would not choose this path on an 8 GB card. Its rule gives every discrete card below 22 GiB the `.strata` Compact build on `strata-q4-lite` ([`qwen4_fit.py` L6](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/strata_control/qwen4_fit.py#L6), [L42](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/strata_control/qwen4_fit.py#L42), [L169–L177](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/strata_control/qwen4_fit.py#L169-L177), called from [`setup.py` L11881](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/setup.py#L11881)), and the Unsloth UD-Q4_K_XL GGUF build is "NEVER recommended by the rule, offered next to the three" ([L29](https://github.com/Niko1221/Strata/blob/v0.2.26/terminal/strata_control/qwen4_fit.py#L29)). Read in the code, not run.
 
 ## Build (sm_89, no sudo)
 
@@ -43,7 +43,14 @@ cmake --build build-vision --target strata-vision -j 18
 
 ## Model preparation
 
-Exactly as in [`docs/QWEN4_35B.md`](https://github.com/Niko1221/Strata/blob/v0.2.26/docs/QWEN4_35B.md) (trunk view with `qwen4_split_gguf.py`, pack with `iq_pack.py --compat-bf16`, uniform profile with `make_profile.py --no-base --n-layer 40 --n-expert 256`). Trunk 18.6 GiB, pack 782 MB. The PLE table stays in shard 2.
+The steps from [`docs/QWEN4_35B.md`](https://github.com/Niko1221/Strata/blob/v0.2.26/docs/QWEN4_35B.md), which is written for 3× V100 and UD-Q4_K_M, applied to UD-IQ4_XS (trunk view with `qwen4_split_gguf.py`, pack with `iq_pack.py --compat-bf16`, uniform profile with `make_profile.py --no-base --n-layer 40 --n-expert 256`). Trunk 18.6 GiB, pack 782 MB. The PLE table stays in shard 2.
+
+Files from [`unsloth/Qwen4-35B-A3B-GGUF`](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/85a51187d937d87d799be9a10fa30732ee31432c/UD-IQ4_XS), revision `85a51187d937d87d799be9a10fa30732ee31432c` (SHA256):
+- `Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf` `513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c`
+- `Qwen4-35B-A3B-UD-IQ4_XS-00002-of-00002.gguf` `419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4`
+- `mmproj-BF16.gguf` `db3ccef727493272bd338ca87a3e186caaf5fe442118de1c561f7e07ac15a70e`
+
+Unsloth replaced shard 1 on `main` after 4 Dec 2026 (same size, new SHA256); all measurements here use the revision above.
 
 ## Config that works on 8 GB
 
@@ -72,7 +79,7 @@ Exactly as in [`docs/QWEN4_35B.md`](https://github.com/Niko1221/Strata/blob/v0.2
             "gpu": false, "threads": 8, "max_tokens": 1024 }
 ```
 
-With everything loaded the engine reports 929 MiB of VRAM free and an expert cache of 1,941 of 10,240 slots (19 %). In the repeated A/B runs below the cache hit rate was 81–88 % (raw data). Over the 5,417 answers in my lab server log that report a hit rate (one-token probes excluded) it averaged 72.8 %, with low values mostly right after a start.
+With everything loaded the engine reports 929 MiB of VRAM free and an expert cache of 1,941 of 10,240 slots (19 %). In the repeated A/B runs below the cache hit rate was 81–89 % (raw data). Over the 5,417 answers in my lab server log that report a hit rate (one-token probes excluded) it averaged 72.8 %, with low values mostly right after a start.
 
 What made the difference (measured on the PR build `ac85058` before v0.2.26; each option against the base at 8K; each row is the median of 2 needle runs, the base was run in 3 sessions = 6 runs):
 
@@ -122,14 +129,14 @@ Pictures (CPU only, no VRAM, ~0.9 GB RAM for `strata-vision`): colour quadrants,
 
 The maintainer's commit [`dcfc17bfa`](https://github.com/Niko1221/Strata/commit/dcfc17bfa59dce8e7f115780110f0c7da856c898) (by the repository owner) gives numbers for exactly the GGUF I use, UD-IQ4_XS, measured on an RTX 3090 with all 10,240 experts resident, "36-probe golden (K=256)":
 
-| Variant (RTX 3090) | Same next token as BF16 | KL |
+| Variant (RTX 3090) | Top-1 agreement (same next token) | KL vs. BF16 |
 |---|---|---|
 | `Q4_OPT` on, `Q8_INPLACE=0` (the default after that commit) | 97.05 % | 0.0207 |
 | `STRATA_Q4_OPT=0` | 97.07 % | 0.0203 |
 
-For comparison, the model card for the `.strata` packs (36 prompts, 160 tokens each): Ultra 97.6 % / 0.0134, Balanced 96.8 % / 0.0266, Compact 89.3 % / 0.2131. The model card and the commit both use 36 probes against BF16; that it is the same probe set I infer from the description of `engine/tests/qwen4/q4_drift.py`, it is not stated in either place. Unsloth's own evaluation of the same file, as quoted by Travellerr0x, gives 91.83 % top-1 agreement and a mean KLD of 0.0532 with a different method ([source](https://github.com/Travellerr0x/qwen4-35b-8gb-vram)), so these values depend on the probe set and are not directly comparable.
+For comparison, the model card for the `.strata` packs (36 prompts, 160 tokens each): Ultra 97.6 % / 0.0134, Balanced 96.8 % / 0.0266, Compact 89.3 % / 0.2131. The model card and the commit both use 36 probes against BF16; that it is the same probe set I infer from the description of `engine/tests/qwen4/q4_drift.py`, it is not stated in either place. Unsloth's own evaluation of the same file, as quoted by Travellerr0x, gives 91.83 % top-1 agreement and a mean KLD of 0.0532 with a different method ([source](https://github.com/Travellerr0x/qwen4-35b-8gb-vram); Unsloth's model card lists no per-quant values, checked 7 Dec 2026), so these values depend on the probe set and are not directly comparable.
 
-These values were measured with all experts on the GPU. On my machine only 19 % of the experts fit in VRAM, and the CPU computes a routed expert whenever it is not in the cache (cache hit rate 81–88 % in the A/B runs, see the config section), so the numbers here could differ; I have not checked. `q4_drift.py` needs a golden reference file that is not part of the repository, so I could not run it on this machine.
+These values were measured with all experts on the GPU. On my machine only 19 % of the experts fit in VRAM, and the CPU computes a routed expert whenever it is not in the cache (cache hit rate 81–89 % in the A/B runs, see the config section), so the numbers here could differ; I have not checked. `q4_drift.py` needs a golden reference file that is not part of the repository, so I could not run it on this machine.
 
 ## Daily use
 
@@ -147,7 +154,7 @@ Source: the engine log of my own production service on 5 Dec 2026, one summary l
 
 "Reused" = prompt tokens the engine took from the KV state it already held (live session or parked conversation) instead of reading them again. The token-weighted values are dominated by the long requests, since long agent prompts are almost entirely reused and long answers that repeat context decode fast. A typical single request is slower (median 77.3 tok/s), and short or new conversations reuse less (83.5 % on average per request). Prefill here is lower than in the benchmarks because most newly read parts are short (median 264 tokens; reads under 1,024 tokens ran at 537 tok/s, reads of 4,096 tokens or more at 1,695 tok/s).
 
-Decode is higher than in the benchmarks (66–77 tok/s) because of prompt lookup. `--spec 2` in the config sets the base size of the speculative windows; with no MTP layer loaded, the drafts come from the engine's suffix drafter, which is on by default and guesses the next tokens from an earlier repeat in the context. The engine derives the lookup windows from `--spec` and prints them at start, "--lookup-max-t 12: MTP windows up to 2 tokens, window sizes 1,2,3,4,12" ([`generate.cpp` L1386–L1387](https://github.com/Niko1221/Strata/blob/v0.2.26/engine/src/program/generate.cpp#L1386-L1387), [L5250–L5256](https://github.com/Niko1221/Strata/blob/v0.2.26/engine/src/program/generate.cpp#L5250-L5256), [L5305–L5307](https://github.com/Niko1221/Strata/blob/v0.2.26/engine/src/program/generate.cpp#L5305-L5307); with `--spec` below 2 there is no prompt lookup). In daily use (main window) 79 % of these drafts were accepted, 0.60 accepted drafts per generated token; in the 124 benchmark answers of the raw data 48 %, 0.06 per token. Across the requests, accepted drafts per token and decode speed correlate at 0.97. Requests with ≥ 0.5 accepted drafts per token ran at a median 116 tok/s (n = 31), those under 0.2 at 66 tok/s (n = 23). So the gain comes from long answers that repeat text already in the context; what kind of text that was (code, file edits, tool calls) is not checked.
+Token-weighted decode (100.7 tok/s) is above every single benchmark run on v0.2.26 (at most 83 tok/s) because of prompt lookup. `--spec 2` in the config sets the base size of the speculative windows; with no MTP layer loaded, the drafts come from the engine's suffix drafter, which is on by default and guesses the next tokens from an earlier repeat in the context. The engine derives the lookup windows from `--spec` and prints them at start, "--lookup-max-t 12: MTP windows up to 2 tokens, window sizes 1,2,3,4,12" ([`generate.cpp` L1386–L1387](https://github.com/Niko1221/Strata/blob/v0.2.26/engine/src/program/generate.cpp#L1386-L1387), [L5250–L5256](https://github.com/Niko1221/Strata/blob/v0.2.26/engine/src/program/generate.cpp#L5250-L5256), [L5305–L5307](https://github.com/Niko1221/Strata/blob/v0.2.26/engine/src/program/generate.cpp#L5305-L5307); with `--spec` below 2 there is no prompt lookup). In daily use (main window) 79 % of these drafts were accepted, 0.60 accepted drafts per generated token; in the 124 benchmark answers of the raw data 48 %, 0.06 per token. Across the requests, accepted drafts per token and decode speed correlate at 0.97. Requests with ≥ 0.5 accepted drafts per token ran at a median 116 tok/s (n = 31), those under 0.2 at 66 tok/s (n = 23). So the gain comes from long answers that repeat text already in the context; what kind of text that was (code, file edits, tool calls) is not checked.
 
 <details><summary>Requests that hit 8,192 generated tokens</summary>
 
@@ -211,7 +218,7 @@ Same binary (v0.2.26), same config, on AC power, same power profile. 10 blocks a
 | 32K time to first token | 13.9 s | 12.6 s | +1.3 s |
 | short decode (152–199 tokens) | 66.6 (66.1–67.6) | 64.0 (63.9–64.6) | +4.1 % |
 
-The ranges do not overlap anywhere. GPU clock stayed at 2,520–2,535 MHz, max 75 °C, so no thermal throttling; expert-cache hits were the same for both (82–88 %). All 30 answers correct. Raw data has one JSON line per run.
+The ranges do not overlap anywhere. GPU clock stayed at 2,520–2,535 MHz, max 75 °C, so no thermal throttling; expert-cache hits were the same for both (81–89 %). All 30 answers correct. Raw data has one JSON line per run.
 
 So on this 8 GB card `Q4_OPT` trades about **7–9 % prefill for about 4 % decode**. The [merge commit](https://github.com/Niko1221/Strata/commit/06a72f392aa38e54e90fbfab4d5fec62d21b30b5) reports prefill 4K 2,376 → 3,036 (+28 %) and decode 165 → 178–181 on an RTX 3090 **with all 10,240 experts resident**; here only 19 % fit, which may be why prefill loses instead (not checked). `Q4_OPT` has one run-time switch for all its paths; there is no separate switch for prefill or decode ([`q4_opt.hpp` L12–L19](https://github.com/Niko1221/Strata/blob/v0.2.26/engine/include/strata/core/q4_opt.hpp#L12-L19)).
 
@@ -249,7 +256,7 @@ I keep the default (on). Rough break-even from the medians above: with `Q4_OPT` 
 
 ## `.strata` pack "Balanced" on 8 GB
 
-Tested with `strata-q4-lite` (v0.2.26, own sm_89 build), `Qwen4-35B-A3B-Balanced.strata` + `PLE-Q4.gguf`, `--max-ctx 131072 --kv int8`, same server. The current README maps Balanced to a 24 GiB card, so being slow on 8 GB is expected; I tested it to see how far off it is.
+Tested with `strata-q4-lite` (v0.2.26, own sm_89 build), `Qwen4-35B-A3B-Balanced.strata` + `PLE-Q4.gguf`, `--max-ctx 131072 --kv int8`, same server. The current README maps Balanced to a 24 GiB card, so being slow on 8 GB is expected; I tested it to see how far off it is. This was the engine built from v0.2.26 (`strata-q4-lite` 0.1.74), before the Qwen4 engine updates on the 0.2.28 release (0.1.75.1 and later); according to the 0.1.75.1 release notes it reads long prompts 1.5 to 4 times faster, with the biggest gains on cards that cannot hold the whole model. Not retested here yet.
 
 | | Prefill | Decode | Time to first token | Runs with all 3 markers |
 |---|---|---|---|---|

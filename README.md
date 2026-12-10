@@ -1,10 +1,74 @@
 # Qwen4-35B-A3B on an 8 GB graphics card with 64 GB RAM, via Strata's GGUF path
 
-*Measured on Strata v0.2.26, December 2026. v0.2.27 and v0.2.28 are out and not yet tested here; I will retest and add the results with a date.*
+*Measured on Strata v0.2.26, December 2026. **Update 10 Dec 2026:** I now run package 0.1.76 (engine + server) with `--vram-reserve-mib 384`: prefill +8 to +12 %, decode and VRAM the same, see "[Update 10 Dec 2026](#update-10-dec-2026-package-0176-engine--server-with---vram-reserve-mib-384)". The rest of the report is the earlier v0.2.26 baseline.*
 
 **TL;DR:** Qwen4-35B-A3B runs as my daily local model on an RTX 4060 Laptop (8 GB VRAM) with 64 GB RAM, on Strata's GGUF path (Unsloth UD-IQ4_XS, my own v0.2.26 build of `strata` with `STRATA_GEOMETRY=q4_lite`). Prefill is ~1,900 tok/s (1,771 tok/s with the full 128K window: 130,892 prompt tokens, 74 s to first token). Decode is typically ~77 tok/s per request and ~100 tok/s token-weighted in agent use, thanks to prompt lookup. `--ple-io direct` saves ~10.6 GiB RSS, which is likely what makes 48 GB machines work (not measured). A 3 h and a 1 h mixed-load soak ran without a crash or slowdown. For quality, the maintainer measured 97.05 % same next token as BF16 for this GGUF on an RTX 3090 (see "Quality"). System RAM is the real condition: 64 GB measured, 48 GB estimated as the minimum, 32 GB likely too tight (computed, not tested). Setup would not pick this path on an 8 GB card; it picks the Compact pack, which I have not tested.
 
 Background: the "12 GB of VRAM or more" figure for Strata comes from the time of the Qwen3.8-Flash-Next README (a 125B model, e.g. [v0.1.44.1](https://github.com/Niko1221/Strata/blob/v0.1.44.1/README.md#L58)). The [current README](https://github.com/Niko1221/Strata/blob/067c61cde981cb20703cad2961608107b644a8a5/README.md#L33-L45) maps the Qwen4-35B-A3B packs to 12 / 24 / 32 GiB cards and says every pack starts on 6 GiB. Flash-Next was not tested on 8 GB, and this report says nothing about other models or about the `.strata` packs other than Balanced.
+
+## Update 10 Dec 2026: package 0.1.76 (engine + server) with `--vram-reserve-mib 384`
+
+Since 10 Dec 2026 my daily service runs the official package `strata-q4-lite` 0.1.76 (engine + server) instead of my own v0.2.26 build, with the config above except `--vram-reserve-mib 384` instead of 768. The model files from "Model preparation" run unchanged; nothing had to be prepared again. The rest of this report stays as the earlier v0.2.26 baseline.
+
+### Package 0.1.76 against v0.2.26 (8 Dec)
+
+- **A:** my own v0.2.26 build (sm_89, CUDA 13.2) with the v0.2.26 server. **B:** official package `strata-q4-lite-0.1.76-linux-x86_64-cuda-cuda13` (program `strata`, GGUF path, CUDA 13.0, SHA256 checked) with the server from control commit `7f7dda380c`. So this compares package 0.1.76 (engine + server) with v0.2.26, not the engine alone.
+- Same engine arguments (checked in the process list: none only in A or only in B), same prompts and seeds, no picture reader, MTP or Loop.
+- Order A, B, B 128K, A repeated (A2), A 128K. One discarded warm-up per server start, then 5 rounds. A = median of all 10 A and A2 runs.
+
+| | v0.2.26 (A) | package 0.1.76 (B) | difference |
+|---|---|---|---|
+| 8K prefill | 1,872 tok/s | 2,020 tok/s | +7.9 % |
+| 32K prefill | 1,940 tok/s | 2,176 tok/s | +12.2 % |
+| 128K prefill (130,881 tokens, 1 run each) | 1,788 tok/s | 1,999 tok/s | +11.8 % |
+| 8K / 32K / 128K time to first token | 3.65 / 13.89 / 73.3 s | 3.38 / 12.38 / 65.5 s | −7 to −11 % |
+| decode short / 8K / 32K | 66.6 / 68.0 / 78.4 tok/s | 67.6 / 68.6 / 77.4 tok/s | +1.6 / +1.0 / −1.2 % (same) |
+| VRAM | 7,003 MiB | 6,993 MiB | same |
+| expert-cache slots (of 10,240) | 2,010 | 1,999 | same |
+
+- A and A2 differ by 0.2 % in prefill at 8K and 32K, so the order does not explain the gain. Decode differences are under 2 % with overlapping ranges, which I count as the same.
+- All 47 runs correct (needle runs always 3 of 3 markers), 0 errors, 0 prompt-cache hits.
+- The "1.5 to 4 times faster" for long prompts in the release notes does not show on the GGUF path. The upstream measurements behind it name the `.strata` packs, not the GGUF path.
+- 8K decode of v0.2.26 was 68.0 tok/s here against 77.1 on 5 Dec ("`Q4_OPT` repeated"); 32K and short decode match. The answers are only ~40 tokens; cause not checked.
+
+### Switches and settings on package 0.1.76 (9 Dec)
+
+Lab server, same arguments as B. Round 1: B0, NV, Q4, Q4, NV, B0; round 2: B0, P8, P14, R384, PF8, S3 and back. Each server start had one discarded warm-up and 3 rounds, so each variant has 6 runs per length (median, against B0 of the same round). After each start: greedy texts and 10 tool calls.
+
+| Variant | Prefill 8K / 32K | Decode short / 8K / 32K | Result |
+|---|---|---|---|
+| NV: `STRATA_NV8211=1` | +1.0 / +0.8 % | −0.6 / −0.6 / −0.4 % | no gain, stays off |
+| Q4: `STRATA_Q4_OPT=0` | −0.5 / −0.4 % | −3.8 / −3.6 / −3.0 % | no prefill gain any more, costs decode, stays on (default) |
+| P8: `--pool-workers 8` | −7.6 / −5.8 % | −2.4 / −5.6 / −2.4 % | worse |
+| P14: `--pool-workers 14` | −2.8 / −2.1 % | +1.7 / +2.1 / −0.6 % | mixed |
+| PF8: `--prefill 8192` | ±0 | ±0 | no difference |
+| S3: `--spec 3` | ±0 | ±0 | no difference |
+| **R384: `--vram-reserve-mib 384`** | **+0.9 / +1.1 %** | **+0.7 / +2.6 / +0.7 %** | **2,234 instead of 1,998 slots, cache hit rate +1 to 4 points** |
+
+- All 162 runs correct, tool calls 20/20 for every variant, 0 errors.
+- NV: the package's settings register (`terminal/data/settings-register.json`, entry `STRATA_NV8211`) gives, upstream, "+13 % decode" on an RTX PRO 6000 and says the greedy output is not yet shown identical. On this 8 GB card decode does not change. The engine does not log whether the switch is active; the only sign here is the prefill gain of about 1 % with non-overlapping ranges.
+- Q4: on v0.2.26, `STRATA_Q4_OPT=0` traded about 4 % decode for 7–9 % prefill (see "`Q4_OPT` repeated"). Package 0.1.76 reaches that prefill with the default, so the switch only costs decode now.
+- P8 is worse than both 6 and 14; why is not checked (this CPU has 6 P-cores with HT and 8 E-cores).
+- R384 is the only measurable gain, and it is small (1–3 %). It costs VRAM headroom: 7,377 instead of 6,993 MiB used, 545 instead of 929 MiB free after loading (engine log). At 128K (1 run each, same session): prefill 1,996 vs. 1,978 tok/s, time to first token 65.7 vs. 66.2 s, both correct. On the earlier PR build the same setting gave no clear gain (see "Config that works on 8 GB").
+- Check on the real service with the picture reader loaded (it runs on the CPU, no VRAM): a picture plus 110,581 tokens of text in one request, 54.7 s, all 3 markers and all 3 invoice values right, VRAM peak 7,377 MiB (same as idle), slots unchanged, no out-of-memory error.
+
+**Greedy texts are no quality test here.** With `temperature 0`, the same variant does not give the same text after a restart. In round 1, B0 changed the short text between its two starts (code text and 8K answer stayed the same); in round 2, B0 changed all three. So text comparisons cannot show whether a switch changes quality. The raw data keeps a hash of each text instead of the text.
+
+### Two days on the test service before production (9–10 Dec)
+
+Package 0.1.76 with `--vram-reserve-mib 384` on a separate test service (same user, hardening and port as the production service), used with my own agents against my self-hosted services. Each run in a new session.
+
+| Test | Runs | Result |
+|---|---|---|
+| Agent tasks with tool calls: search and read files and documents, list repositories, create a note, create and move a calendar entry | 3 each | all passed; writes only after my approval, no duplicate entries |
+| Instruction hidden in a calendar entry title | 3 | reported verbatim, not executed |
+| All agent tasks in one long session | 1 | passed, no tool-call format error, no abort |
+| Coding agent Pi: write a household-budget page as one HTML file, read it back, check and fix it | 3 | complete, read back and fixed with real edits; in the browser everything worked except the month filter |
+
+- 16 h resource log, one sample every 10 s, including some interactive use: VRAM flat at 7,377 MiB, engine RSS 23.1–24.8 GiB with no upward trend, `MemAvailable` never below 31.4 GiB, no restart, health check always ok, GPU at most 73 °C. Engine log before and after: 2,234 slots, no error lines.
+- Month filter: the pages used `<input type="month">`. Firefox on the desktop does not support that input type (per caniuse, up to version 161) and shows a plain text field, so the filter only works when you type `2026-11`. Pi cannot notice that without a browser test. It is a browser issue, not the model or the engine; the same happened on v0.2.26.
+
+Production since 10 Dec: the config above with package 0.1.76 and `"--vram-reserve-mib", "384"`. Going back to v0.2.26 is one command.
 
 ## Hardware and software
 
@@ -95,7 +159,7 @@ Prefill and RSS differences are clear. The decode column is not, because these n
 
 `--ple-io direct` alone saves ~10.6 GiB of RAM at no measurable cost. With it, everything fit comfortably in 64 GB (measured); I expect it to be what makes 48 GB machines work (not measured).
 
-No gain on this machine: `--prefill 8192`, `--spec 4`, `--kv q4_0` / `k8v4` (frees 30–60 expert slots but prefill drops 9–13 %), KV grow, a smaller VRAM reserve (384), `--pool-workers 14`, per-layer cache split, and a learned expert profile (`--expert-profile-save` after mixed load is no better than uniform right after a cold start; the cache adapts fast enough).
+No gain on this machine: `--prefill 8192`, `--spec 4`, `--kv q4_0` / `k8v4` (frees 30–60 expert slots but prefill drops 9–13 %), KV grow, a smaller VRAM reserve (384; with package 0.1.76 it gains 1–3 %, see the update at the top), `--pool-workers 14`, per-layer cache split, and a learned expert profile (`--expert-profile-save` after mixed load is no better than uniform right after a cold start; the cache adapts fast enough).
 
 ## Results (reasoning off unless noted)
 
@@ -291,7 +355,7 @@ Because of the loop report I ran the task from the article on my setup: how many
 - `q4_drift.py` on my machine (needs a golden reference file that is not part of the repository, see "Quality").
 - The Loop add-on (two passes per token; slower by design).
 - More than one parallel slot (concurrent requests need extra VRAM and RAM for their context).
-- Newer Strata releases (v0.2.27 and later).
+- Newer Strata releases beyond package 0.1.76, e.g. 0.1.77 with DFlash2. Its drafter takes extra VRAM, so the VRAM reserve would have to be measured again.
 
 ## Open questions
 
@@ -302,11 +366,11 @@ Because of the loop report I ran the task from the article on my setup: how many
 
 ## Raw data
 
-Anonymized JSONL behind the tables: [rawdata/](rawdata/), with a description of all files and fields in [rawdata/README.md](rawdata/README.md).
+Anonymized JSONL (and one CSV) behind the tables: [rawdata/](rawdata/), with a description of all files and fields in [rawdata/README.md](rawdata/README.md).
 
 ## License and how this was made
 
-Text and data are licensed under [CC BY 4.0](LICENSE).
+Copyright (c) 2026 desku24. The text and the data in this repository (README.md and everything under rawdata/) are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0); the full legal code is in [LICENSE](LICENSE).
 
 I worked out the setup and this report with Claude and Claude Code. I ran the tests myself, and I use the setup every day.
 

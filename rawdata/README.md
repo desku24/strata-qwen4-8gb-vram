@@ -15,6 +15,11 @@ prompt texts are removed; private task names are replaced by `task_a` … `task_
 | `ctx128k-0226/runs.jsonl` | Results table (v0.2.26, ~107K row) |
 | `ctx128k-0226/runs-full-128k-picture.jsonl` | Results table (v0.2.26, 128K (full) row) |
 | `loop-92.jsonl` | "Other 8 GB reports" (loop test) |
+| `ab-0176/runs-{A,A2,B}.jsonl`, `runs-{A,B}-128k.jsonl` | Update: "Package 0.1.76 against v0.2.26" (A = v0.2.26, A2 = A repeated, B = package 0.1.76) |
+| `opt-0176/round1-{B0,NV,Q4}.jsonl` | Update: "Switches and settings" (round 1) |
+| `opt-0176/round2-{B0,P8,P14,R384,PF8,S3}.jsonl` | Update: "Switches and settings" (round 2) |
+| `opt-0176/round3-{B0,R384}-128k.jsonl` | Update: R384 at 128K |
+| `stage2-0176/samples.csv` | Update: 16 h resource log on the test service |
 
 Variants: `alt-pr` = PR #7774 build `ac85058`; `0226` = v0.2.26 (`STRATA_Q4_OPT` on); `0226-q4opt-off` = v0.2.26 with
 `STRATA_Q4_OPT=0`; `0226-mtp` = v0.2.26 with MTP; `balanced` = `strata-q4-lite` with `Balanced.strata`.
@@ -50,3 +55,22 @@ ran as two runs, see "Daily use" in the report): `prompt_n` =
 `ctx128k-0226/runs-full-128k-picture.jsonl` (full 128K window with a picture in the middle on v0.2.26, 3 runs against the production service right after a restart; no warm-up; run 1 is cold; answers removed): same needle text as `runs.jsonl` with more filler rows, a 384×384 PNG (blue circle on white) placed right before the middle marker, and the final question also asks for the shape and colour of the picture. Before each run the prompt length was calibrated with requests the server refuses with HTTP 400 before reading the prompt (prompt + `max_tokens` 2000 + 8 > 131,072), until the prompt was at most 131,072 − 8 − 160 tokens; the run itself used `max_tokens` 160. Fields as in `runs.jsonl`, plus `total_tokens` (prompt + answer), `fill` (total / 131,072), `rows` (filler rows), `calibration` ([rows, prompt tokens] per refused request), `error`, `image_ok` (answer names a blue circle), `rss_before_mib` (RSS of the server and its child processes before the run).
 
 `loop-92.jsonl` (loop test, 12 runs of the counting task, answer 92; as an exception to the rule above it includes the reasoning and answer texts, because they are plain calculations with no private content and make the loop check verifiable): `lang` (`en`/`de` prompt), `reasoning` (`low` or `none` = off), `rep`, `correct_92` (final result is 92), `finish_reason`, `completion_tokens`, `tg` (decode tok/s), `draft` [proposed, accepted], `wall_s` (seconds), `top_8gram_count` (how often the most frequent 8-word sequence occurs in reasoning + answer), `zlib_ratio` (compressed / original size of reasoning + answer), `reasoning_chars`, `answer_chars`, `reasoning_text`, `answer_text`.
+
+`ab-0176/*.jsonl` and `opt-0176/*.jsonl` (package 0.1.76 and v0.2.26, 8–9 Dec 2026). One line per server start
+(`type` `start`) or per request. `start`: `mode` (`std` or `128k`), `time`, `engine_args` (the engine's arguments as in the
+process list, every path shortened to `.../<file name>`), `slots` [expert-cache slots, total], `vram_free_mib` (free after
+loading, engine log), `rss_mib`, `gpu` [VRAM MiB, °C, clock MHz]. `run` (`kind` `short`, `8k`, `32k`, `128k`): `rep`,
+`warmup` (discarded), `server` (`fresh` = first request after the start, `running`), `prefill_tps`, `decode_tps`,
+`ttft_s`, `wall_s`, `prompt_n`, `cache_n` (prompt tokens taken from the prompt cache), `predicted_n`, `draft`
+[proposed, accepted], `correct`, `markers` (of 3), `hit_pct` (expert-cache hits), `pcie_pct` (routed experts over PCIe),
+`vram_mib`, `rss_mib`, `temp_max`, `clock_med`, `finish`, `error`, `usage` (from the server), `engine_line` (the engine's
+summary line). `greedy` (`name` `short`, `code`, `8k`; `temperature` 0): `content_sha256_16` (first 16 hex digits of
+the SHA256 of the answer text; the text itself is removed) and `content_chars`. `tool` (`task`, `rep`): `verdict`,
+`calls_n` (number of tool calls; arguments removed). Variants: `A` = v0.2.26 build, `A2` = A repeated, `B` and `B0` =
+package 0.1.76 with the config of the report, `NV` = `STRATA_NV8211=1`, `Q4` = `STRATA_Q4_OPT=0`, `P8` / `P14` =
+`--pool-workers` 8 / 14, `R384` = `--vram-reserve-mib 384`, `PF8` = `--prefill 8192`, `S3` = `--spec 3`.
+
+`stage2-0176/samples.csv` (test service with package 0.1.76 and `--vram-reserve-mib 384`, 9 Dec 19:51 to 10 Dec 11:50,
+one sample every 10 s, read without root): `time`, `vram_mib`, `gpu_pct`, `temp_c`, `rss_engine_mib`, `rss_vision_mib`
+(picture reader), `rss_server_mib`, `mem_available_mib`, `engine_run` (counts engine processes; 1 = no restart),
+`health` (server health check).
